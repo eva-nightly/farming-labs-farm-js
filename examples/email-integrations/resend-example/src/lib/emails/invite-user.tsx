@@ -22,6 +22,7 @@ const tailwindConfig = {
   presets: [pixelBasedPreset],
 };
 
+// @uxid examples/email-integrations/resend-example/src/lib/emails/invite-user::InviteUserEmail
 export function InviteUserEmail({
   orgName,
   inviteUrl,
@@ -45,7 +46,7 @@ export function InviteUserEmail({
             </Text>
 
             <Section className="py-[28px]">
-              <Button
+              <Button /* @uxid examples/email-integrations/resend-example/src/lib/emails/invite-user::InviteUserEmail.button */
                 href={inviteUrl}
                 className="rounded-full bg-[#bb4d1e] px-[20px] py-[14px] text-[14px] font-semibold text-[#fffaf4] no-underline"
               >

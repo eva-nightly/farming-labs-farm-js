@@ -107,6 +107,7 @@ function createCombinedWorkerSource(input: {
   const agentSpecifier = JSON.stringify(toImportSpecifier(input.wrapperPath, input.agentEntry));
   const routePrefix = JSON.stringify(input.routePrefix);
 
+  // @uxid packages/farm-cf-agent/src/output::createCombinedWorkerSource.prompt
   return `import farmWorker from ${farmSpecifier};
 import agentWorker from ${agentSpecifier};
 export * from ${agentSpecifier};

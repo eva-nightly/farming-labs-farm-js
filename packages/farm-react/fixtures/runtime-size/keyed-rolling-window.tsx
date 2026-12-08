@@ -6,6 +6,7 @@ interface Row {
   label: string;
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-rolling-window::RollingWindowTable
 export function RollingWindowTable({ trimCount = 1 }: { trimCount?: number }) {
   const [rows, setRows] = useState<Row[]>([
     { id: 1, label: "Alpha" },
@@ -14,7 +15,7 @@ export function RollingWindowTable({ trimCount = 1 }: { trimCount?: number }) {
   const [nextId, setNextId] = useState(3);
   return (
     <main>
-      <button
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-rolling-window::RollingWindowTable.button */
         onClick={() => {
           const incoming = { id: nextId, label: `Row ${nextId}` };
           setNextId((value) => value + 1);

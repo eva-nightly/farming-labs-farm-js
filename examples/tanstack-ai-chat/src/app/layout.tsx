@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "A streaming chat with server and client tools, on a Farm.js API route.",
 };
 
+// @uxid examples/tanstack-ai-chat/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return <main className="shell">{children}</main>;
 }

@@ -6,6 +6,7 @@ export const metadata = {
   description: "Get in touch with the Farm.js team or community",
 };
 
+// @uxid examples/basic/src/app/contact/page::ContactPage
 export default function ContactPage() {
   return (
     <div className="max-w-4xl mx-auto space-y-8">
@@ -57,14 +58,14 @@ export default function ContactPage() {
         <div className="mt-4 p-3 bg-yellow-50 border border-yellow-200 rounded-md text-sm">
           <strong>💡 Note:</strong> <code className="bg-yellow-100 px-1.5 py-0.5 rounded">params</code> is empty because this route has no
           dynamic segments like [id]. Try adding query params:
-          <a href="/contact?subject=bug&priority=high" className="text-blue-600 hover:underline ml-1">
+          <a /* @uxid examples/basic/src/app/contact/page::ContactPage.link */ href="/contact?subject=bug&priority=high" className="text-blue-600 hover:underline ml-1">
             /contact?subject=bug&priority=high
           </a>
         </div>
       </div>
 
       <div>
-        <Link href="/" className="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-medium">
+        <Link /* @uxid examples/basic/src/app/contact/page::ContactPage.link-2 */ href="/" className="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-medium">
           ← Back to Home
         </Link>
       </div>
@@ -72,6 +73,7 @@ export default function ContactPage() {
   )
 }
 
+// @uxid examples/basic/src/app/contact/page::ContactCard
 function ContactCard({ title, description, link, icon }: {
   title: string
   description: string
@@ -83,7 +85,7 @@ function ContactCard({ title, description, link, icon }: {
       <div className="text-3xl mb-3">{icon}</div>
       <h3 className="text-lg font-semibold mb-2 text-gray-900">{title}</h3>
       <p className="text-gray-600 text-sm mb-4">{description}</p>
-      <a
+      <a /* @uxid examples/basic/src/app/contact/page::ContactCard.link */
         href={link}
         className="text-blue-600 hover:text-blue-700 font-medium text-sm inline-flex items-center gap-1"
       >

@@ -21,6 +21,7 @@ declare global {
   }
 }
 
+// @uxid examples/basic/src/app/prefetch-e2e/prefetch-lab::PrefetchLab
 export default function PrefetchLab() {
   const [ready, setReady] = useState(false);
   const [tick, setTick] = useState(0);
@@ -100,7 +101,7 @@ export default function PrefetchLab() {
 
       <div className="flex flex-wrap gap-3">
         {ready ? (
-          <Link
+          <Link /* @uxid examples/basic/src/app/prefetch-e2e/prefetch-lab::PrefetchLab.link */
             data-testid="link-render"
             href="/about?mode=render"
             prefetch="render"
@@ -109,7 +110,7 @@ export default function PrefetchLab() {
             Render prefetch
           </Link>
         ) : null}
-        <Link
+        <Link /* @uxid examples/basic/src/app/prefetch-e2e/prefetch-lab::PrefetchLab.link-2 */
           data-testid="link-intent"
           href="/about?mode=intent"
           prefetch="intent"
@@ -118,7 +119,7 @@ export default function PrefetchLab() {
         >
           Intent prefetch
         </Link>
-        <Link
+        <Link /* @uxid examples/basic/src/app/prefetch-e2e/prefetch-lab::PrefetchLab.link-3 */
           data-testid="link-intent-cancel"
           href="/about?mode=intent-cancel"
           prefetch="intent"
@@ -127,7 +128,7 @@ export default function PrefetchLab() {
         >
           Intent cancel prefetch
         </Link>
-        <Link
+        <Link /* @uxid examples/basic/src/app/prefetch-e2e/prefetch-lab::PrefetchLab.link-4 */
           data-testid="link-hover-legacy"
           href="/about?mode=hover-legacy"
           prefetch="hover"
@@ -136,7 +137,7 @@ export default function PrefetchLab() {
         >
           Hover (legacy)
         </Link>
-        <Link
+        <Link /* @uxid examples/basic/src/app/prefetch-e2e/prefetch-lab::PrefetchLab.link-5 */
           data-testid="link-none"
           href="/about?mode=none"
           prefetch="none"
@@ -144,7 +145,7 @@ export default function PrefetchLab() {
         >
           No prefetch
         </Link>
-        <Link
+        <Link /* @uxid examples/basic/src/app/prefetch-e2e/prefetch-lab::PrefetchLab.link-6 */
           data-testid="link-external"
           href="https://example.com"
           prefetch="render"
@@ -155,7 +156,7 @@ export default function PrefetchLab() {
       </div>
 
       <div className="rounded border border-slate-200 bg-slate-50 p-4">
-        <button
+        <button /* @uxid examples/basic/src/app/prefetch-e2e/prefetch-lab::PrefetchLab.button */
           data-testid="clear-logs"
           className="rounded bg-slate-900 px-3 py-2 text-sm text-white"
           onClick={() => {
@@ -166,7 +167,7 @@ export default function PrefetchLab() {
         >
           Clear logs
         </button>
-        <button
+        <button /* @uxid examples/basic/src/app/prefetch-e2e/prefetch-lab::PrefetchLab.button-2 */
           data-testid="refresh-logs"
           className="ml-2 rounded border border-slate-300 px-3 py-2 text-sm"
           onClick={() => setTick((v) => v + 1)}
@@ -183,7 +184,7 @@ export default function PrefetchLab() {
         Scroll down to trigger viewport prefetch
       </div>
 
-      <Link
+      <Link /* @uxid examples/basic/src/app/prefetch-e2e/prefetch-lab::PrefetchLab.link-7 */
         data-testid="link-viewport"
         href="/about?mode=viewport"
         prefetch="viewport"
@@ -194,7 +195,7 @@ export default function PrefetchLab() {
 
       <div className="h-[1000px]" />
 
-      <Link
+      <Link /* @uxid examples/basic/src/app/prefetch-e2e/prefetch-lab::PrefetchLab.link-8 */
         data-testid="link-true"
         href="/about?mode=true"
         prefetch={true}

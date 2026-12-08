@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { apiClient } from "../lib/api";
 
+// @uxid examples/stripe-integrations/prisma/src/app/success-client::SuccessClient
 export function SuccessClient(props: {
   sessionId?: string;
   customerId?: string;
@@ -68,7 +69,7 @@ export function SuccessClient(props: {
       </div>
 
       <div className="action-row">
-        <button
+        <button /* @uxid examples/stripe-integrations/prisma/src/app/success-client::SuccessClient-4.button */
           className="primary-button"
           disabled={openingPortal}
           onClick={() => void openPortal()}
@@ -76,7 +77,7 @@ export function SuccessClient(props: {
         >
           {openingPortal ? "Opening Portal..." : "Open Billing Portal"}
         </button>
-        <a className="secondary-link" href="/">
+        <a /* @uxid examples/stripe-integrations/prisma/src/app/success-client::SuccessClient-4.link */ className="secondary-link" href="/">
           Start Another Checkout
         </a>
       </div>

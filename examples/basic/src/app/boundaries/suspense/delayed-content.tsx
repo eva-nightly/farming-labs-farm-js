@@ -1,5 +1,6 @@
 import React from 'react';
 
+// @uxid examples/basic/src/app/boundaries/suspense/delayed-content::DelayedContent
 export default function DelayedContent() {
   return (
     <div className="rounded-lg border border-green-200 bg-green-50 p-4" data-testid="suspense-content">

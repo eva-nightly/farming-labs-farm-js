@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     "A production dashboard and standard 1,000-row benchmark for the Farm React compiler.",
 };
 
+// @uxid examples/react-compiler-dashboard/src/app/layout::RootLayout
 export default function RootLayout({ children }: { children?: ReactNode }) {
   return <>{children}</>;
 }

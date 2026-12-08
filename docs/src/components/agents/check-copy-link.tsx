@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
  * "Copy link" on a report: the check page for its site, which runs the check again when opened.
  * Copying needs JavaScript, so the button appears once hydrated.
  */
+// @uxid docs/src/components/agents/check-copy-link::AgentCheckCopyLink
 export function AgentCheckCopyLink({ path }: { path: string }) {
   const [ready, setReady] = useState(false);
   const [copy, setCopy] = useState<"idle" | "copied" | "failed">("idle");
@@ -17,7 +18,7 @@ export function AgentCheckCopyLink({ path }: { path: string }) {
   }, [copy]);
 
   return (
-    <button
+    <button /* @uxid docs/src/components/agents/check-copy-link::AgentCheckCopyLink.button */
       type="button"
       hidden={!ready}
       onClick={() =>

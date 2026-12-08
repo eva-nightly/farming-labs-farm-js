@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   description: "Learn about Farm.js - a full-stack framework built on Vite",
 };
 
+// @uxid examples/basic/src/app/about/page::AboutPage
 export default function AboutPage({ params, searchParams }: PageProps) {
   return (
     <div className="max-w-4xl mx-auto space-y-8">
@@ -68,10 +69,10 @@ export default function AboutPage({ params, searchParams }: PageProps) {
       </div>
 
       <div className="flex gap-4">
-        <Link href="/" className="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-medium">
+        <Link /* @uxid examples/basic/src/app/about/page::AboutPage.link */ href="/" className="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-medium">
           ← Back to Home
         </Link>
-        <Link href="/users/123?tab=profile" className="inline-flex items-center px-6 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors font-medium">
+        <Link /* @uxid examples/basic/src/app/about/page::AboutPage.link-2 */ href="/users/123?tab=profile" className="inline-flex items-center px-6 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors font-medium">
           Try Dynamic Route →
         </Link>
       </div>
@@ -79,6 +80,7 @@ export default function AboutPage({ params, searchParams }: PageProps) {
   )
 }
 
+// @uxid examples/basic/src/app/about/page::Feature
 function Feature({ title, description }: { title: string; description: string }) {
   return (
     <div className="flex items-start gap-3">

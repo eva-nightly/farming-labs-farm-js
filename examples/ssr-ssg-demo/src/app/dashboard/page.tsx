@@ -14,6 +14,7 @@
 
 import { useState, useEffect } from "react";
 
+// @uxid examples/ssr-ssg-demo/src/app/dashboard/page::DashboardPage
 export default function DashboardPage() {
   const [count, setCount] = useState(0);
   const [lastUpdated, setLastUpdated] = useState<string>("");
@@ -78,7 +79,7 @@ export default function DashboardPage() {
         </p>
 
         <div className="flex items-center gap-4">
-          <button
+          <button /* @uxid examples/ssr-ssg-demo/src/app/dashboard/page::DashboardPage-8.button */
             onClick={() => setCount(c => c - 1)}
             className="px-4 py-2 bg-gray-200 hover:bg-gray-300 rounded-lg font-bold"
           >
@@ -87,7 +88,7 @@ export default function DashboardPage() {
           <span className="text-4xl font-bold text-gray-900 w-20 text-center">
             {count}
           </span>
-          <button
+          <button /* @uxid examples/ssr-ssg-demo/src/app/dashboard/page::DashboardPage-8.button-2 */
             onClick={() => setCount(c => c + 1)}
             className="px-4 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg font-bold"
           >

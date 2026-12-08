@@ -5,6 +5,7 @@ async function loadItems(): Promise<string[]> {
   return ["first", "second"];
 }
 
+// @uxid examples/server-components/src/app/async/page::AsyncPage
 export default async function AsyncPage() {
   const items = await loadItems();
   return (

@@ -26,6 +26,7 @@ const presetRows = [
   },
 ];
 
+// @uxid examples/deployment-presets/src/app/page::DeploymentPresetShowcase
 export default function DeploymentPresetShowcase() {
   return (
     <main style={{ fontFamily: "system-ui, sans-serif", padding: "48px", lineHeight: 1.5 }}>

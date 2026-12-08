@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 
 /** "Copy prompt to fix" on a report. Copying needs JavaScript, so the button appears once hydrated. */
+// @uxid docs/src/components/agents/check-copy-prompt::AgentCheckCopyPrompt
 export function AgentCheckCopyPrompt({
   prompt,
   className,
@@ -21,6 +22,7 @@ export function AgentCheckCopyPrompt({
 }
 
 /** A button that copies `text`, shown once hydrated. */
+// @uxid docs/src/components/agents/check-copy-prompt::AgentCheckCopyText
 export function AgentCheckCopyText({
   text,
   label,
@@ -42,7 +44,7 @@ export function AgentCheckCopyText({
   }, [copy]);
 
   return (
-    <button
+    <button /* @uxid docs/src/components/agents/check-copy-prompt::AgentCheckCopyText.button */
       type="button"
       className={className}
       hidden={!ready}

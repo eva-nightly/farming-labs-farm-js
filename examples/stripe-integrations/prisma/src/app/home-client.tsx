@@ -89,6 +89,7 @@ function getPlanProduct(
   );
 }
 
+// @uxid examples/stripe-integrations/prisma/src/app/home-client::HomeClient
 export function HomeClient() {
   const [customerEmail, setCustomerEmail] = useState("");
   const [billingCycle, setBillingCycle] = useState<BillingCycle>("month");
@@ -208,15 +209,15 @@ export function HomeClient() {
         <section className="card w-full">
           <h2>Auth + Generate</h2>
           <div className="link-grid">
-            <a className="nav-card" href="/sign-in">
+            <a /* @uxid examples/stripe-integrations/prisma/src/app/home-client::HomeClient-11.link */ className="nav-card" href="/sign-in">
               <strong>Sign In</strong>
               <span>Use the Better Auth client to create a session.</span>
             </a>
-            <a className="nav-card" href="/sign-up">
+            <a /* @uxid examples/stripe-integrations/prisma/src/app/home-client::HomeClient-11.link-2 */ className="nav-card" href="/sign-up">
               <strong>Sign Up</strong>
               <span>Create a local user through Better Auth.</span>
             </a>
-            <a className="nav-card" href="/dashboard">
+            <a /* @uxid examples/stripe-integrations/prisma/src/app/home-client::HomeClient-11.link-3 */ className="nav-card" href="/dashboard">
               <strong>Dashboard</strong>
               <span>Verify the session is readable inside the app.</span>
             </a>
@@ -241,7 +242,7 @@ export function HomeClient() {
 
             <div className="billing-toggle" aria-label="Billing cycle">
               {(["month", "year"] as const).map((cycle) => (
-                <button
+                <button /* @uxid examples/stripe-integrations/prisma/src/app/home-client::HomeClient-11.button */
                   key={cycle}
                   className={`toggle-button${billingCycle === cycle ? " is-active" : ""}`}
                   type="button"
@@ -326,24 +327,24 @@ export function HomeClient() {
                   <div className="plan-footer">
                     {plan.id === "free" ? (
                       signedIn ? (
-                        <button className="secondary-button" type="button" disabled={isCurrentPlan}>
+                        <button /* @uxid examples/stripe-integrations/prisma/src/app/home-client::HomeClient-11.button-2 */ className="secondary-button" type="button" disabled={isCurrentPlan}>
                           {isCurrentPlan ? "Current Plan" : "Included"}
                         </button>
                       ) : (
-                        <a className="secondary-link" href="/sign-up">
+                        <a /* @uxid examples/stripe-integrations/prisma/src/app/home-client::HomeClient-11.link-4 */ className="secondary-link" href="/sign-up">
                           Get Started
                         </a>
                       )
                     ) : !signedIn ? (
-                      <a className="primary-link" href="/sign-up">
+                      <a /* @uxid examples/stripe-integrations/prisma/src/app/home-client::HomeClient-11.link-5 */ className="primary-link" href="/sign-up">
                         Create Account
                       </a>
                     ) : !product ? (
-                      <button className="secondary-button" type="button" disabled>
+                      <button /* @uxid examples/stripe-integrations/prisma/src/app/home-client::HomeClient-11.button-3 */ className="secondary-button" type="button" disabled>
                         Unavailable
                       </button>
                     ) : (
-                      <button
+                      <button /* @uxid examples/stripe-integrations/prisma/src/app/home-client::HomeClient-11.button-4 */
                         className="primary-button"
                         type="button"
                         onClick={() => void handleCheckout(product.id)}

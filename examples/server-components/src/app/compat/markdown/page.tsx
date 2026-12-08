@@ -1,6 +1,7 @@
 import Markdown from "react-markdown";
 
 // react-markdown is ESM-only and renders on the server, with no client code.
+// @uxid examples/server-components/src/app/compat/markdown/page::MarkdownPage
 export default function MarkdownPage() {
   return (
     <article data-testid="markdown">

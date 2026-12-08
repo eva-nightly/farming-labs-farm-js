@@ -2,6 +2,7 @@ export const runtime = "auto";
 export const regions = ["iad1", "fra1"];
 export const maxDuration = 30;
 
+// @uxid examples/deployment-presets/src/app/reports/page::ReportsPage
 export default function ReportsPage() {
   return (
     <main style={{ fontFamily: "system-ui, sans-serif", padding: "48px", lineHeight: 1.5 }}>

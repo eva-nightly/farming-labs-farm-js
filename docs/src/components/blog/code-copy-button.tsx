@@ -13,6 +13,7 @@ const STATUS: Record<CopyState, string> = {
 };
 
 /** The copy chip on a blog code block. The server highlights the code; this only copies it. */
+// @uxid docs/src/components/blog/code-copy-button::BlogCodeCopy
 export function BlogCodeCopy({ text, label }: { text: string; label: string }) {
   // Hidden until hydrated: without JavaScript the button could not copy anything.
   const [ready, setReady] = useState(false);
@@ -41,7 +42,7 @@ export function BlogCodeCopy({ text, label }: { text: string; label: string }) {
 
   return (
     <>
-      <button
+      <button /* @uxid docs/src/components/blog/code-copy-button::BlogCodeCopy.button */
         type="button"
         className="blog-code-copy"
         data-state={state === "idle" ? undefined : state}
@@ -55,7 +56,7 @@ export function BlogCodeCopy({ text, label }: { text: string; label: string }) {
         <Check className="blog-copy-check" size={14} strokeWidth={1.8} aria-hidden />
         <span data-copy-label>{LABELS[state]}</span>
       </button>
-      <span className="sr-only" role="status" data-copy-status>
+      <span /* @uxid docs/src/components/blog/code-copy-button::BlogCodeCopy.span */ className="sr-only" role="status" data-copy-status>
         {STATUS[state]}
       </span>
     </>

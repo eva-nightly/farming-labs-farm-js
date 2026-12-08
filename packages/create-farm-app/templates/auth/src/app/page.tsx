@@ -1,6 +1,7 @@
 import { auth } from "@farm.js/auth/server";
 import { ResourceLinks } from "../components/resource-links";
 
+// @uxid packages/create-farm-app/templates/auth/src/app/page::HomePage
 export default async function HomePage() {
   const session = await auth.session();
 

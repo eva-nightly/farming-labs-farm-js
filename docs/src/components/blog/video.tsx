@@ -18,6 +18,7 @@ type BlogVideoProps = {
  * corner squares and a legend in its top border. Only the poster loads until
  * someone presses play.
  */
+// @uxid docs/src/components/blog/video::BlogVideo
 export function BlogVideo({ src, poster, title, duration, caption, captions }: BlogVideoProps) {
   return (
     <figure className="blog-video">
@@ -48,7 +49,7 @@ export function BlogVideo({ src, poster, title, duration, caption, captions }: B
               srcLang={captions.srcLang}
             />
           ) : null}
-          <a href={src}>Download the video</a>
+          <a /* @uxid docs/src/components/blog/video::BlogVideo.link */ href={src}>Download the video</a>
         </video>
       </div>
       {caption ? <figcaption>{caption}</figcaption> : null}

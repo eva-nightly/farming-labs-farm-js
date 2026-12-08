@@ -122,6 +122,7 @@ function shown(context: MobileShellContext, file: string): string {
 /** The commands that install and open the debug app, for when nothing is connected. */
 function runInstructions(context: MobileShellContext): string {
   const component = `${context.mobile.id}/${MAIN_ACTIVITY}`;
+  // @uxid packages/farm-mobile/src/android/index::runInstructions.prompt
   return [
     "Start an emulator (emulator -avd <name>) or connect a device, then:",
     `  cd ${shown(context, context.projectDir)} && ./gradlew installDebug`,

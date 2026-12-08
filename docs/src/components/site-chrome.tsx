@@ -101,6 +101,7 @@ function cx(...classes: Array<string | false | null | undefined>) {
 }
 
 // Decorative and never the largest paint: low priority keeps React from preloading each one.
+// @uxid docs/src/components/site-chrome::BrandIcon
 function BrandIcon({ src, className }: { src: string; className?: string }) {
   return (
     <img
@@ -114,13 +115,15 @@ function BrandIcon({ src, className }: { src: string; className?: string }) {
   );
 }
 
+// @uxid docs/src/components/site-chrome::GithubIcon
 function GithubIcon({ className }: { className?: string }) {
   return <BrandIcon className={className} src={githubIconUrl} />;
 }
 
+// @uxid docs/src/components/site-chrome::HeaderIconLink
 function HeaderIconLink({ href, label, src }: { href: string; label: string; src: string }) {
   return (
-    <a aria-label={label} className={iconLinkClass} href={href} title={label}>
+    <a /* @uxid docs/src/components/site-chrome::HeaderIconLink.link */ aria-label={label} className={iconLinkClass} href={href} title={label}>
       <BrandIcon
         className="size-3.5 opacity-48 transition-opacity duration-150 group-hover:opacity-100"
         src={src}
@@ -132,11 +135,12 @@ function HeaderIconLink({ href, label, src }: { href: string; label: string; src
 // GitHub stars as a nav cell, in the nav's "01 / Guide" grammar: icon / 684 stars. The count
 // reads NO_READING until it arrives, then scrambles into it, and again on hover or focus. The
 // count and label keep room for a four-character count, so the header never shifts.
+// @uxid docs/src/components/site-chrome::GithubStars
 function GithubStars({ stars }: { stars: number | null | undefined }) {
   const count = typeof stars === "number" ? formatCount(stars) : undefined;
   const { ref, replay } = useScrambledText(count);
   return (
-    <a
+    <a /* @uxid docs/src/components/site-chrome::GithubStars.link */
       aria-label={count ? `Farm.js on GitHub, ${count} stars` : "Open Farm.js on GitHub"}
       className={statLinkClass}
       href={githubUrl}
@@ -162,6 +166,7 @@ function GithubStars({ stars }: { stars: number | null | undefined }) {
   );
 }
 
+// @uxid docs/src/components/site-chrome::IndexedLabel
 export function IndexedLabel({
   index,
   icon: Icon,
@@ -183,9 +188,10 @@ export function IndexedLabel({
   );
 }
 
+// @uxid docs/src/components/site-chrome::Wordmark
 function Wordmark({ className }: { className?: string }) {
   return (
-    <a
+    <a /* @uxid docs/src/components/site-chrome::Wordmark.link */
       aria-label="Farm.js home"
       className={cx(
         "shrink-0 font-mono font-normal uppercase tracking-normal text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white",
@@ -198,9 +204,10 @@ function Wordmark({ className }: { className?: string }) {
   );
 }
 
+// @uxid docs/src/components/site-chrome::FarmingLabsBrand
 function FarmingLabsBrand() {
   return (
-    <a
+    <a /* @uxid docs/src/components/site-chrome::FarmingLabsBrand.link */
       aria-label="Farming Labs brand assets"
       className="flex shrink-0 items-center text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
       href="https://www.farming-labs.dev/brand"
@@ -211,6 +218,7 @@ function FarmingLabsBrand() {
   );
 }
 
+// @uxid docs/src/components/site-chrome::BrandLockup
 function BrandLockup() {
   return (
     <div className="flex min-w-0 items-center gap-2.5">
@@ -220,11 +228,12 @@ function BrandLockup() {
   );
 }
 
+// @uxid docs/src/components/site-chrome::AnnouncementBar
 export function AnnouncementBar() {
   return (
     <div className="farm-announcement flex min-h-7 flex-wrap items-center justify-center gap-x-2 border-b border-white/12 px-4 font-mono text-[10px] font-normal uppercase tracking-normal">
       <span>Farm.js 0.2 is out</span>
-      <a
+      <a /* @uxid docs/src/components/site-chrome::AnnouncementBar.link */
         className="inline-flex min-h-7 shrink-0 items-center text-white/80 underline decoration-white/40 underline-offset-2 hover:text-white hover:decoration-white active:text-white/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         href={ANNOUNCED_POST_HREF}
       >
@@ -234,6 +243,7 @@ export function AnnouncementBar() {
   );
 }
 
+// @uxid docs/src/components/site-chrome::SiteHeader
 export function SiteHeader({ activePage }: { activePage?: "blog" | "agents" }) {
   const stats = useSiteStats();
   return (
@@ -248,7 +258,7 @@ export function SiteHeader({ activePage }: { activePage?: "blog" | "agents" }) {
           className="hidden min-w-0 flex-1 items-stretch border-l border-white/12 xl:flex"
         >
           {navItems.map((item) => (
-            <a
+            <a /* @uxid docs/src/components/site-chrome::SiteHeader.link */
               key={item.label}
               aria-current={activePage && item.href === `/${activePage}` ? "page" : undefined}
               className="farm-nav-link font-mono"
@@ -260,9 +270,9 @@ export function SiteHeader({ activePage }: { activePage?: "blog" | "agents" }) {
         </nav>
 
         <div className="ml-auto hidden shrink-0 items-stretch xl:flex">
-          <HeaderIconLink href={xUrl} label="Farming Labs on X" src={xIconUrl} />
+          <HeaderIconLink /* @uxid docs/src/components/site-chrome::SiteHeader.headericonlink */ href={xUrl} label="Farming Labs on X" src={xIconUrl} />
           <GithubStars stars={stats?.stars} />
-          <a
+          <a /* @uxid docs/src/components/site-chrome::SiteHeader.link-2 */
             className="inline-flex h-11 items-center gap-1.5 border-l border-white/12 bg-white bg-clip-padding px-5 font-mono text-[10px] font-normal uppercase tracking-normal text-black transition-colors duration-150 hover:bg-white/88 focus-visible:z-10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-white"
             href="/docs"
           >
@@ -272,10 +282,10 @@ export function SiteHeader({ activePage }: { activePage?: "blog" | "agents" }) {
         </div>
 
         <div className="ml-auto flex shrink-0 items-stretch xl:hidden">
-          <HeaderIconLink href={xUrl} label="Farming Labs on X" src={xIconUrl} />
-          <HeaderIconLink href={githubUrl} label="Farm.js on GitHub" src={githubIconUrl} />
-          <details className="group relative border-l border-white/12">
-            <summary className="grid size-11 cursor-pointer list-none place-items-center text-white transition-colors hover:bg-white/[0.04] [&::-webkit-details-marker]:hidden">
+          <HeaderIconLink /* @uxid docs/src/components/site-chrome::SiteHeader.headericonlink-2 */ href={xUrl} label="Farming Labs on X" src={xIconUrl} />
+          <HeaderIconLink /* @uxid docs/src/components/site-chrome::SiteHeader.headericonlink-3 */ href={githubUrl} label="Farm.js on GitHub" src={githubIconUrl} />
+          <details /* @uxid docs/src/components/site-chrome::SiteHeader.details */ className="group relative border-l border-white/12">
+            <summary /* @uxid docs/src/components/site-chrome::SiteHeader.summary */ className="grid size-11 cursor-pointer list-none place-items-center text-white transition-colors hover:bg-white/[0.04] [&::-webkit-details-marker]:hidden">
               <span className="sr-only">Open navigation</span>
               <Menu aria-hidden className="size-4 group-open:hidden" strokeWidth={1.5} />
               <X aria-hidden className="hidden size-4 group-open:block" strokeWidth={1.5} />
@@ -286,7 +296,7 @@ export function SiteHeader({ activePage }: { activePage?: "blog" | "agents" }) {
             >
               {[...navItems, { index: "07", label: "Docs", href: "/docs", icon: BookOpenText }].map(
                 (item) => (
-                  <a
+                  <a /* @uxid docs/src/components/site-chrome::SiteHeader.link-3 */
                     key={item.label}
                     aria-current={activePage && item.href === `/${activePage}` ? "page" : undefined}
                     className="farm-menu-link font-mono"
@@ -306,6 +316,7 @@ export function SiteHeader({ activePage }: { activePage?: "blog" | "agents" }) {
 
 type FooterLink = readonly [label: string, href: string];
 
+// @uxid docs/src/components/site-chrome::FooterActionLink
 function FooterActionLink({
   brand,
   href,
@@ -320,7 +331,7 @@ function FooterActionLink({
   const DirectionIcon = href.startsWith("http") ? ArrowUpRight : ArrowRight;
 
   return (
-    <a className="farm-footer-row group font-mono" href={href}>
+    <a /* @uxid docs/src/components/site-chrome::FooterActionLink.link */ className="farm-footer-row group font-mono" href={href}>
       <span className="flex min-w-0 items-center gap-2">
         {brand ? (
           <BrandIcon className="size-3.5 shrink-0 opacity-72" src={brand} />
@@ -338,6 +349,7 @@ function FooterActionLink({
   );
 }
 
+// @uxid docs/src/components/site-chrome::FooterLinksGroup
 function FooterLinksGroup({ title, links }: { title: string; links: readonly FooterLink[] }) {
   return (
     <div className="px-4 py-4 md:min-h-[154px]">
@@ -351,7 +363,7 @@ function FooterLinksGroup({ title, links }: { title: string; links: readonly Foo
 
           return (
             <li key={label}>
-              <a className="farm-footer-link group font-mono" href={href}>
+              <a /* @uxid docs/src/components/site-chrome::FooterLinksGroup.link */ className="farm-footer-link group font-mono" href={href}>
                 <span className="flex items-center gap-2">
                   {isGitHub ? <GithubIcon className="size-3.5 opacity-72" /> : null}
                   <span>{label}</span>
@@ -370,6 +382,7 @@ function FooterLinksGroup({ title, links }: { title: string; links: readonly Foo
   );
 }
 
+// @uxid docs/src/components/site-chrome::SiteFooter
 export function SiteFooter() {
   return (
     <footer className="w-full">
@@ -386,7 +399,7 @@ export function SiteFooter() {
         </div>
         {footerGroups.map((group) => (
           <div key={group.title}>
-            <FooterActionLink
+            <FooterActionLink /* @uxid docs/src/components/site-chrome::SiteFooter.footeractionlink */
               brand={group.brand}
               href={group.action[1]}
               icon={group.icon}
@@ -400,7 +413,7 @@ export function SiteFooter() {
         <span className="flex flex-wrap items-center gap-x-4 gap-y-2">
           <span>&copy; {new Date().getFullYear()} Farm.js</span>
           {companyLinks.map(([label, href]) => (
-            <a
+            <a /* @uxid docs/src/components/site-chrome::SiteFooter.link */
               key={href}
               className="transition-colors duration-150 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               href={href}
@@ -409,7 +422,7 @@ export function SiteFooter() {
             </a>
           ))}
         </span>
-        <a
+        <a /* @uxid docs/src/components/site-chrome::SiteFooter.link-2 */
           className="inline-flex items-center gap-1.5 transition-colors duration-150 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           href="https://www.farming-labs.dev"
         >

@@ -15,6 +15,7 @@ export const metadata = {
 
 const art = POST_ART[agentNativePost.href];
 
+// @uxid docs/src/app/blog/agent-native/layout::AgentNativePostLayout
 export default function AgentNativePostLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

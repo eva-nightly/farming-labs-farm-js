@@ -1,5 +1,6 @@
 import { ThemeLabel } from "../../components/theme";
 
+// @uxid examples/server-components/src/app/context/page::ContextPage
 export default function ContextPage() {
   return (
     <section>

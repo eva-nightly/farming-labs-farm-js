@@ -8,6 +8,7 @@ export const dynamic = "force-dynamic";
 // component whose forms post server actions, which run on the server as a browser's would.
 export const mobile = { native: true } satisfies FarmMobilePageConfig;
 
+// @uxid examples/server-components/src/app/native/page::NativePage
 export default function NativePage() {
   async function addUrgent(formData: FormData) {
     "use server";
@@ -23,13 +24,13 @@ export default function NativePage() {
           <li key={index}>{note}</li>
         ))}
       </ul>
-      <form action={addNote}>
-        <input name="title" aria-label="Note" />
-        <button type="submit">Add note</button>
+      <form /* @uxid examples/server-components/src/app/native/page::NativePage.form */ action={addNote}>
+        <input /* @uxid examples/server-components/src/app/native/page::NativePage.title */ name="title" aria-label="Note" />
+        <button /* @uxid examples/server-components/src/app/native/page::NativePage.button */ type="submit">Add note</button>
       </form>
-      <form action={addUrgent}>
-        <input name="title" aria-label="Urgent note" />
-        <button type="submit">Add urgent</button>
+      <form /* @uxid examples/server-components/src/app/native/page::NativePage.form-2 */ action={addUrgent}>
+        <input /* @uxid examples/server-components/src/app/native/page::NativePage.title-2 */ name="title" aria-label="Urgent note" />
+        <button /* @uxid examples/server-components/src/app/native/page::NativePage.button-2 */ type="submit">Add urgent</button>
       </form>
     </section>
   );

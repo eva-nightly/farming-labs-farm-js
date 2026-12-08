@@ -26,6 +26,7 @@ const initialProjects: NestedProject[] = Array.from({ length: 256 }, (_, project
 
 let nestedKeyedOwnerExecutions = 0;
 
+// @uxid examples/react-compiler/src/components/nested-keyed-row-experiment::NestedKeyedRowExperiment
 export function NestedKeyedRowExperiment() {
   const [projects, setProjects] = useState(initialProjects);
   const [updates, setUpdates] = useState(0);
@@ -111,10 +112,10 @@ export function NestedKeyedRowExperiment() {
       </dl>
 
       <div className="heavy-controls composable-controls">
-        <button data-action="nested-keyed-reorder" type="button" onClick={reorderBothLevels}>
+        <button /* @uxid examples/react-compiler/src/components/nested-keyed-row-experiment::NestedKeyedRowExperiment.button */ data-action="nested-keyed-reorder" type="button" onClick={reorderBothLevels}>
           Reorder both levels <span aria-hidden="true">↗</span>
         </button>
-        <button data-action="nested-keyed-replace" type="button" onClick={replaceOneInnerRow}>
+        <button /* @uxid examples/react-compiler/src/components/nested-keyed-row-experiment::NestedKeyedRowExperiment.button-2 */ data-action="nested-keyed-replace" type="button" onClick={replaceOneInnerRow}>
           Replace one task
         </button>
       </div>

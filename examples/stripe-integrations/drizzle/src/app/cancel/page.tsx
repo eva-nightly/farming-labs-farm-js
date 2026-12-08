@@ -1,3 +1,4 @@
+// @uxid examples/stripe-integrations/drizzle/src/app/cancel/page::CancelPage
 export default function CancelPage() {
   return (
     <main className="page-shell">
@@ -9,10 +10,10 @@ export default function CancelPage() {
           start another checkout session at any time.
         </p>
         <div className="action-row">
-          <a className="primary-link" href="/">
+          <a /* @uxid examples/stripe-integrations/drizzle/src/app/cancel/page::CancelPage-4.link */ className="primary-link" href="/">
             Return Home
           </a>
-          <a className="secondary-link" href="/success?portal=1">
+          <a /* @uxid examples/stripe-integrations/drizzle/src/app/cancel/page::CancelPage-4.link-2 */ className="secondary-link" href="/success?portal=1">
             Preview Success Layout
           </a>
         </div>

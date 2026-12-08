@@ -54,6 +54,7 @@ export interface NormalizedReactCompilerOptions {
   compiledRoot: boolean;
 }
 
+// @uxid packages/farm-react/src/index::DEFAULT_COMPILER_DIRECTIVE
 export const DEFAULT_COMPILER_DIRECTIVE = "use compiler";
 export const DEFAULT_COMPILER_REPORT_FILE = ".farm/react-compiler.json";
 

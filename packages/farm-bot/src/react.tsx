@@ -15,6 +15,7 @@ export interface BotCheckProps extends BotWidgetOptions {
 }
 
 /** The bot check widget. Put it inside the form it protects. */
+// @uxid packages/farm-bot/src/react::BotCheck
 export const BotCheck = forwardRef<BotCheckHandle, BotCheckProps>(function BotCheck(props, ref) {
   const element = useRef<HTMLDivElement>(null);
   const widget = useRef<BotWidget | null>(null);

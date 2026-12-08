@@ -21,6 +21,7 @@ function scheduleLabel(product: StripeCatalogProduct) {
   return `${product.interval}ly`;
 }
 
+// @uxid examples/stripe-integration/src/app/home-client::HomeClient
 export function HomeClient() {
   const [customerEmail, setCustomerEmail] = useState("demo@farmjs.dev");
   const [pendingProductId, setPendingProductId] = useState<string | null>(null);
@@ -103,9 +104,9 @@ export function HomeClient() {
       <section className="playground-grid">
         <section className="card">
           <h2>Checkout</h2>
-          <label className="field">
+          <label /* @uxid examples/stripe-integration/src/app/home-client::HomeClient-8.label */ className="field">
             <span>Customer Email</span>
-            <input
+            <input /* @uxid examples/stripe-integration/src/app/home-client::HomeClient-8.email */
               className="input"
               type="email"
               value={customerEmail}
@@ -129,7 +130,7 @@ export function HomeClient() {
               </div>
               <div className="product-footer">
                 <div className="product-price">$0</div>
-                <a className="secondary-link" href="/">
+                <a /* @uxid examples/stripe-integration/src/app/home-client::HomeClient-8.link */ className="secondary-link" href="/">
                   Current App Plan
                 </a>
               </div>
@@ -156,7 +157,7 @@ export function HomeClient() {
                         ? ` / ${product.interval}`
                         : ""}
                     </div>
-                    <button
+                    <button /* @uxid examples/stripe-integration/src/app/home-client::HomeClient-8.button */
                       className="primary-button"
                       type="button"
                       onClick={() => void handleCheckout(product.id)}

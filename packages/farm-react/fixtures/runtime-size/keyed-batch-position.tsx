@@ -16,6 +16,7 @@ interface BatchPositionTableProps {
   incoming: Row[];
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-batch-position::BatchPositionTable
 export function BatchPositionTable({ incoming }: BatchPositionTableProps) {
   const [rows, setRows] = useState<Row[]>([
     { id: 1, label: "Alpha" },
@@ -23,7 +24,7 @@ export function BatchPositionTable({ incoming }: BatchPositionTableProps) {
   ]);
   return (
     <main>
-      <button onClick={() => setRows((current) => current.toSpliced(1, 0, ...incoming))}>
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-batch-position::BatchPositionTable.button */ onClick={() => setRows((current) => current.toSpliced(1, 0, ...incoming))}>
         Insert rows
       </button>
       <ul>

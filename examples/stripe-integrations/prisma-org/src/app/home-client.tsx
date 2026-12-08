@@ -190,6 +190,7 @@ function getYearlyPlanDiscount(
   };
 }
 
+// @uxid examples/stripe-integrations/prisma-org/src/app/home-client::HomeClient
 export function HomeClient() {
   const [customerEmail, setCustomerEmail] = useState("");
   const [activeOrganizationName, setActiveOrganizationName] = useState<string | null>(null);
@@ -359,15 +360,15 @@ export function HomeClient() {
         <section className="card">
           <h2>Org Billing Setup</h2>
           <div className="link-grid">
-            <a className="nav-card" href="/sign-in">
+            <a /* @uxid examples/stripe-integrations/prisma-org/src/app/home-client::HomeClient-10.link */ className="nav-card" href="/sign-in">
               <strong>Sign In</strong>
               <span>Use Better Auth to load the current session and active organization.</span>
             </a>
-            <a className="nav-card" href="/sign-up">
+            <a /* @uxid examples/stripe-integrations/prisma-org/src/app/home-client::HomeClient-10.link-2 */ className="nav-card" href="/sign-up">
               <strong>Sign Up</strong>
               <span>Create a local user, then create or join an organization.</span>
             </a>
-            <a className="nav-card" href="/dashboard">
+            <a /* @uxid examples/stripe-integrations/prisma-org/src/app/home-client::HomeClient-10.link-3 */ className="nav-card" href="/dashboard">
               <strong>Org Dashboard</strong>
               <span>Create orgs, invite members, and inspect usage-backed billing limits.</span>
             </a>
@@ -410,7 +411,7 @@ export function HomeClient() {
 
             <div className="billing-toggle" aria-label="Billing cycle">
               {(["month", "year"] as const).map((cycle) => (
-                <button
+                <button /* @uxid examples/stripe-integrations/prisma-org/src/app/home-client::HomeClient-10.button */
                   key={cycle}
                   className={`toggle-button${billingCycle === cycle ? " is-active" : ""}`}
                   type="button"
@@ -546,7 +547,7 @@ export function HomeClient() {
                   ) : null}
 
                   {plan.id === "free" ? (
-                    <a className="secondary-link" href="/dashboard">
+                    <a /* @uxid examples/stripe-integrations/prisma-org/src/app/home-client::HomeClient-10.link-4 */ className="secondary-link" href="/dashboard">
                       Manage Organizations
                     </a>
                   ) : (
@@ -559,7 +560,7 @@ export function HomeClient() {
                       ) : null}
                       <div className="pricing-action-row">
                         {canStartTrial ? (
-                          <button
+                          <button /* @uxid examples/stripe-integrations/prisma-org/src/app/home-client::HomeClient-10.button-2 */
                             className="primary-button"
                             disabled={!canCheckout || pendingCheckoutKey === trialButtonKey}
                             onClick={() => product && void handleCheckout(product.id, "trial")}
@@ -570,7 +571,7 @@ export function HomeClient() {
                               : `Start ${product?.trialDays}-Day Trial`}
                           </button>
                         ) : null}
-                        <button
+                        <button /* @uxid examples/stripe-integrations/prisma-org/src/app/home-client::HomeClient-10.button-3 */
                           className={canStartTrial ? "secondary-button" : "primary-button"}
                           disabled={!canCheckout || isCurrentProduct || pendingCheckoutKey === subscribeButtonKey}
                           onClick={() => product && void handleCheckout(product.id, "subscribe")}

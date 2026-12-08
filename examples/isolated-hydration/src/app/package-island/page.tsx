@@ -1,5 +1,6 @@
 import { PackageButton } from "@farm-example/ui-kit";
 
+// @uxid examples/isolated-hydration/src/app/package-island/page::PackageIslandPage
 export default function PackageIslandPage() {
   return (
     <main>

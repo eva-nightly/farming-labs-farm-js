@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 
+// @uxid examples/isolated-hydration/src/app/slots/layout::SlotsLayout
 export default function SlotsLayout({
   children,
   panel,

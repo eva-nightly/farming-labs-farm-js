@@ -1,3 +1,4 @@
+// @uxid examples/mobile/src/app/(styled)/map/page::MapPage
 export default function MapPage() {
   return (
     <>

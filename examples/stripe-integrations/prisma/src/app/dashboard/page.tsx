@@ -11,6 +11,7 @@ type SessionState =
   | { status: "unauthorized" }
   | { status: "ready"; user: { email: string; name: string } };
 
+// @uxid examples/stripe-integrations/prisma/src/app/dashboard/page::DashboardPage
 export default function DashboardPage() {
   const [session, setSession] = useState<SessionState>({ status: "loading" });
   const [billingHistory, setBillingHistory] = useState<BillingHistoryEntry[]>([]);
@@ -68,7 +69,7 @@ export default function DashboardPage() {
         {session.status === "unauthorized" ? (
           <>
             <p>You need to sign in before accessing the dashboard.</p>
-            <a className="primary-link" href="/sign-in">
+            <a /* @uxid examples/stripe-integrations/prisma/src/app/dashboard/page::DashboardPage-11.link */ className="primary-link" href="/sign-in">
               Go to Sign In
             </a>
           </>
@@ -120,10 +121,10 @@ export default function DashboardPage() {
               )}
             </div>
             <div className="action-row">
-              <button className="primary-button" onClick={logout} type="button">
+              <button /* @uxid examples/stripe-integrations/prisma/src/app/dashboard/page::DashboardPage-11.button */ className="primary-button" onClick={logout} type="button">
                 Logout
               </button>
-              <a className="secondary-link" href="/">
+              <a /* @uxid examples/stripe-integrations/prisma/src/app/dashboard/page::DashboardPage-11.link-2 */ className="secondary-link" href="/">
                 Back to Stripe Demo
               </a>
             </div>

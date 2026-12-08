@@ -2,19 +2,21 @@ import { useState } from "react";
 import { block, For } from "million/react";
 import { buildRows, type Row } from "./workload";
 
+// @uxid benchmarks/react-optimizer/src/bench-million-block::RowView
 function RowView(props: { index: number; row: Row; selected: number }) {
   const { index, row, selected } = props;
   return (
     <div className={index === selected % 1_000 ? "row selected" : "row"} data-row-id={row.id}>
       <span>{row.id}</span>
       <strong>{row.label}</strong>
-      <input aria-label={`Draft for row ${row.id}`} />
+      <input /* @uxid benchmarks/react-optimizer/src/bench-million-block::RowView.input */ aria-label={`Draft for row ${row.id}`} />
     </div>
   );
 }
 
 const MillionRow = block(RowView);
 
+// @uxid benchmarks/react-optimizer/src/bench-million-block::Bench
 export function Bench() {
   const [rows, setRows] = useState<Row[]>([]);
   const [selected, setSelected] = useState(0);
@@ -43,25 +45,25 @@ export function Bench() {
   return (
     <main data-bench-root="ready">
       <div className="controls">
-        <button id="create" onClick={create} type="button">
+        <button /* @uxid benchmarks/react-optimizer/src/bench-million-block::Bench-2.button */ id="create" onClick={create} type="button">
           Create 1,000 rows
         </button>
-        <button id="update" onClick={update} type="button">
+        <button /* @uxid benchmarks/react-optimizer/src/bench-million-block::Bench-2.button-2 */ id="update" onClick={update} type="button">
           Update every 10th
         </button>
-        <button id="select" onClick={select} type="button">
+        <button /* @uxid benchmarks/react-optimizer/src/bench-million-block::Bench-2.button-3 */ id="select" onClick={select} type="button">
           Select next
         </button>
-        <button id="swap" onClick={swap} type="button">
+        <button /* @uxid benchmarks/react-optimizer/src/bench-million-block::Bench-2.button-4 */ id="swap" onClick={swap} type="button">
           Swap rows
         </button>
-        <button id="append" onClick={append} type="button">
+        <button /* @uxid benchmarks/react-optimizer/src/bench-million-block::Bench-2.button-5 */ id="append" onClick={append} type="button">
           Append 100 rows
         </button>
-        <button id="remove" onClick={remove} type="button">
+        <button /* @uxid benchmarks/react-optimizer/src/bench-million-block::Bench-2.button-6 */ id="remove" onClick={remove} type="button">
           Remove every 10th
         </button>
-        <button id="clear" onClick={clear} type="button">
+        <button /* @uxid benchmarks/react-optimizer/src/bench-million-block::Bench-2.button-7 */ id="clear" onClick={clear} type="button">
           Clear
         </button>
       </div>

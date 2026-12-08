@@ -3,6 +3,7 @@ import { addTodo } from "./actions";
 
 export const dynamic = "force-dynamic";
 
+// @uxid examples/server-components/src/app/action/page::ActionPage
 export default function ActionPage() {
   return (
     <section>
@@ -12,9 +13,9 @@ export default function ActionPage() {
           <li key={index}>{todo}</li>
         ))}
       </ul>
-      <form action={addTodo}>
-        <input name="title" aria-label="Title" />
-        <button type="submit">Add</button>
+      <form /* @uxid examples/server-components/src/app/action/page::ActionPage.form */ action={addTodo}>
+        <input /* @uxid examples/server-components/src/app/action/page::ActionPage.title */ name="title" aria-label="Title" />
+        <button /* @uxid examples/server-components/src/app/action/page::ActionPage.button */ type="submit">Add</button>
       </form>
     </section>
   );

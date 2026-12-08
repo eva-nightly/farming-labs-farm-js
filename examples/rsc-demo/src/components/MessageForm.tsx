@@ -7,6 +7,7 @@ import React from "react";
 import { useServerFn } from "@farm.js/core/server-fn/client";
 import { submitMessage } from "../actions/user";
 
+// @uxid examples/rsc-demo/src/components/MessageForm::MessageForm
 export function MessageForm() {
   const submitMessageAction = useServerFn(submitMessage, {
     optimistic({ formData }) {
@@ -46,15 +47,15 @@ export function MessageForm() {
         action directly. No API route needed!
       </p>
 
-      <form id="message-form" action={submitMessageAction.formAction} className="space-y-4">
+      <form /* @uxid examples/rsc-demo/src/components/MessageForm::MessageForm.form */ id="message-form" action={submitMessageAction.formAction} className="space-y-4">
         <output className="sr-only" data-testid="server-action-status">
           {submitMessageAction.status}
         </output>
         <div>
-          <label htmlFor="name" className="block text-sm text-slate-400 mb-1">
+          <label /* @uxid examples/rsc-demo/src/components/MessageForm::MessageForm.label */ htmlFor="name" className="block text-sm text-slate-400 mb-1">
             Name
           </label>
-          <input
+          <input /* @uxid examples/rsc-demo/src/components/MessageForm::MessageForm.name */
             type="text"
             id="name"
             name="name"
@@ -65,13 +66,13 @@ export function MessageForm() {
         </div>
 
         <div>
-          <label
+          <label /* @uxid examples/rsc-demo/src/components/MessageForm::MessageForm.label-2 */
             htmlFor="message"
             className="block text-sm text-slate-400 mb-1"
           >
             Message
           </label>
-          <textarea
+          <textarea /* @uxid examples/rsc-demo/src/components/MessageForm::MessageForm.textarea */
             id="message"
             name="message"
             required
@@ -81,7 +82,7 @@ export function MessageForm() {
           />
         </div>
 
-        <button
+        <button /* @uxid examples/rsc-demo/src/components/MessageForm::MessageForm.button */
           type="submit"
           disabled={submitMessageAction.pending}
           className="w-full px-4 py-2 bg-orange-600 hover:bg-orange-500 disabled:bg-orange-800 disabled:cursor-not-allowed rounded-lg font-semibold transition-colors"

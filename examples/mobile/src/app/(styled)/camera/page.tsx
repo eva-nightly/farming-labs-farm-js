@@ -1,3 +1,4 @@
+// @uxid examples/mobile/src/app/(styled)/camera/page::CameraPage
 export default function CameraPage() {
   return (
     <>

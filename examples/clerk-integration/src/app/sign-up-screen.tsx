@@ -2,6 +2,7 @@
 
 import { SignUp } from "@clerk/react";
 
+// @uxid examples/clerk-integration/src/app/sign-up-screen::SignUpScreen
 export function SignUpScreen() {
   return (
     <main className="page-shell">

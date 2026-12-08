@@ -9,6 +9,7 @@ interface ReceivedEvent {
   receivedAt: string;
 }
 
+// @uxid examples/partytown-demo/src/app/analytics-demo::AnalyticsDemo
 export function AnalyticsDemo() {
   const [received, setReceived] = useState<ReceivedEvent | null>(null);
   const [status, setStatus] = useState("Ready");
@@ -39,7 +40,7 @@ export function AnalyticsDemo() {
         web worker, and the SDK posts the event back to this app.
       </p>
 
-      <button type="button" onClick={sendEvent}>Track project creation</button>
+      <button /* @uxid examples/partytown-demo/src/app/analytics-demo::AnalyticsDemo.button */ type="button" onClick={sendEvent}>Track project creation</button>
 
       <div className="result" aria-live="polite">
         <span className="status">{status}</span>

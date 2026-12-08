@@ -4,6 +4,7 @@ interface NotFoundProps {
   pathname?: string;
 }
 
+// @uxid examples/basic/src/app/not-found::NotFound
 export default function NotFound({ pathname }: NotFoundProps) {
   return (
     <div className="min-h-screen bg-gradient-to-b from-green-50 to-white flex items-center justify-center p-4">
@@ -25,7 +26,7 @@ export default function NotFound({ pathname }: NotFoundProps) {
           )}
         </p>
         <div className="space-y-4">
-          <a
+          <a /* @uxid examples/basic/src/app/not-found::NotFound.link */
             href="/"
             className="inline-block bg-green-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-green-700 transition-colors"
           >
@@ -35,11 +36,11 @@ export default function NotFound({ pathname }: NotFoundProps) {
             Or try one of these pages:
           </p>
           <div className="flex flex-wrap justify-center gap-2">
-            <a href="/about" className="text-green-600 hover:underline">About</a>
+            <a /* @uxid examples/basic/src/app/not-found::NotFound.link-2 */ href="/about" className="text-green-600 hover:underline">About</a>
             <span className="text-gray-300">•</span>
-            <a href="/contact" className="text-green-600 hover:underline">Contact</a>
+            <a /* @uxid examples/basic/src/app/not-found::NotFound.link-3 */ href="/contact" className="text-green-600 hover:underline">Contact</a>
             <span className="text-gray-300">•</span>
-            <a href="/api-demo" className="text-green-600 hover:underline">API Demo</a>
+            <a /* @uxid examples/basic/src/app/not-found::NotFound.link-4 */ href="/api-demo" className="text-green-600 hover:underline">API Demo</a>
           </div>
         </div>
       </div>

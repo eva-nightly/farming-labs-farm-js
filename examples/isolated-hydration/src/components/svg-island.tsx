@@ -3,10 +3,11 @@ import { useState } from "react";
 
 export const island = "load";
 
+// @uxid examples/isolated-hydration/src/components/svg-island::SvgIsland
 export function SvgIsland() {
   const [active, setActive] = useState(false);
   return (
-    <circle
+    <circle /* @uxid examples/isolated-hydration/src/components/svg-island::SvgIsland.circle */
       data-testid="svg-circle"
       cx="50"
       cy="50"

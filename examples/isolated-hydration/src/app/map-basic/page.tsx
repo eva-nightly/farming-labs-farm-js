@@ -2,6 +2,7 @@ import { ListItemIsland } from "../../components/list-item-island";
 
 const rows = ["alpha", "beta", "gamma"];
 
+// @uxid examples/isolated-hydration/src/app/map-basic/page::MapBasicPage
 export default function MapBasicPage() {
   return (
     <main>

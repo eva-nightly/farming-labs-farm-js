@@ -11,6 +11,7 @@ type SearchState =
   | { status: "ready"; results: SearchResult[]; total: number }
   | { status: "error"; results: SearchResult[]; message: string };
 
+// @uxid examples/search-demo/src/app/search-demo::SearchDemo
 export function SearchDemo() {
   const [query, setQuery] = useState("");
   const [state, setState] = useState<SearchState>({ status: "idle", results: [] });
@@ -72,11 +73,11 @@ export function SearchDemo() {
         </span>
       </div>
 
-      <form role="search" onSubmit={(event) => event.preventDefault()}>
-        <label htmlFor="site-search">Search the static pages</label>
+      <form /* @uxid examples/search-demo/src/app/search-demo::SearchDemo.form */ role="search" onSubmit={(event) => event.preventDefault()}>
+        <label /* @uxid examples/search-demo/src/app/search-demo::SearchDemo.label */ htmlFor="site-search">Search the static pages</label>
         <div className="search-control">
           <span aria-hidden="true">⌕</span>
-          <input
+          <input /* @uxid examples/search-demo/src/app/search-demo::SearchDemo.search */
             id="site-search"
             type="search"
             value={query}
@@ -85,7 +86,7 @@ export function SearchDemo() {
             autoComplete="off"
           />
           {query ? (
-            <button
+            <button /* @uxid examples/search-demo/src/app/search-demo::SearchDemo.button */
               type="button"
               onClick={() => {
                 setQuery("");
@@ -105,7 +106,7 @@ export function SearchDemo() {
         ) : null}
 
         {state.status === "error" ? (
-          <div className="error-state" role="alert">
+          <div /* @uxid examples/search-demo/src/app/search-demo::SearchDemo.div */ className="error-state" role="alert">
             <strong>Search could not start</strong>
             <p>{state.message}</p>
           </div>
@@ -119,7 +120,7 @@ export function SearchDemo() {
           <ol>
             {state.results.map((result) => (
               <li key={result.id}>
-                <a href={result.url}>
+                <a /* @uxid examples/search-demo/src/app/search-demo::SearchDemo.link */ href={result.url}>
                   <span className="result-path">{result.url}</span>
                   <strong>{result.title}</strong>
                   <span>{result.plainExcerpt}</span>

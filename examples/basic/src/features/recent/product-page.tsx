@@ -17,6 +17,7 @@ type ProductPageProps = ProgrammaticRouteComponentProps<
   FeatureProductData
 >;
 
+// @uxid examples/basic/src/features/recent/product-page::FeatureProductPage
 export function FeatureProductPage({ params, search, data }: ProductPageProps) {
   return (
     <main className="mx-auto max-w-3xl space-y-5 px-6 py-12">
@@ -64,6 +65,7 @@ export function FeatureProductPage({ params, search, data }: ProductPageProps) {
   );
 }
 
+// @uxid examples/basic/src/features/recent/product-page::FeatureProductReviews
 function FeatureProductReviews({ reviews }: { reviews: Deferred<string[]> }) {
   const resolvedReviews = use(reviews);
   return (
@@ -75,12 +77,14 @@ function FeatureProductReviews({ reviews }: { reviews: Deferred<string[]> }) {
   );
 }
 
+// @uxid examples/basic/src/features/recent/product-page::FeatureProductPending
 export function FeatureProductPending(
   _props: ProgrammaticRoutePendingComponentProps<FeatureProductParams, FeatureProductSearch>,
 ) {
   return <p data-testid="product-pending">Loading programmatic product...</p>;
 }
 
+// @uxid examples/basic/src/features/recent/product-page::FeatureProductError
 export function FeatureProductError({
   error,
 }: ProgrammaticRouteErrorComponentProps<FeatureProductParams, FeatureProductSearch>) {
@@ -88,10 +92,12 @@ export function FeatureProductError({
   return <p data-testid="product-error">{message}</p>;
 }
 
+// @uxid examples/basic/src/features/recent/product-page::FeatureProductNotFound
 export function FeatureProductNotFound() {
   return <p data-testid="product-not-found">Product was not found.</p>;
 }
 
+// @uxid examples/basic/src/features/recent/product-page::FeatureStaticPage
 export function FeatureStaticPage({ params }: { params: { slug: string } }) {
   return (
     <main className="mx-auto max-w-3xl px-6 py-12">

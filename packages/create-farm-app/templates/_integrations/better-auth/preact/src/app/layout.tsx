@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   },
 };
 
+// @uxid packages/create-farm-app/templates/_integrations/better-auth/preact/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return <>{children}</>;
 }

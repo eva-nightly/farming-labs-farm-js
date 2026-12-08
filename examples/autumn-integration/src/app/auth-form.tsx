@@ -7,6 +7,7 @@ interface AuthFormProps {
   mode: "sign-in" | "sign-up";
 }
 
+// @uxid examples/autumn-integration/src/app/auth-form::AuthForm
 export function AuthForm({ mode }: AuthFormProps) {
   const [hydrated, setHydrated] = useState(false);
   const [pending, setPending] = useState(false);
@@ -48,32 +49,32 @@ export function AuthForm({ mode }: AuthFormProps) {
           ? "Use Better Auth email sessions, then continue to the Autumn billing dashboard."
           : "Create a local Better Auth user, then continue to the Autumn billing dashboard."}
       </p>
-      <form className="mock-form" onSubmit={submit}>
+      <form /* @uxid examples/autumn-integration/src/app/auth-form::AuthForm.form */ className="mock-form" onSubmit={submit}>
         {mode === "sign-up" ? (
-          <label>
+          <label /* @uxid examples/autumn-integration/src/app/auth-form::AuthForm.label */>
             Name
-            <input defaultValue="Autumn Tester" name="name" placeholder="Autumn Tester" type="text" />
+            <input /* @uxid examples/autumn-integration/src/app/auth-form::AuthForm.name */ defaultValue="Autumn Tester" name="name" placeholder="Autumn Tester" type="text" />
           </label>
         ) : null}
-        <label>
+        <label /* @uxid examples/autumn-integration/src/app/auth-form::AuthForm.label-2 */>
           Email
-          <input
+          <input /* @uxid examples/autumn-integration/src/app/auth-form::AuthForm.email */
             defaultValue="autumn@farmjs.dev"
             name="email"
             placeholder="autumn@farmjs.dev"
             type="email"
           />
         </label>
-        <label>
+        <label /* @uxid examples/autumn-integration/src/app/auth-form::AuthForm.label-3 */>
           Password
-          <input
+          <input /* @uxid examples/autumn-integration/src/app/auth-form::AuthForm.password */
             defaultValue="secret123"
             name="password"
             placeholder="••••••••"
             type="password"
           />
         </label>
-        <button className="primary-button" disabled={!hydrated || pending} type="submit">
+        <button /* @uxid examples/autumn-integration/src/app/auth-form::AuthForm.button */ className="primary-button" disabled={!hydrated || pending} type="submit">
           {!hydrated
             ? "Loading client..."
             : pending
@@ -84,7 +85,7 @@ export function AuthForm({ mode }: AuthFormProps) {
         </button>
       </form>
       {error ? <div className="notice notice-error">{error}</div> : null}
-      <a className="secondary-link" href="/">
+      <a /* @uxid examples/autumn-integration/src/app/auth-form::AuthForm.link */ className="secondary-link" href="/">
         Back home
       </a>
     </section>

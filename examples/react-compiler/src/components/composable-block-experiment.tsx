@@ -10,6 +10,7 @@ interface Item {
 let composableOwnerExecutions = 0;
 let summaryExecutions = 0;
 
+// @uxid examples/react-compiler/src/components/composable-block-experiment::ComposableSummary
 function ComposableSummary({ count }: { count: number }) {
   "use no compiler";
 
@@ -20,7 +21,7 @@ function ComposableSummary({ count }: { count: number }) {
       <span>
         Child value <strong data-composable-count>{count}</strong>
       </span>
-      <button
+      <button /* @uxid examples/react-compiler/src/components/composable-block-experiment::ComposableSummary.button */
         data-action="composable-pin"
         type="button"
         onClick={() => setPinned((value) => !value)}
@@ -37,6 +38,7 @@ const initialPrimary: Item[] = [
 ];
 const initialSecondary: Item[] = [{ id: "c", label: "Gamma" }];
 
+// @uxid examples/react-compiler/src/components/composable-block-experiment::ComposableBlockExperiment
 export function ComposableBlockExperiment() {
   const [visible, setVisible] = useState(true);
   const [count, setCount] = useState(0);
@@ -94,17 +96,17 @@ export function ComposableBlockExperiment() {
       </dl>
 
       <div className="heavy-controls composable-controls">
-        <button data-action="composable-update" type="button" onClick={updateNestedBlocks}>
+        <button /* @uxid examples/react-compiler/src/components/composable-block-experiment::ComposableBlockExperiment.button */ data-action="composable-update" type="button" onClick={updateNestedBlocks}>
           Update inner blocks <span aria-hidden="true">↗</span>
         </button>
-        <button
+        <button /* @uxid examples/react-compiler/src/components/composable-block-experiment::ComposableBlockExperiment.button-2 */
           data-action="composable-details"
           type="button"
           onClick={() => setDetails((value) => !value)}
         >
           Toggle nested condition
         </button>
-        <button
+        <button /* @uxid examples/react-compiler/src/components/composable-block-experiment::ComposableBlockExperiment.button-3 */
           data-action="composable-hide-update"
           type="button"
           onClick={() => {
@@ -114,10 +116,10 @@ export function ComposableBlockExperiment() {
         >
           Hide and update
         </button>
-        <button data-action="composable-hidden-update" type="button" onClick={updateNestedBlocks}>
+        <button /* @uxid examples/react-compiler/src/components/composable-block-experiment::ComposableBlockExperiment.button-4 */ data-action="composable-hidden-update" type="button" onClick={updateNestedBlocks}>
           Update while hidden
         </button>
-        <button data-action="composable-show" type="button" onClick={() => setVisible(true)}>
+        <button /* @uxid examples/react-compiler/src/components/composable-block-experiment::ComposableBlockExperiment.button-5 */ data-action="composable-show" type="button" onClick={() => setVisible(true)}>
           Show outer block
         </button>
       </div>

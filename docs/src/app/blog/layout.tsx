@@ -3,10 +3,11 @@ import { AnnouncementBar, SiteFooter, SiteHeader } from "../../components/site-c
 import "./blog.css";
 import "../../components/blog/figures.css";
 
+// @uxid docs/src/app/blog/layout::BlogLayout
 export default function BlogLayout({ children }: LayoutProps) {
   return (
     <div className="farm-home farm-blog min-h-screen overflow-x-clip bg-black font-sans text-white">
-      <a className="blog-skip-link" href="#blog-content">
+      <a /* @uxid docs/src/app/blog/layout::BlogLayout.link */ className="blog-skip-link" href="#blog-content">
         Skip to content
       </a>
       <AnnouncementBar />
@@ -14,7 +15,7 @@ export default function BlogLayout({ children }: LayoutProps) {
         <div aria-hidden className="farm-page-rail" />
         <div className="farm-page-content min-w-0">
           <SiteHeader activePage="blog" />
-          <main id="blog-content" tabIndex={-1}>
+          <main /* @uxid docs/src/app/blog/layout::BlogLayout.main */ id="blog-content" tabIndex={-1}>
             {children}
           </main>
           <SiteFooter />

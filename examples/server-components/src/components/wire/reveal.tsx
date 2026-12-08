@@ -3,12 +3,13 @@ import { use, useState, type ReactNode } from "react";
 import { reveal } from "../../app/wire/promise-element/actions";
 
 // Shows server output that arrives through a promise: a prop, and an action's result.
+// @uxid examples/server-components/src/components/wire/reveal::Reveal
 export function Reveal({ content }: { content: Promise<ReactNode> }) {
   const [revealed, setRevealed] = useState<ReactNode>(null);
   return (
     <div>
       <div data-testid="promised">{use(content)}</div>
-      <button
+      <button /* @uxid examples/server-components/src/components/wire/reveal::Reveal.button */
         type="button"
         onClick={async () => {
           const result = await reveal();

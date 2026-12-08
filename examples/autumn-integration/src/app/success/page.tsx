@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { apiClient } from "../../lib/api";
 
+// @uxid examples/autumn-integration/src/app/success/page::SuccessPage
 export default function SuccessPage() {
   const [openingPortal, setOpeningPortal] = useState(false);
   const [status, setStatus] = useState<unknown>(null);
@@ -81,7 +82,7 @@ export default function SuccessPage() {
             customer portal from here.
           </p>
           <div className="action-row">
-            <button
+            <button /* @uxid examples/autumn-integration/src/app/success/page::SuccessPage.button */
               className="primary-button"
               disabled={openingPortal}
               onClick={() => void openPortal()}
@@ -89,7 +90,7 @@ export default function SuccessPage() {
             >
               <span>{openingPortal ? "Opening Portal..." : "Open Customer Portal"}</span>
             </button>
-            <a className="secondary-link" href="/dashboard">
+            <a /* @uxid examples/autumn-integration/src/app/success/page::SuccessPage.link */ className="secondary-link" href="/dashboard">
               Return to Dashboard
             </a>
           </div>

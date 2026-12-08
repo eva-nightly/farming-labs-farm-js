@@ -6,6 +6,7 @@ const reads = new Map<string, Promise<string>>();
 
 // Suspends only when asked to, as an uncached upstream read does. A route that rendered without
 // suspending renders the next request synchronously first; one that suspends then renders twice.
+// @uxid examples/server-components/src/app/values/slow/page::MaybeSlow
 function MaybeSlow({ id }: { id?: string }) {
   if (!id) return <p>Read at once</p>;
   let read = reads.get(id);
@@ -16,6 +17,7 @@ function MaybeSlow({ id }: { id?: string }) {
   return <p>{use(read)}</p>;
 }
 
+// @uxid examples/server-components/src/app/values/slow/page::ValuesSlow
 export default function ValuesSlow(props: { search?: Record<string, string> }) {
   return (
     <section>

@@ -4,6 +4,7 @@ import { VisibleIsland } from "../../components/timing/visible";
 
 // One island per hydration strategy (export const island in each module). The visible one
 // starts below the fold.
+// @uxid examples/server-components/src/app/timing/page::TimingPage
 export default function TimingPage() {
   return (
     <section>

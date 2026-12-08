@@ -1,5 +1,6 @@
 import { BrowserStatus } from "./browser-status";
 
+// @uxid examples/msw-demo/src/app/page::Page
 export default function Page() {
   return (
     <div className="demo">

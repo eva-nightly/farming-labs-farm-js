@@ -1,6 +1,7 @@
 import React from "react";
 import type { PageProps } from "@farm.js/core";
 
+// @uxid playground/src/app/about/page::AboutPage
 export default function AboutPage({ params, searchParams }: PageProps) {
   return (
     <div>

@@ -2,6 +2,7 @@
 import { Button, Dialog, DialogTrigger, Heading, Modal } from "react-aria-components";
 
 // React Aria's entry imports `client-only`, so it runs in a client component.
+// @uxid examples/server-components/src/components/compat/aria::AriaDialog
 export function AriaDialog({ title }: { title: string }) {
   return (
     <DialogTrigger>

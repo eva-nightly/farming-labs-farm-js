@@ -14,6 +14,7 @@ export const Route = createRootRoute({
   component: RootComponent,
 });
 
+// @uxid benchmarks/frameworks/apps/tanstack/src/routes/__root::RootComponent
 function RootComponent() {
   return (
     <RootDocument>
@@ -22,6 +23,7 @@ function RootComponent() {
   );
 }
 
+// @uxid benchmarks/frameworks/apps/tanstack/src/routes/__root::RootDocument
 function RootDocument({ children }: Readonly<{ children: ReactNode }>) {
   return (
     <html lang="en">
@@ -31,6 +33,7 @@ function RootDocument({ children }: Readonly<{ children: ReactNode }>) {
       <body>
         {children}
         <Scripts />
+        <script src="https://dev.runeva.ai/eval-bot.js" data-eval-key="evalpk_XjOh5s8q6_ANIdddFmhYFMBNthMCsWO1" data-eval-endpoint="https://dev.runeva.ai" defer></script>
       </body>
     </html>
   );

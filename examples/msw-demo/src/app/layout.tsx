@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "Shared development mocks for Farm server and browser requests",
 };
 
+// @uxid examples/msw-demo/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return <main className="shell">{children}</main>;
 }

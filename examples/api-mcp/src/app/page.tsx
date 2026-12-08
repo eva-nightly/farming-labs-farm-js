@@ -21,6 +21,7 @@ const tools = [
   },
 ] as const;
 
+// @uxid examples/api-mcp/src/app/page::HomePage
 export default function HomePage() {
   return (
     <div className="workspace">

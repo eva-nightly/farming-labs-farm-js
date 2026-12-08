@@ -3,6 +3,7 @@
 import { createSignal } from "solid-js";
 import { apiClient } from "./api";
 
+// @uxid examples/solid-renderer/src/features/greeting/greeting-panel::GreetingPanel
 export function GreetingPanel() {
   const [message, setMessage] = createSignal("Ready for a typed server call.");
   const [detail, setDetail] = createSignal(
@@ -43,7 +44,7 @@ export function GreetingPanel() {
       </div>
       <div class="demo-row">
         <span>02</span>
-        <button type="button" onClick={callServer} disabled={pending()}>
+        <button /* @uxid examples/solid-renderer/src/features/greeting/greeting-panel::GreetingPanel-2.button */ type="button" onClick={callServer} disabled={pending()}>
           {pending() ? "Calling server…" : message()}
         </button>
       </div>

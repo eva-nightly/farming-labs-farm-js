@@ -9,6 +9,7 @@ function UndefinedServer() {
 }
 
 // Components that render nothing, on the server and in the browser.
+// @uxid examples/server-components/src/app/next/nothing/page::NothingPage
 export default function NothingPage() {
   return (
     <section>

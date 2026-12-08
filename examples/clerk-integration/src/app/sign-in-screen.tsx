@@ -2,6 +2,7 @@
 
 import { SignIn } from "@clerk/react";
 
+// @uxid examples/clerk-integration/src/app/sign-in-screen::SignInScreen
 export function SignInScreen() {
   return (
     <main className="page-shell">

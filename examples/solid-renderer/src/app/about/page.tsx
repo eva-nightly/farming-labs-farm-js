@@ -1,3 +1,4 @@
+// @uxid examples/solid-renderer/src/app/about/page::AboutPage
 export default function AboutPage() {
   return (
     <main class="page-shell">

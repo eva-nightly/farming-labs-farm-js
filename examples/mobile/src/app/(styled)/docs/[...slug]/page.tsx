@@ -7,6 +7,7 @@ const pages: Record<string, { title: string; body: string }> = {
   "guide/tabs/stacks": { title: "Stacks", body: "Pushes go on the current tab's stack." },
 };
 
+// @uxid examples/mobile/src/app/(styled)/docs/[...slug]/page::DocsPage
 export default function DocsPage({ params }: PageProps) {
   const raw = params?.slug as string | string[] | undefined;
   const slug = Array.isArray(raw) ? raw.join("/") : String(raw ?? "");
@@ -19,10 +20,10 @@ export default function DocsPage({ params }: PageProps) {
       <p className="meta">/docs/{slug}</p>
       <p>{page?.body ?? "Any path under /docs matches the catch-all route."}</p>
       <div className="actions">
-        <Link className="button secondary" href="/docs/guide/tabs/stacks">
+        <Link /* @uxid examples/mobile/src/app/(styled)/docs/[...slug]/page::DocsPage-2.link */ className="button secondary" href="/docs/guide/tabs/stacks">
           Deeper
         </Link>
-        <Link className="button secondary" href="/docs/anything/at/all">
+        <Link /* @uxid examples/mobile/src/app/(styled)/docs/[...slug]/page::DocsPage-2.link-2 */ className="button secondary" href="/docs/anything/at/all">
           Unknown page
         </Link>
       </div>

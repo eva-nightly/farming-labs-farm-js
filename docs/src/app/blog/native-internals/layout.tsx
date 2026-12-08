@@ -15,6 +15,7 @@ export const metadata = {
 
 const art = POST_ART[nativeInternalsPost.href];
 
+// @uxid docs/src/app/blog/native-internals/layout::NativeInternalsPostLayout
 export default function NativeInternalsPostLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

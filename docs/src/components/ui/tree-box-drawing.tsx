@@ -133,6 +133,7 @@ function usePrefersReducedMotion(): boolean {
   return reduced;
 }
 
+// @uxid docs/src/components/ui/tree-box-drawing::BoughIndex
 export function BoughIndex({
   label,
   nodes,
@@ -364,7 +365,7 @@ export function BoughIndex({
   );
 
   return (
-    <div
+    <div /* @uxid docs/src/components/ui/tree-box-drawing::BoughIndex.div */
       aria-label={label}
       className={cn("select-none font-mono", className)}
       onKeyDown={onKeyDown}
@@ -379,7 +380,7 @@ export function BoughIndex({
         const startsHidden = !reduced && ancestorIds.some((id) => expandingIds.has(id));
 
         return (
-          <div
+          <div /* @uxid docs/src/components/ui/tree-box-drawing::BoughIndex.div-2 */
             aria-expanded={hasChildren ? isOpen : undefined}
             aria-level={depth + 1}
             aria-posinset={position}

@@ -7,6 +7,7 @@ interface AuthFormProps {
   mode: "sign-in" | "sign-up";
 }
 
+// @uxid examples/farm-auth/src/app/auth-form::AuthForm
 export function AuthForm({ mode }: AuthFormProps) {
   const [hydrated, setHydrated] = useState(false);
   const [pending, setPending] = useState(false);
@@ -48,27 +49,27 @@ export function AuthForm({ mode }: AuthFormProps) {
           ? "Use the Farm Auth client to create a session and enter the dashboard."
           : "Create a demo account through Farm Auth, then continue to the dashboard."}
       </p>
-      <form className="mock-form" onSubmit={submit}>
+      <form /* @uxid examples/farm-auth/src/app/auth-form::AuthForm-2.form */ className="mock-form" onSubmit={submit}>
         {mode === "sign-up" ? (
-          <label>
+          <label /* @uxid examples/farm-auth/src/app/auth-form::AuthForm-2.label */>
             Name
-            <input defaultValue="Farm User" name="name" placeholder="Farm User" type="text" />
+            <input /* @uxid examples/farm-auth/src/app/auth-form::AuthForm-2.name */ defaultValue="Farm User" name="name" placeholder="Farm User" type="text" />
           </label>
         ) : null}
-        <label>
+        <label /* @uxid examples/farm-auth/src/app/auth-form::AuthForm-2.label-2 */>
           Email
-          <input defaultValue="person@farmjs.dev" name="email" placeholder="person@farmjs.dev" type="email" />
+          <input /* @uxid examples/farm-auth/src/app/auth-form::AuthForm-2.email */ defaultValue="person@farmjs.dev" name="email" placeholder="person@farmjs.dev" type="email" />
         </label>
-        <label>
+        <label /* @uxid examples/farm-auth/src/app/auth-form::AuthForm-2.label-3 */>
           Password
-          <input defaultValue="secret123" name="password" placeholder="••••••••" type="password" />
+          <input /* @uxid examples/farm-auth/src/app/auth-form::AuthForm-2.password */ defaultValue="secret123" name="password" placeholder="••••••••" type="password" />
         </label>
-        <button className="primary-button" disabled={!hydrated || pending} type="submit">
+        <button /* @uxid examples/farm-auth/src/app/auth-form::AuthForm-2.button */ className="primary-button" disabled={!hydrated || pending} type="submit">
           {!hydrated ? "Loading client..." : pending ? "Working..." : mode === "sign-in" ? "Sign In" : "Sign Up"}
         </button>
       </form>
       {error ? <div className="notice">{error}</div> : null}
-      <a className="inline-link" href="/">
+      <a /* @uxid examples/farm-auth/src/app/auth-form::AuthForm-2.link */ className="inline-link" href="/">
         Back home
       </a>
     </section>

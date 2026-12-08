@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   },
 };
 
+// @uxid examples/preact-renderer/src/app/layout::RootLayout
 export default function RootLayout({ children }: { children?: ComponentChildren }) {
   return <>{children}</>;
 }

@@ -15,6 +15,7 @@ export const metadata = {
 
 const art = POST_ART[compilersPost.href];
 
+// @uxid docs/src/app/blog/react-compilers-compared/layout::CompilersLayout
 export default function CompilersLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

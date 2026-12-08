@@ -8,6 +8,7 @@ import {
   asBoolean,
   asArrayOf,
 } from '@farm.js/core/query/client';
+// @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo
 export default function FarmClientQueryDemo() {
   const [search, setSearch] = useQueryState('search', asString);
   const [page, setPage] = useQueryState('page', asInteger.withDefault!(1));
@@ -46,8 +47,8 @@ export default function FarmClientQueryDemo() {
       
       {/* Search Input - Auto-updates URL with throttling */}
       <div className="mb-4">
-        <label className="block text-sm font-medium mb-2">Search:</label>
-        <input
+        <label /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.label */ className="block text-sm font-medium mb-2">Search:</label>
+        <input /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.input */
           type="text"
           value={search || ''}
           onChange={(e) => {
@@ -65,8 +66,8 @@ export default function FarmClientQueryDemo() {
 
       {/* Page Input */}
       <div className="mb-4">
-        <label className="block text-sm font-medium mb-2">Page:</label>
-        <input
+        <label /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.label-2 */ className="block text-sm font-medium mb-2">Page:</label>
+        <input /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.number */
           type="number"
           value={page || 1}
           onChange={(e) => setPage(e.target.value ? parseInt(e.target.value) || 1 : 1)}
@@ -77,23 +78,23 @@ export default function FarmClientQueryDemo() {
 
       {/* Category Select */}
       <div className="mb-4">
-        <label className="block text-sm font-medium mb-2">Category:</label>
-        <select
+        <label /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.label-3 */ className="block text-sm font-medium mb-2">Category:</label>
+        <select /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.select */
           value={category || 'all'}
           onChange={(e) => setCategory(e.target.value || null)}
           className="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
         >
-          <option value="all">All Categories</option>
-          <option value="tech">Technology</option>
-          <option value="business">Business</option>
-          <option value="lifestyle">Lifestyle</option>
+          <option /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.option */ value="all">All Categories</option>
+          <option /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.option-2 */ value="tech">Technology</option>
+          <option /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.option-3 */ value="business">Business</option>
+          <option /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.option-4 */ value="lifestyle">Lifestyle</option>
         </select>
       </div>
 
       {/* Enabled Checkbox */}
       <div className="mb-4">
-        <label className="flex items-center">
-          <input
+        <label /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.label-4 */ className="flex items-center">
+          <input /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.checkbox */
             type="checkbox"
             checked={enabled || false}
             onChange={(e) => setEnabled(e.target.checked)}
@@ -105,31 +106,31 @@ export default function FarmClientQueryDemo() {
 
       {/* Sort Controls */}
       <div className="mb-4">
-        <label className="block text-sm font-medium mb-2">Sort:</label>
+        <label /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.label-5 */ className="block text-sm font-medium mb-2">Sort:</label>
         <div className="flex gap-2">
-          <select
+          <select /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.select-2 */
             value={sortBy || 'date'}
             onChange={(e) => setSortBy(e.target.value || null)}
             className="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
           >
-            <option value="date">Date</option>
-            <option value="name">Name</option>
-            <option value="price">Price</option>
+            <option /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.option-5 */ value="date">Date</option>
+            <option /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.option-6 */ value="name">Name</option>
+            <option /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.option-7 */ value="price">Price</option>
           </select>
-          <select
+          <select /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.select-3 */
             value={sortOrder || 'desc'}
             onChange={(e) => setSortOrder(e.target.value || null)}
             className="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
           >
-            <option value="asc">Ascending</option>
-            <option value="desc">Descending</option>
+            <option /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.option-8 */ value="asc">Ascending</option>
+            <option /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.option-9 */ value="desc">Descending</option>
           </select>
         </div>
       </div>
 
       {/* Tags */}
       <div className="mb-4">
-        <label className="block text-sm font-medium mb-2">Tags:</label>
+        <label /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.label-6 */ className="block text-sm font-medium mb-2">Tags:</label>
         <div className="flex flex-wrap gap-2 mb-2">
           {(tags || []).map((tag) => (
             <span
@@ -137,7 +138,7 @@ export default function FarmClientQueryDemo() {
               className="inline-flex items-center px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded-full"
             >
               {tag}
-              <button
+              <button /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.button */
                 onClick={() => handleTagRemove(tag)}
                 className="ml-1 text-blue-600 hover:text-blue-800"
               >
@@ -146,7 +147,7 @@ export default function FarmClientQueryDemo() {
             </span>
           ))}
         </div>
-        <input
+        <input /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.input-2 */
           type="text"
           placeholder="Add tag (press Enter)..."
           onKeyDown={(e) => {
@@ -164,7 +165,7 @@ export default function FarmClientQueryDemo() {
 
       {/* Clear Button */}
       <div className="mb-4">
-        <button
+        <button /* @uxid examples/basic/src/app/farm-query-client-demo/page::FarmClientQueryDemo.button-2 */
           onClick={clearAll}
           className="px-4 py-2 bg-red-500 text-white rounded-md hover:bg-red-600 focus:outline-none focus:ring-2 focus:ring-red-500"
         >

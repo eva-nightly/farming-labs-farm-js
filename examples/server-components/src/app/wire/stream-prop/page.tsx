@@ -23,6 +23,7 @@ async function* generate(words: string[]) {
   }
 }
 
+// @uxid examples/server-components/src/app/wire/stream-prop/page::StreamPropPage
 export default function StreamPropPage() {
   return (
     <section>

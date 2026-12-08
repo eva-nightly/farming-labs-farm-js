@@ -50,6 +50,7 @@ function buildRows(count: number, seed: number): BenchmarkRow[] {
 
 let tableExecutions = 0;
 
+// @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark
 export function StandardTableBenchmark() {
   const [rows, setRows] = useState(() => buildRows(100, 0));
   const [seed, setSeed] = useState(0);
@@ -99,7 +100,7 @@ export function StandardTableBenchmark() {
       </header>
 
       <div className="benchmark-controls" aria-label="Table benchmark actions">
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button */
           data-action="table-create"
           id="run"
           type="button"
@@ -118,7 +119,7 @@ export function StandardTableBenchmark() {
         >
           Create 1,000
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-2 */
           data-action="table-create-many"
           id="runlots"
           type="button"
@@ -137,7 +138,7 @@ export function StandardTableBenchmark() {
         >
           Create 10,000
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-3 */
           data-action="table-append"
           id="add"
           type="button"
@@ -154,7 +155,7 @@ export function StandardTableBenchmark() {
         >
           Append 1,000
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-4 */
           data-action="table-append-snapshot"
           type="button"
           onClick={() => {
@@ -170,7 +171,7 @@ export function StandardTableBenchmark() {
         >
           Append 1,000 (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-5 */
           data-action="table-prepend"
           type="button"
           onClick={() => {
@@ -186,7 +187,7 @@ export function StandardTableBenchmark() {
         >
           Prepend 1,000
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-6 */
           data-action="table-prepend-snapshot"
           type="button"
           onClick={() => {
@@ -202,7 +203,7 @@ export function StandardTableBenchmark() {
         >
           Prepend 1,000 (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-7 */
           data-action="table-drop-prefix"
           type="button"
           onClick={() => {
@@ -216,7 +217,7 @@ export function StandardTableBenchmark() {
         >
           Drop runtime-count prefix
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-8 */
           data-action="table-drop-prefix-snapshot"
           type="button"
           onClick={() => {
@@ -231,7 +232,7 @@ export function StandardTableBenchmark() {
         >
           Drop runtime-count prefix (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-9 */
           data-action="table-roll-window"
           type="button"
           onClick={() => {
@@ -248,7 +249,7 @@ export function StandardTableBenchmark() {
         >
           Roll runtime-count window
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-10 */
           data-action="table-roll-window-snapshot"
           type="button"
           onClick={() => {
@@ -266,7 +267,7 @@ export function StandardTableBenchmark() {
         >
           Roll runtime-count window (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-11 */
           data-action="table-roll-window-map"
           type="button"
           onClick={() => {
@@ -295,7 +296,7 @@ export function StandardTableBenchmark() {
         >
           Map + roll window + map
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-12 */
           data-action="table-roll-window-map-snapshot"
           type="button"
           onClick={() => {
@@ -325,7 +326,7 @@ export function StandardTableBenchmark() {
         >
           Map + roll window + map (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-13 */
           data-action="table-roll-window-map-chain"
           type="button"
           onClick={() => {
@@ -366,7 +367,7 @@ export function StandardTableBenchmark() {
         >
           Map through two rolling windows
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-14 */
           data-action="table-roll-window-map-chain-snapshot"
           type="button"
           onClick={() => {
@@ -402,7 +403,7 @@ export function StandardTableBenchmark() {
         >
           Map through two rolling windows (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-15 */
           data-action="table-roll-window-queued"
           type="button"
           onClick={() => {
@@ -424,7 +425,7 @@ export function StandardTableBenchmark() {
         >
           Roll two queued runtime-count windows
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-16 */
           data-action="table-roll-window-queued-snapshot"
           type="button"
           onClick={() => {
@@ -448,7 +449,7 @@ export function StandardTableBenchmark() {
         >
           Roll two queued runtime-count windows (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-17 */
           data-action="table-position-insert"
           type="button"
           onClick={() => {
@@ -465,7 +466,7 @@ export function StandardTableBenchmark() {
         >
           Insert at runtime position
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-18 */
           data-action="table-position-insert-snapshot"
           type="button"
           onClick={() => {
@@ -483,7 +484,7 @@ export function StandardTableBenchmark() {
         >
           Insert at runtime position (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-19 */
           data-action="table-position-batch-insert"
           type="button"
           onClick={() => {
@@ -500,7 +501,7 @@ export function StandardTableBenchmark() {
         >
           Insert 64 at runtime position
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-20 */
           data-action="table-position-batch-insert-snapshot"
           type="button"
           onClick={() => {
@@ -518,7 +519,7 @@ export function StandardTableBenchmark() {
         >
           Insert 64 at runtime position (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-21 */
           data-action="table-position-window-replace"
           type="button"
           onClick={() => {
@@ -536,7 +537,7 @@ export function StandardTableBenchmark() {
         >
           Replace dynamic-count runtime window
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-22 */
           data-action="table-position-window-replace-snapshot"
           type="button"
           onClick={() => {
@@ -555,7 +556,7 @@ export function StandardTableBenchmark() {
         >
           Replace dynamic-count runtime window (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-23 */
           data-action="table-position-window-reuse"
           type="button"
           onClick={() => {
@@ -577,7 +578,7 @@ export function StandardTableBenchmark() {
         >
           Reuse and reorder a 64-row runtime window
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-24 */
           data-action="table-position-window-reuse-snapshot"
           type="button"
           onClick={() => {
@@ -600,7 +601,7 @@ export function StandardTableBenchmark() {
         >
           Reuse and reorder a 64-row runtime window (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-25 */
           data-action="table-position-window-resize-reuse"
           type="button"
           onClick={() => {
@@ -622,7 +623,7 @@ export function StandardTableBenchmark() {
         >
           Grow and reuse a runtime window
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-26 */
           data-action="table-position-window-resize-reuse-snapshot"
           type="button"
           onClick={() => {
@@ -645,7 +646,7 @@ export function StandardTableBenchmark() {
         >
           Grow and reuse a runtime window (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-27 */
           data-action="table-position-window-resize-queued"
           type="button"
           onClick={() => {
@@ -677,7 +678,7 @@ export function StandardTableBenchmark() {
         >
           Queue disjoint grow and shrink windows
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-28 */
           data-action="table-position-window-resize-queued-snapshot"
           type="button"
           onClick={() => {
@@ -711,7 +712,7 @@ export function StandardTableBenchmark() {
         >
           Queue disjoint grow and shrink windows (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-29 */
           data-action="table-position-window-reuse"
           type="button"
           onClick={() => {
@@ -731,7 +732,7 @@ export function StandardTableBenchmark() {
         >
           Reuse and reorder a 64-row runtime window
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-30 */
           data-action="table-position-window-reuse-snapshot"
           type="button"
           onClick={() => {
@@ -753,7 +754,7 @@ export function StandardTableBenchmark() {
         >
           Reuse and reorder a 64-row runtime window (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-31 */
           data-action="table-position-window-refresh"
           type="button"
           onClick={() => {
@@ -772,7 +773,7 @@ export function StandardTableBenchmark() {
         >
           Refresh 64-row same-key window
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-32 */
           data-action="table-position-window-refresh-snapshot"
           type="button"
           onClick={() => {
@@ -792,7 +793,7 @@ export function StandardTableBenchmark() {
         >
           Refresh 64-row same-key window (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-33 */
           data-action="table-position-window-refresh-queued"
           type="button"
           onClick={() => {
@@ -820,7 +821,7 @@ export function StandardTableBenchmark() {
         >
           Refresh two queued same-key windows
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-34 */
           data-action="table-position-window-refresh-queued-snapshot"
           type="button"
           onClick={() => {
@@ -850,7 +851,7 @@ export function StandardTableBenchmark() {
         >
           Refresh two queued same-key windows (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-35 */
           data-action="table-position-window-replace-queued"
           type="button"
           onClick={() => {
@@ -877,7 +878,7 @@ export function StandardTableBenchmark() {
         >
           Replace two overlapping queued fresh-key windows
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-36 */
           data-action="table-position-window-replace-queued-snapshot"
           type="button"
           onClick={() => {
@@ -906,7 +907,7 @@ export function StandardTableBenchmark() {
         >
           Replace two overlapping queued fresh-key windows (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-37 */
           data-action="table-position-remove"
           type="button"
           onClick={() => {
@@ -920,7 +921,7 @@ export function StandardTableBenchmark() {
         >
           Remove at runtime position
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-38 */
           data-action="table-position-remove-snapshot"
           type="button"
           onClick={() => {
@@ -935,7 +936,7 @@ export function StandardTableBenchmark() {
         >
           Remove at runtime position (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-39 */
           data-action="table-position-range-remove"
           type="button"
           onClick={() => {
@@ -949,7 +950,7 @@ export function StandardTableBenchmark() {
         >
           Remove range at runtime position
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-40 */
           data-action="table-position-range-remove-snapshot"
           type="button"
           onClick={() => {
@@ -964,7 +965,7 @@ export function StandardTableBenchmark() {
         >
           Remove range at runtime position (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-41 */
           data-action="table-position-replace"
           type="button"
           onClick={() => {
@@ -980,7 +981,7 @@ export function StandardTableBenchmark() {
         >
           Replace at runtime position
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-42 */
           data-action="table-position-replace-snapshot"
           type="button"
           onClick={() => {
@@ -997,7 +998,7 @@ export function StandardTableBenchmark() {
         >
           Replace at runtime position (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-43 */
           data-action="table-reverse"
           type="button"
           onClick={() => {
@@ -1010,7 +1011,7 @@ export function StandardTableBenchmark() {
         >
           Reverse rows
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-44 */
           data-action="table-reverse-snapshot"
           type="button"
           onClick={() => {
@@ -1024,7 +1025,7 @@ export function StandardTableBenchmark() {
         >
           Reverse rows (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-45 */
           data-action="table-reverse-queued"
           type="button"
           onClick={() => {
@@ -1036,7 +1037,7 @@ export function StandardTableBenchmark() {
         >
           Reverse rows twice
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-46 */
           data-action="table-reverse-queued-snapshot"
           type="button"
           onClick={() => {
@@ -1054,7 +1055,7 @@ export function StandardTableBenchmark() {
         >
           Reverse rows twice (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-47 */
           data-action="table-reverse-pipeline"
           type="button"
           onClick={() => {
@@ -1067,7 +1068,7 @@ export function StandardTableBenchmark() {
         >
           Reverse pipeline
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-48 */
           data-action="table-reverse-pipeline-snapshot"
           type="button"
           onClick={() => {
@@ -1081,7 +1082,7 @@ export function StandardTableBenchmark() {
         >
           Reverse pipeline (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-49 */
           data-action="table-filter-reorder-pipeline"
           type="button"
           onClick={() => {
@@ -1099,7 +1100,7 @@ export function StandardTableBenchmark() {
         >
           Filter + reorder pipeline
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-50 */
           data-action="table-filter-reorder-pipeline-snapshot"
           type="button"
           onClick={() => {
@@ -1118,7 +1119,7 @@ export function StandardTableBenchmark() {
         >
           Filter + reorder pipeline (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-51 */
           data-action="table-structural-append-queued"
           type="button"
           onClick={() => {
@@ -1141,7 +1142,7 @@ export function StandardTableBenchmark() {
         >
           Queued remove + append
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-52 */
           data-action="table-structural-append-queued-snapshot"
           type="button"
           onClick={() => {
@@ -1167,7 +1168,7 @@ export function StandardTableBenchmark() {
         >
           Queued remove + append (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-53 */
           data-action="table-structural-prepend-queued"
           type="button"
           onClick={() => {
@@ -1186,7 +1187,7 @@ export function StandardTableBenchmark() {
         >
           Queued remove + prepend
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-54 */
           data-action="table-structural-prepend-queued-snapshot"
           type="button"
           onClick={() => {
@@ -1210,7 +1211,7 @@ export function StandardTableBenchmark() {
         >
           Queued remove + prepend (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-55 */
           data-action="table-structural-prepend-map-queued"
           type="button"
           onClick={() => {
@@ -1241,7 +1242,7 @@ export function StandardTableBenchmark() {
         >
           Queued remove + prepend + map
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-56 */
           data-action="table-structural-prepend-map-queued-snapshot"
           type="button"
           onClick={() => {
@@ -1277,7 +1278,7 @@ export function StandardTableBenchmark() {
         >
           Queued remove + prepend + map (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-57 */
           data-action="table-structural-append-map-queued"
           type="button"
           onClick={() => {
@@ -1308,7 +1309,7 @@ export function StandardTableBenchmark() {
         >
           Queued remove + append + map
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-58 */
           data-action="table-structural-append-map-queued-snapshot"
           type="button"
           onClick={() => {
@@ -1344,7 +1345,7 @@ export function StandardTableBenchmark() {
         >
           Queued remove + append + map (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-59 */
           data-action="table-filter-append-map-queued"
           type="button"
           onClick={() => {
@@ -1381,7 +1382,7 @@ export function StandardTableBenchmark() {
         >
           Queued filter + append + map
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-60 */
           data-action="table-filter-append-map-queued-snapshot"
           type="button"
           onClick={() => {
@@ -1421,7 +1422,7 @@ export function StandardTableBenchmark() {
         >
           Queued filter + append + map (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-61 */
           data-action="table-filter-map-append-queued"
           type="button"
           onClick={() => {
@@ -1451,7 +1452,7 @@ export function StandardTableBenchmark() {
         >
           Queued filter + map + append
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-62 */
           data-action="table-filter-map-append-queued-snapshot"
           type="button"
           onClick={() => {
@@ -1484,7 +1485,7 @@ export function StandardTableBenchmark() {
         >
           Queued filter + map + append (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-63 */
           data-action="table-map-structural-reorder-pipeline"
           type="button"
           onClick={() => {
@@ -1508,7 +1509,7 @@ export function StandardTableBenchmark() {
         >
           Queued filter + map + reorder
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-64 */
           data-action="table-map-structural-reorder-pipeline-snapshot"
           type="button"
           onClick={() => {
@@ -1539,7 +1540,7 @@ export function StandardTableBenchmark() {
         >
           Queued filter + map + reorder (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-65 */
           data-action="table-map-reorder-pipeline"
           type="button"
           onClick={() => {
@@ -1558,7 +1559,7 @@ export function StandardTableBenchmark() {
         >
           Reprice + sort one row
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-66 */
           data-action="table-map-reorder-pipeline-snapshot"
           type="button"
           onClick={() => {
@@ -1578,7 +1579,7 @@ export function StandardTableBenchmark() {
         >
           Reprice + sort one row (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-67 */
           data-action="table-multi-map-reorder-pipeline"
           type="button"
           onClick={() => {
@@ -1596,7 +1597,7 @@ export function StandardTableBenchmark() {
         >
           Review + reprice + sort one row
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-68 */
           data-action="table-multi-map-reorder-pipeline-snapshot"
           type="button"
           onClick={() => {
@@ -1615,7 +1616,7 @@ export function StandardTableBenchmark() {
         >
           Review + reprice + sort one row (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-69 */
           data-action="table-multi-map-reverse-pipeline"
           type="button"
           onClick={() => {
@@ -1635,7 +1636,7 @@ export function StandardTableBenchmark() {
         >
           Review + reprice + reverse rows
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-70 */
           data-action="table-multi-map-reverse-pipeline-snapshot"
           type="button"
           onClick={() => {
@@ -1656,7 +1657,7 @@ export function StandardTableBenchmark() {
         >
           Review + reprice + reverse rows (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-71 */
           data-action="table-multi-map-reverse-parity"
           type="button"
           onClick={() => {
@@ -1677,7 +1678,7 @@ export function StandardTableBenchmark() {
         >
           Review + reprice + reverse twice
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-72 */
           data-action="table-multi-map-reverse-parity-snapshot"
           type="button"
           onClick={() => {
@@ -1699,7 +1700,7 @@ export function StandardTableBenchmark() {
         >
           Review + reprice + reverse twice (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-73 */
           data-action="table-queued-map-reverse-parity"
           type="button"
           onClick={() => {
@@ -1720,7 +1721,7 @@ export function StandardTableBenchmark() {
         >
           Queue reverse + review + restore
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-74 */
           data-action="table-queued-map-reverse-parity-snapshot"
           type="button"
           onClick={() => {
@@ -1745,7 +1746,7 @@ export function StandardTableBenchmark() {
         >
           Queue reverse + review + restore (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-75 */
           data-action="table-reorder-then-map-pipeline"
           type="button"
           onClick={() => {
@@ -1765,7 +1766,7 @@ export function StandardTableBenchmark() {
         >
           Reverse + review one row
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-76 */
           data-action="table-reorder-then-map-pipeline-snapshot"
           type="button"
           onClick={() => {
@@ -1786,7 +1787,7 @@ export function StandardTableBenchmark() {
         >
           Reverse + review one row (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-77 */
           data-action="table-queued-reorder-then-map-pipeline"
           type="button"
           onClick={() => {
@@ -1807,7 +1808,7 @@ export function StandardTableBenchmark() {
         >
           Queue reverse + review one row
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-78 */
           data-action="table-queued-reorder-then-map-pipeline-snapshot"
           type="button"
           onClick={() => {
@@ -1831,7 +1832,7 @@ export function StandardTableBenchmark() {
         >
           Queue reverse + review one row (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-79 */
           data-action="table-queued-map-then-reorder-pipeline"
           type="button"
           onClick={() => {
@@ -1852,7 +1853,7 @@ export function StandardTableBenchmark() {
         >
           Queue review + reverse rows
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-80 */
           data-action="table-queued-map-then-reorder-pipeline-snapshot"
           type="button"
           onClick={() => {
@@ -1876,7 +1877,7 @@ export function StandardTableBenchmark() {
         >
           Queue review + reverse rows (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-81 */
           data-action="table-queued-map-reorder-chain"
           type="button"
           onClick={() => {
@@ -1898,7 +1899,7 @@ export function StandardTableBenchmark() {
         >
           Queue review + two reversals
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-82 */
           data-action="table-queued-map-reorder-chain-snapshot"
           type="button"
           onClick={() => {
@@ -1926,7 +1927,7 @@ export function StandardTableBenchmark() {
         >
           Queue review + two reversals (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-83 */
           data-action="table-sort"
           type="button"
           onClick={() => {
@@ -1941,7 +1942,7 @@ export function StandardTableBenchmark() {
         >
           Sort rows
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-84 */
           data-action="table-sort-snapshot"
           type="button"
           onClick={() => {
@@ -1957,7 +1958,7 @@ export function StandardTableBenchmark() {
         >
           Sort rows (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-85 */
           data-action="table-replace"
           type="button"
           onClick={() => {
@@ -1975,7 +1976,7 @@ export function StandardTableBenchmark() {
         >
           Replace 1,000
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-86 */
           data-action="table-remove-snapshot"
           type="button"
           onClick={() => {
@@ -1993,7 +1994,7 @@ export function StandardTableBenchmark() {
         >
           Remove middle (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-87 */
           data-action="table-update"
           id="update"
           type="button"
@@ -2009,7 +2010,7 @@ export function StandardTableBenchmark() {
         >
           Update every 10th
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-88 */
           data-action="table-multi-map-update"
           type="button"
           onClick={() => {
@@ -2028,7 +2029,7 @@ export function StandardTableBenchmark() {
         >
           Review + reprice every 10th
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-89 */
           data-action="table-multi-map-update-snapshot"
           type="button"
           onClick={() => {
@@ -2048,7 +2049,7 @@ export function StandardTableBenchmark() {
         >
           Review + reprice every 10th (snapshot control)
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-90 */
           data-action="table-mark"
           type="button"
           onClick={() => {
@@ -2086,7 +2087,7 @@ export function StandardTableBenchmark() {
         >
           Mark two rows
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-91 */
           data-action="table-queue"
           type="button"
           onClick={() => {
@@ -2124,7 +2125,7 @@ export function StandardTableBenchmark() {
         >
           Queue two rows
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-92 */
           data-action="table-seed-dense-targets"
           type="button"
           onClick={() => {
@@ -2138,7 +2139,7 @@ export function StandardTableBenchmark() {
         >
           Seed dense targets
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-93 */
           data-action="table-toggle-dense-mark"
           type="button"
           onClick={() => {
@@ -2156,7 +2157,7 @@ export function StandardTableBenchmark() {
         >
           Toggle one dense mark
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-94 */
           data-action="table-update-dense-queue"
           type="button"
           onClick={() => {
@@ -2173,7 +2174,7 @@ export function StandardTableBenchmark() {
         >
           Update one dense queue value
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-95 */
           data-action="table-toggle-snapshot-mark"
           type="button"
           onClick={() => {
@@ -2189,7 +2190,7 @@ export function StandardTableBenchmark() {
         >
           Toggle one snapshot mark
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-96 */
           data-action="table-update-snapshot-queue"
           type="button"
           onClick={() => {
@@ -2204,7 +2205,7 @@ export function StandardTableBenchmark() {
         >
           Update one snapshot queue value
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-97 */
           data-action="table-swap"
           id="swaprows"
           type="button"
@@ -2227,7 +2228,7 @@ export function StandardTableBenchmark() {
         >
           Swap rows
         </button>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-98 */
           data-action="table-clear"
           id="clear"
           type="button"
@@ -2283,7 +2284,7 @@ export function StandardTableBenchmark() {
                   <span className={`status status--${row.status}`}>{row.status}</span>
                 </td>
                 <td className="row-actions">
-                  <button
+                  <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-99 */
                     aria-label={`Select order ${row.id}`}
                     data-action="select-row"
                     data-row-id={row.id}
@@ -2296,7 +2297,7 @@ export function StandardTableBenchmark() {
                   >
                     Select
                   </button>
-                  <button
+                  <button /* @uxid examples/react-compiler-dashboard/src/components/standard-table-benchmark::StandardTableBenchmark.button-100 */
                     aria-label={`Remove order ${row.id}`}
                     data-action="remove-row"
                     data-row-id={row.id}

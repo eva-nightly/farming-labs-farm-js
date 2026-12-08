@@ -4,6 +4,7 @@ import type { JSX } from "preact";
 import { useState } from "preact/hooks";
 import { authClient } from "../lib/auth-client";
 
+// @uxid packages/create-farm-app/templates/_integrations/better-auth/preact/src/components/auth-form::AuthForm
 export function AuthForm({ mode }: { mode: "sign-in" | "sign-up" }) {
   const isSignUp = mode === "sign-up";
   const [pending, setPending] = useState(false);
@@ -42,26 +43,26 @@ export function AuthForm({ mode }: { mode: "sign-in" | "sign-up" }) {
         <h1>{isSignUp ? "Create account." : "Welcome back."}</h1>
       </div>
 
-      <form className="auth-form" onSubmit={submit}>
+      <form /* @uxid packages/create-farm-app/templates/_integrations/better-auth/preact/src/components/auth-form::AuthForm-8.form */ className="auth-form" onSubmit={submit}>
         {isSignUp ? (
-          <label className="field">
+          <label /* @uxid packages/create-farm-app/templates/_integrations/better-auth/preact/src/components/auth-form::AuthForm-8.label */ className="field">
             <span>
               <small>01</small> Name
             </span>
-            <input autoComplete="name" minLength={2} name="name" required type="text" />
+            <input /* @uxid packages/create-farm-app/templates/_integrations/better-auth/preact/src/components/auth-form::AuthForm-8.name */ autoComplete="name" minLength={2} name="name" required type="text" />
           </label>
         ) : null}
-        <label className="field">
+        <label /* @uxid packages/create-farm-app/templates/_integrations/better-auth/preact/src/components/auth-form::AuthForm-8.label-2 */ className="field">
           <span>
             <small>{isSignUp ? "02" : "01"}</small> Email
           </span>
-          <input autoComplete="email" name="email" required type="email" />
+          <input /* @uxid packages/create-farm-app/templates/_integrations/better-auth/preact/src/components/auth-form::AuthForm-8.email */ autoComplete="email" name="email" required type="email" />
         </label>
-        <label className="field">
+        <label /* @uxid packages/create-farm-app/templates/_integrations/better-auth/preact/src/components/auth-form::AuthForm-8.label-3 */ className="field">
           <span>
             <small>{isSignUp ? "03" : "02"}</small> Password
           </span>
-          <input
+          <input /* @uxid packages/create-farm-app/templates/_integrations/better-auth/preact/src/components/auth-form::AuthForm-8.password */
             autoComplete={isSignUp ? "new-password" : "current-password"}
             minLength={8}
             name="password"
@@ -71,13 +72,13 @@ export function AuthForm({ mode }: { mode: "sign-in" | "sign-up" }) {
         </label>
 
         {error ? (
-          <div className="form-error" role="alert">
+          <div /* @uxid packages/create-farm-app/templates/_integrations/better-auth/preact/src/components/auth-form::AuthForm-8.div */ className="form-error" role="alert">
             <strong>Authentication failed</strong>
             <span>{error}</span>
           </div>
         ) : null}
 
-        <button className="button button-primary auth-submit" disabled={pending} type="submit">
+        <button /* @uxid packages/create-farm-app/templates/_integrations/better-auth/preact/src/components/auth-form::AuthForm-8.button */ className="button button-primary auth-submit" disabled={pending} type="submit">
           <span>{pending ? "Please wait…" : isSignUp ? "Create account" : "Sign in"}</span>
           <span aria-hidden="true">{pending ? "···" : "→"}</span>
         </button>
@@ -85,7 +86,7 @@ export function AuthForm({ mode }: { mode: "sign-in" | "sign-up" }) {
 
       <p className="auth-switch">
         {isSignUp ? "Have an account?" : "Need an account?"}{" "}
-        <a href={isSignUp ? "/sign-in" : "/sign-up"}>{isSignUp ? "Sign in →" : "Sign up →"}</a>
+        <a /* @uxid packages/create-farm-app/templates/_integrations/better-auth/preact/src/components/auth-form::AuthForm-8.link */ href={isSignUp ? "/sign-in" : "/sign-up"}>{isSignUp ? "Sign in →" : "Sign up →"}</a>
       </p>
     </div>
   );

@@ -3,6 +3,7 @@ import { Link } from "@farm.js/core/client";
 import { DeviceCard } from "./device-card";
 import { LanguagePicker } from "./language-picker";
 
+// @uxid examples/mobile/src/app/(styled)/settings/page::SettingsPage
 export default function SettingsPage() {
   return (
     <>
@@ -11,13 +12,13 @@ export default function SettingsPage() {
       <DeviceCard />
       <ul className="list">
         <li>
-          <Link className="row" href="/settings/device">
+          <Link /* @uxid examples/mobile/src/app/(styled)/settings/page::SettingsPage.link */ className="row" href="/settings/device">
             <strong>Device</strong>
             <span>page.kt: a platform screen on Android</span>
           </Link>
         </li>
         <li>
-          <Link className="row" href="/about">
+          <Link /* @uxid examples/mobile/src/app/(styled)/settings/page::SettingsPage.link-2 */ className="row" href="/about">
             <strong>About</strong>
             <span>A push on the Settings tab's own stack</span>
           </Link>

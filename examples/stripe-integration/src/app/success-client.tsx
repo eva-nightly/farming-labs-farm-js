@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { apiClient } from "../lib/api";
 
+// @uxid examples/stripe-integration/src/app/success-client::SuccessClient
 export function SuccessClient(props: {
   sessionId?: string;
   customerId?: string;
@@ -68,7 +69,7 @@ export function SuccessClient(props: {
       </div>
 
       <div className="action-row">
-        <button
+        <button /* @uxid examples/stripe-integration/src/app/success-client::SuccessClient.button */
           className="primary-button"
           disabled={openingPortal}
           onClick={() => void openPortal()}
@@ -77,7 +78,7 @@ export function SuccessClient(props: {
           {openingPortal ? <span className="button-spinner" aria-hidden="true" /> : null}
           <span>{openingPortal ? "Opening Portal..." : "Open Billing Portal"}</span>
         </button>
-        <a className="secondary-link" href="/">
+        <a /* @uxid examples/stripe-integration/src/app/success-client::SuccessClient.link */ className="secondary-link" href="/">
           Start Another Checkout
         </a>
       </div>

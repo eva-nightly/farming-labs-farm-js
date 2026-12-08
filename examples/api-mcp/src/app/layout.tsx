@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "Turn opted-in typed Farm API routes into MCP tools.",
 };
 
+// @uxid examples/api-mcp/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return <main className="shell">{children}</main>;
 }

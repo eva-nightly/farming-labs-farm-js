@@ -1,5 +1,6 @@
 import { FederatedCheckout } from "./federated-checkout";
 
+// @uxid examples/federation-demo/host/src/app/page::Page
 export default function Page() {
   return (
     <main>

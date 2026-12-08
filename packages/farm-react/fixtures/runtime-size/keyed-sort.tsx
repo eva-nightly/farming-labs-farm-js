@@ -13,6 +13,7 @@ interface Row {
   rank: number;
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-sort::SortTable
 export function SortTable() {
   const [rows, setRows] = useState<Row[]>([
     { id: 1, label: "Alpha", rank: 2 },
@@ -20,7 +21,7 @@ export function SortTable() {
   ]);
   return (
     <main>
-      <button
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-sort::SortTable.button */
         onClick={() =>
           setRows((current) => current.toSorted((left, right) => left.rank - right.rank))
         }

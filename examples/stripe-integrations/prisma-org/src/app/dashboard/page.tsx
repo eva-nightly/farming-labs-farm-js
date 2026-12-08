@@ -318,6 +318,7 @@ function getPlanProduct(
   );
 }
 
+// @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage
 export default function DashboardPage() {
   const [session, setSession] = useState<SessionState>({ status: "loading" });
   const [organizations, setOrganizations] = useState<AuthOrganizationRecord[]>([]);
@@ -1285,7 +1286,7 @@ export default function DashboardPage() {
           <span className="eyebrow">Organization Dashboard</span>
           <div className="theme-toggle" aria-label="Theme mode">
             {(["light", "dark"] as const).map((mode) => (
-              <button
+              <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button */
                 key={mode}
                 className={`theme-toggle-button${themeMode === mode ? " is-active" : ""}`}
                 onClick={() => setThemeMode(mode)}
@@ -1304,11 +1305,11 @@ export default function DashboardPage() {
         {session.status === "ready" ? (
           <>
             <div className="action-row hero-action-row">
-              <a className="secondary-link" href="/">
+              <a /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.link */ className="secondary-link" href="/">
                 View Pricing
               </a>
               {canOpenBillingPortal ? (
-                <button
+                <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-2 */
                   className="secondary-button"
                   disabled={busyAction === "billing-portal"}
                   onClick={() => void openBillingPortal()}
@@ -1338,7 +1339,7 @@ export default function DashboardPage() {
           {session.status === "unauthorized" ? (
             <>
               <p>You need to sign in before accessing the organization dashboard.</p>
-              <a className="primary-link" href="/sign-in">
+              <a /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.link-2 */ className="primary-link" href="/sign-in">
                 Go to Sign In
               </a>
             </>
@@ -1360,10 +1361,10 @@ export default function DashboardPage() {
                 </div>
               </div>
               <div className="action-row">
-                <button className="primary-button" onClick={logout} type="button">
+                <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-3 */ className="primary-button" onClick={logout} type="button">
                   Logout
                 </button>
-                <a className="secondary-link" href="/">
+                <a /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.link-3 */ className="secondary-link" href="/">
                   Back to Pricing
                 </a>
               </div>
@@ -1374,16 +1375,16 @@ export default function DashboardPage() {
         <section className="card">
           <h2>Create Organization</h2>
           <p>Create a Better Auth organization, then Farm will bill the active org.</p>
-          <form className="mock-form" onSubmit={createOrganization}>
-            <label>
+          <form /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.form */ className="mock-form" onSubmit={createOrganization}>
+            <label /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.label */>
               Organization Name
-              <input defaultValue="Acme Team" name="name" type="text" />
+              <input /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.name */ defaultValue="Acme Team" name="name" type="text" />
             </label>
-            <label>
+            <label /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.label-2 */>
               Slug
-              <input name="slug" placeholder="acme-team-jane" type="text" />
+              <input /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.slug */ name="slug" placeholder="acme-team-jane" type="text" />
             </label>
-            <button
+            <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-4 */
               className="primary-button"
               disabled={busyAction === "create-org"}
               type="submit"
@@ -1405,7 +1406,7 @@ export default function DashboardPage() {
                     <strong>{organization.name}</strong>
                     <span>{organization.slug}</span>
                   </div>
-                  <button
+                  <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-5 */
                     className="secondary-button"
                     disabled={busyAction === `set-active:${organization.id}`}
                     onClick={() => void activateOrganization(organization.id)}
@@ -1429,12 +1430,12 @@ export default function DashboardPage() {
             Sent invites show up on the active organization below. The incoming invitation card
             only shows invites for the currently signed-in user's email.
           </p>
-          <form className="mock-form" onSubmit={inviteMember}>
-            <label>
+          <form /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.form-2 */ className="mock-form" onSubmit={inviteMember}>
+            <label /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.label-3 */>
               Teammate Email
-              <input defaultValue="teammate@farmjs.dev" name="email" type="email" />
+              <input /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.email */ defaultValue="teammate@farmjs.dev" name="email" type="email" />
             </label>
-            <button
+            <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-6 */
               className="primary-button"
               disabled={!activeOrganization || busyAction === "invite-member"}
               type="submit"
@@ -1490,7 +1491,7 @@ export default function DashboardPage() {
                   </div>
                 </div>
                 <div className="action-row">
-                  <a className="primary-link" href="/">
+                  <a /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.link-4 */ className="primary-link" href="/">
                     Review Pricing
                   </a>
                 </div>
@@ -1525,10 +1526,10 @@ export default function DashboardPage() {
                     <span>{extraSeatPriceLabel ?? "Configure the Stripe seat add-on price to enable paid seat upgrades."}</span>
                   </div>
                 </div>
-                <form className="mock-form" onSubmit={updatePurchasedSeats}>
-                  <label>
+                <form /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.form-3 */ className="mock-form" onSubmit={updatePurchasedSeats}>
+                  <label /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.label-4 */>
                     Total Seats To Purchase
-                    <input
+                    <input /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.number */
                       min={includedSeatsForCurrentProduct ?? 1}
                       step={1}
                       type="number"
@@ -1537,7 +1538,7 @@ export default function DashboardPage() {
                     />
                   </label>
                   <div className="action-row">
-                    <button
+                    <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-7 */
                       className="primary-button"
                       disabled={
                         !billingStatus?.stripeSubscriptionId ||
@@ -1551,7 +1552,7 @@ export default function DashboardPage() {
                       {busyAction === "seat-upgrade" ? "Updating..." : "Upgrade Seats"}
                     </button>
                     {canOpenBillingPortal ? (
-                      <button
+                      <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-8 */
                         className="secondary-button"
                         disabled={busyAction === "billing-portal"}
                         onClick={() => void openBillingPortal()}
@@ -1560,7 +1561,7 @@ export default function DashboardPage() {
                         {busyAction === "billing-portal" ? "Opening..." : "Open Billing Portal"}
                       </button>
                     ) : null}
-                    <a className="secondary-link" href="/">
+                    <a /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.link-5 */ className="secondary-link" href="/">
                       Review Base Pricing
                     </a>
                   </div>
@@ -1613,7 +1614,7 @@ export default function DashboardPage() {
                     <strong>{invitation.organizationName ?? invitation.organizationId}</strong>
                     <span>{invitation.email}</span>
                   </div>
-                  <button
+                  <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-9 */
                     className="secondary-button"
                     disabled={busyAction === `accept:${invitation.id}`}
                     onClick={() => void acceptInvitation(invitation.id)}
@@ -1676,10 +1677,10 @@ export default function DashboardPage() {
                 </div>
               </div>
               <div className="action-row">
-                <a className="primary-link" href="/">
+                <a /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.link-6 */ className="primary-link" href="/">
                   Open Pricing
                 </a>
-                  <button
+                  <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-10 */
                     className="secondary-button"
                     disabled={!canOpenBillingPortal || busyAction === "billing-portal"}
                     onClick={() => void openBillingPortal()}
@@ -1700,10 +1701,10 @@ export default function DashboardPage() {
             real Stripe seat purchase flow above. Leave it blank to fall back to plan limits or
             subscription quantity.
           </p>
-          <form className="mock-form" onSubmit={updateSeatOverride}>
-            <label>
+          <form /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.form-4 */ className="mock-form" onSubmit={updateSeatOverride}>
+            <label /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.label-5 */>
               Manual Seat Override
-              <input
+              <input /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.number-2 */
                 min={0}
                 step={1}
                 type="number"
@@ -1712,14 +1713,14 @@ export default function DashboardPage() {
               />
             </label>
             <div className="action-row">
-              <button
+              <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-11 */
                 className="primary-button"
                 disabled={!activeOrganization || busyAction === "seat-override"}
                 type="submit"
               >
                 {busyAction === "seat-override" ? "Saving..." : "Save Override"}
               </button>
-              <button
+              <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-12 */
                 className="secondary-button"
                 disabled={!activeOrganization || busyAction === "seat-override"}
                 onClick={() => setSeatOverrideInput("")}
@@ -1810,7 +1811,7 @@ export default function DashboardPage() {
                     </div>
                   </div>
                   <div className="action-row">
-                    <button
+                    <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-13 */
                       className="secondary-button"
                       disabled={!activeOrganization || busyAction === "demo-project"}
                       onClick={() => void createDemoProject()}
@@ -1818,7 +1819,7 @@ export default function DashboardPage() {
                     >
                       {busyAction === "demo-project" ? "Creating..." : "Create Demo Project"}
                     </button>
-                    <button
+                    <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-14 */
                       className="secondary-button"
                       disabled={!activeOrganization || busyAction === "tokens:25000"}
                       onClick={() => void spendDemoTokens(25_000)}
@@ -1872,7 +1873,7 @@ export default function DashboardPage() {
                     </div>
                   </div>
                   <div className="action-row">
-                    <button
+                    <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-15 */
                       className="secondary-button"
                       disabled={
                         !activeOrganization ||
@@ -1886,7 +1887,7 @@ export default function DashboardPage() {
                         ? "Reporting..."
                         : "Report 25k Stripe Metered Tokens"}
                     </button>
-                    <button
+                    <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-16 */
                       className="secondary-button"
                       disabled={
                         !activeOrganization ||
@@ -1900,7 +1901,7 @@ export default function DashboardPage() {
                         ? "Reporting..."
                         : overageTestLabel}
                     </button>
-                    <button
+                    <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-17 */
                       className="secondary-button"
                       disabled={
                         !activeOrganization ||
@@ -1914,7 +1915,7 @@ export default function DashboardPage() {
                         ? "Reporting..."
                         : "Report 1 Stripe Metered API Call"}
                     </button>
-                    <button
+                    <button /* @uxid examples/stripe-integrations/prisma-org/src/app/dashboard/page::DashboardPage-10.button-18 */
                       className="secondary-button"
                       disabled={!activeOrganization || busyAction === "load"}
                       onClick={() => void refreshMeterTotals()}

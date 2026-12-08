@@ -17,6 +17,7 @@ async function listStations() {
 
 export const metadata = { title: "Map" };
 
+// @uxid examples/mobile/src/app/(styled)/map/page.native::MapScreen
 export default function MapScreen() {
   const navigate = useNavigate();
   // A community native module, linked into the Android app from the app's dependencies.
@@ -56,7 +57,7 @@ export default function MapScreen() {
         <Text style={styles.deviceText} testID="device-model">
           Device: {model}
         </Text>
-        <Pressable
+        <Pressable /* @uxid examples/mobile/src/app/(styled)/map/page.native::MapScreen.pressable */
           accessibilityRole="button"
           onPress={() => {
             setVibrateError(undefined);
@@ -69,7 +70,7 @@ export default function MapScreen() {
         </Pressable>
       </View>
       <View style={styles.blazeRow}>
-        <Image
+        <Image /* @uxid examples/mobile/src/app/(styled)/map/page.native::MapScreen.image */
           accessibilityLabel="Trail blaze"
           onError={(event) => setBlaze(`failed (${event.nativeEvent.error})`)}
           onLoad={() => setBlaze("loaded")}
@@ -86,13 +87,13 @@ export default function MapScreen() {
       </Text>
       {vibrateError ? <Text style={styles.error}>{vibrateError}</Text> : null}
       {error ? <Text style={styles.error}>{error.message}</Text> : null}
-      <FlatList
+      <FlatList /* @uxid examples/mobile/src/app/(styled)/map/page.native::MapScreen.flatlist */
         data={stations}
         keyExtractor={(station) => station.id}
         refreshing={refreshing}
         onRefresh={refresh}
         renderItem={({ item }) => (
-          <Pressable
+          <Pressable /* @uxid examples/mobile/src/app/(styled)/map/page.native::MapScreen.pressable-2 */
             accessibilityRole="link"
             onPress={() => navigate(`/stations/${item.id}`)}
             style={({ pressed }) => [styles.row, pressed && styles.pressed]}
@@ -103,7 +104,7 @@ export default function MapScreen() {
           </Pressable>
         )}
       />
-      <Pressable
+      <Pressable /* @uxid examples/mobile/src/app/(styled)/map/page.native::MapScreen.pressable-3 */
         accessibilityRole="button"
         onPress={() => navigate("/about")}
         style={({ pressed }) => [styles.button, pressed && styles.pressed]}

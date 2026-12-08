@@ -3,6 +3,7 @@ const items = Array.from({ length: 120 }, (_, index) => ({
   label: `Benchmark item ${String(index + 1).padStart(3, "0")}`,
 }));
 
+// @uxid benchmarks/frameworks/apps/farm/src/app/page::BenchmarkPage
 export default function BenchmarkPage() {
   const renderedAt = Date.now();
 

@@ -34,6 +34,7 @@ export const metadata = {
 
 const art = POST_ART[openshipPost.href];
 
+// @uxid docs/src/app/blog/openship/layout::OpenshipPostLayout
 export default function OpenshipPostLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

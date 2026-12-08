@@ -2,6 +2,7 @@ import { SWRConfig } from "swr";
 import { SwrUser } from "../../../components/compat/swr-user";
 
 // SWR's server-components pattern: a server component passes fallback data through SWRConfig.
+// @uxid examples/server-components/src/app/compat/swr/page::SwrPage
 export default function SwrPage() {
   return (
     <section>

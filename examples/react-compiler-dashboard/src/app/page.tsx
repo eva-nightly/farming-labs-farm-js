@@ -1,22 +1,23 @@
 import { OperationsDashboard } from "../components/operations-dashboard";
 import { StandardTableBenchmark } from "../components/standard-table-benchmark";
 
+// @uxid examples/react-compiler-dashboard/src/app/page::HomePage
 export default function HomePage() {
   return (
     <main className="app-shell">
       <aside className="sidebar" aria-label="Benchmark navigation">
-        <a className="brand" href="#dashboard" aria-label="Farm compiler benchmark home">
+        <a /* @uxid examples/react-compiler-dashboard/src/app/page::HomePage-15.link */ className="brand" href="#dashboard" aria-label="Farm compiler benchmark home">
           <span className="brand-mark">F</span>
           <span>FARM / AOT</span>
         </a>
         <nav>
-          <a className="nav-link nav-link--active" href="#dashboard">
+          <a /* @uxid examples/react-compiler-dashboard/src/app/page::HomePage-15.link-2 */ className="nav-link nav-link--active" href="#dashboard">
             <span>01</span> Operations
           </a>
-          <a className="nav-link" href="#table-benchmark">
+          <a /* @uxid examples/react-compiler-dashboard/src/app/page::HomePage-15.link-3 */ className="nav-link" href="#table-benchmark">
             <span>02</span> 1K / 10K rows
           </a>
-          <a className="nav-link" href="#methodology">
+          <a /* @uxid examples/react-compiler-dashboard/src/app/page::HomePage-15.link-4 */ className="nav-link" href="#methodology">
             <span>03</span> Method
           </a>
         </nav>

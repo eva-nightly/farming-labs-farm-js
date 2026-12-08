@@ -179,11 +179,12 @@ function nativeChildren(children: ReactNode): ReactNode {
   });
 }
 
+// @uxid packages/farm-native/src/ui::View
 export function View(
   props: BoxProps & { children?: ReactNode; "aria-label"?: string; role?: string; as?: string },
 ) {
   return (
-    <NativeView
+    <NativeView /* @uxid packages/farm-native/src/ui::View.nativeview */
       accessibilityLabel={props["aria-label"]}
       role={roleOf(props.role, props.as)}
       style={boxStyle(props) as ViewStyle}
@@ -193,6 +194,7 @@ export function View(
   );
 }
 
+// @uxid packages/farm-native/src/ui::Text
 export function Text(props: {
   children?: ReactNode;
   size?: number | string;
@@ -218,7 +220,7 @@ export function Text(props: {
   if (props.color != null) style.color = color(props.color);
   if (props.align != null) style.textAlign = props.align;
   return (
-    <NativeText
+    <NativeText /* @uxid packages/farm-native/src/ui::Text.nativetext */
       role={roleOf(undefined, props.as)}
       style={style as TextStyle}
       numberOfLines={props.numberOfLines}
@@ -258,6 +260,7 @@ function useNaturalSize(uri: string | undefined): { width: number; height: numbe
   return size && size.uri === uri ? size : undefined;
 }
 
+// @uxid packages/farm-native/src/ui::Image
 export function Image(props: {
   src: string;
   alt?: string;
@@ -296,6 +299,7 @@ export function Image(props: {
   );
 }
 
+// @uxid packages/farm-native/src/ui::Pressable
 export function Pressable(
   props: BoxProps & {
     children?: ReactNode;
@@ -312,7 +316,7 @@ export function Pressable(
   };
   const style = boxStyle(props);
   return (
-    <NativePressable
+    <NativePressable /* @uxid packages/farm-native/src/ui::Pressable.nativepressable */
       accessibilityRole={props.href != null ? "link" : "button"}
       accessibilityLabel={props["aria-label"]}
       disabled={props.disabled}
@@ -330,6 +334,7 @@ export function Pressable(
  * through `pick`, such as an app module's `Device.pickPhoto`; without `pick` it is disabled. The
  * `file://` URI a module resolves loads in `Image` as is.
  */
+// @uxid packages/farm-native/src/ui::PhotoPicker
 export function PhotoPicker(
   props: BoxProps & {
     children?: ReactNode;
@@ -343,7 +348,7 @@ export function PhotoPicker(
   const { pick, onPick, onError } = props;
   const style = boxStyle(props);
   return (
-    <NativePressable
+    <NativePressable /* @uxid packages/farm-native/src/ui::PhotoPicker.nativepressable */
       accessibilityRole="button"
       accessibilityLabel={props["aria-label"]}
       disabled={props.disabled === true || !pick}
@@ -370,6 +375,7 @@ const KEYBOARDS: Record<
   search: "web-search",
 };
 
+// @uxid packages/farm-native/src/ui::TextInput
 export function TextInput(
   props: Omit<BoxProps, "direction" | "gap" | "align" | "justify"> & {
     value?: string;
@@ -384,7 +390,7 @@ export function TextInput(
   },
 ) {
   return (
-    <NativeTextInput
+    <NativeTextInput /* @uxid packages/farm-native/src/ui::TextInput.nativetextinput */
       accessibilityLabel={props["aria-label"]}
       value={props.value}
       defaultValue={props.defaultValue}
@@ -408,6 +414,7 @@ interface ListRow {
   onPress?: () => void;
 }
 
+// @uxid packages/farm-native/src/ui::Row
 function Row({ row }: { row: ListRow }) {
   const content = (
     <View direction="row" align="center" gap="md" paddingX="md" paddingY="sm">
@@ -425,7 +432,7 @@ function Row({ row }: { row: ListRow }) {
   );
   if (row.href != null || row.onPress != null) {
     return (
-      <Pressable href={row.href} onPress={row.onPress}>
+      <Pressable /* @uxid packages/farm-native/src/ui::Row.pressable */ href={row.href} onPress={row.onPress}>
         {content}
       </Pressable>
     );
@@ -434,6 +441,7 @@ function Row({ row }: { row: ListRow }) {
 }
 
 /** The web's list as a recycling `FlatList`: rows render as they scroll into view. */
+// @uxid packages/farm-native/src/ui::List
 export function List<T>(props: {
   items: readonly T[];
   row: (item: T, index: number) => ListRow;

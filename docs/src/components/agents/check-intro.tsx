@@ -21,6 +21,7 @@ function isHistoryVisit(): boolean {
  * "Scan again" and "Check another site" stay on the page. `initialScan` is a report the server
  * rendered for a form post without JavaScript.
  */
+// @uxid docs/src/components/agents/check-intro::AgentCheckIntro
 export function AgentCheckIntro({
   children,
   initialScan,
@@ -64,7 +65,7 @@ export function AgentCheckIntro({
   return (
     <div ref={report} className="agent-check-report">
       {/* "Scan again" posts this form when the page has no JavaScript. */}
-      <form
+      <form /* @uxid docs/src/components/agents/check-intro::AgentCheckIntro.form */
         id="agent-check-rescan"
         hidden
         action="/api/agents/check"
@@ -74,21 +75,21 @@ export function AgentCheckIntro({
           void runAgentCheck(scan.report.url);
         }}
       >
-        <input type="hidden" name="url" value={scan.report.url} />
+        <input /* @uxid docs/src/components/agents/check-intro::AgentCheckIntro.hidden */ type="hidden" name="url" value={scan.report.url} />
       </form>
       <AgentCheckReportSections
         scan={scan}
         actions={
           <>
             <AgentCheckNextSteps scan={scan} />
-            <div
+            <div /* @uxid docs/src/components/agents/check-intro::AgentCheckIntro.div */
               className="agent-check-action-group"
               data-quiet=""
               role="group"
               aria-label="Report"
             >
               <AgentCheckCopyLink path={agentCheckPath(scan.report.url)} />
-              <button
+              <button /* @uxid docs/src/components/agents/check-intro::AgentCheckIntro.button */
                 type="submit"
                 form="agent-check-rescan"
                 disabled={pending}
@@ -96,7 +97,7 @@ export function AgentCheckIntro({
               >
                 {pending ? "Scanning…" : "Scan again"}
               </button>
-              <a
+              <a /* @uxid docs/src/components/agents/check-intro::AgentCheckIntro.link */
                 href="/agents/check"
                 onClick={(event) => {
                   event.preventDefault();
@@ -106,7 +107,7 @@ export function AgentCheckIntro({
               >
                 Check another site
               </a>
-              <span className="agent-check-action-status" role="status" aria-live="polite">
+              <span /* @uxid docs/src/components/agents/check-intro::AgentCheckIntro.span */ className="agent-check-action-status" role="status" aria-live="polite">
                 {error && !pending ? agentCheckErrorMessage(error) : ""}
               </span>
             </div>

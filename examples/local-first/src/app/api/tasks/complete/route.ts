@@ -9,7 +9,9 @@ import { schema } from "../../../../schema";
  * database and the rule does not change.
  */
 let ormPromise: ReturnType<typeof buildOrm> | undefined;
+// @uxid examples/local-first/src/app/api/tasks/complete/route::buildOrm
 const buildOrm = () => createIntegrationOrm({ schema, client: getStorage("app") });
+// @uxid examples/local-first/src/app/api/tasks/complete/route::orm
 const orm = () => (ormPromise ??= buildOrm());
 
 /**

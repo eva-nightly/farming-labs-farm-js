@@ -37,6 +37,7 @@ const geistPixel = localFont({
   preload: false,
 });
 
+// @uxid docs/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return (
     <>

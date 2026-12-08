@@ -6,13 +6,14 @@ interface Row {
   label: string;
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-structural-prepend::StructuralPrependTable
 export function StructuralPrependTable() {
   const [rows, setRows] = useState<Row[]>(
     Array.from({ length: 1_000 }, (_, id) => ({ id, label: `Row ${id}` })),
   );
   return (
     <main>
-      <button
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-structural-prepend::StructuralPrependTable.button */
         onClick={() => {
           setRows((current) => current.filter((row) => row.id !== 500));
           setRows((current) => [{ id: 1_001, label: "Prepended row" }, ...current]);

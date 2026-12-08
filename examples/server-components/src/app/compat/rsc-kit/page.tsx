@@ -3,6 +3,7 @@ import { KitLabel } from "../../../components/compat/kit-label";
 
 // A package with a react-server build, used from a server component as React Server Components
 // resolve it: its server component and server-only helper, and its "use client" provider.
+// @uxid examples/server-components/src/app/compat/rsc-kit/page::RscKitPage
 export default function RscKitPage() {
   return (
     <section>

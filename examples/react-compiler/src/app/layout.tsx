@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   },
 };
 
+// @uxid examples/react-compiler/src/app/layout::RootLayout
 export default function RootLayout({ children }: { children?: ReactNode }) {
   return <>{children}</>;
 }

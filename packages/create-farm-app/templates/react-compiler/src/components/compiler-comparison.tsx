@@ -5,6 +5,7 @@ import { useState } from "react";
 let compiledExecutions = 0;
 let reactExecutions = 0;
 
+// @uxid packages/create-farm-app/templates/react-compiler/src/components/compiler-comparison::CompiledCounter
 export function CompiledCounter() {
   const [count, setCount] = useState(0);
 
@@ -31,7 +32,7 @@ export function CompiledCounter() {
         </div>
       </dl>
 
-      <button type="button" data-action="update" onClick={() => setCount((value) => value + 1)}>
+      <button /* @uxid packages/create-farm-app/templates/react-compiler/src/components/compiler-comparison::CompiledCounter-2.button */ type="button" data-action="update" onClick={() => setCount((value) => value + 1)}>
         Update compiled state
         <span aria-hidden="true">↗</span>
       </button>
@@ -39,6 +40,7 @@ export function CompiledCounter() {
   );
 }
 
+// @uxid packages/create-farm-app/templates/react-compiler/src/components/compiler-comparison::BaseReactCounter
 export function BaseReactCounter() {
   "use no compiler";
 
@@ -65,7 +67,7 @@ export function BaseReactCounter() {
         </div>
       </dl>
 
-      <button type="button" data-action="update" onClick={() => setCount((value) => value + 1)}>
+      <button /* @uxid packages/create-farm-app/templates/react-compiler/src/components/compiler-comparison::BaseReactCounter-2.button */ type="button" data-action="update" onClick={() => setCount((value) => value + 1)}>
         Update React state
         <span aria-hidden="true">↗</span>
       </button>
@@ -73,6 +75,7 @@ export function BaseReactCounter() {
   );
 }
 
+// @uxid packages/create-farm-app/templates/react-compiler/src/components/compiler-comparison::CompilerComparison
 export function CompilerComparison() {
   return (
     <section className="compiler-check" aria-labelledby="compiler-check-title">

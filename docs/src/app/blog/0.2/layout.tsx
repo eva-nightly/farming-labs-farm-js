@@ -14,6 +14,7 @@ export const metadata = {
 
 const art = POST_ART[releasePreviewPost.href];
 
+// @uxid docs/src/app/blog/0.2/layout::ReleasePreviewLayout
 export default function ReleasePreviewLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

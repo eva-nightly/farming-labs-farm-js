@@ -14,6 +14,7 @@ type SessionState =
       };
     };
 
+// @uxid examples/supabase-integration/src/app/dashboard/page::DashboardPage
 export default function DashboardPage() {
   const [session, setSession] = useState<SessionState>({ status: "loading" });
   const [loggingOut, setLoggingOut] = useState(false);
@@ -85,7 +86,7 @@ export default function DashboardPage() {
         {session.status === "unauthorized" ? (
           <>
             <p>You need to sign in before accessing the dashboard.</p>
-            <a className="primary-link" href="/sign-in?returnTo=/dashboard">
+            <a /* @uxid examples/supabase-integration/src/app/dashboard/page::DashboardPage-13.link */ className="primary-link" href="/sign-in?returnTo=/dashboard">
               Sign In with Supabase
             </a>
           </>
@@ -106,11 +107,11 @@ export default function DashboardPage() {
               </div>
             </div>
             <div className="action-row">
-              <button className="ghost-button" type="button" onClick={handleLogout} disabled={loggingOut}>
+              <button /* @uxid examples/supabase-integration/src/app/dashboard/page::DashboardPage-13.button */ className="ghost-button" type="button" onClick={handleLogout} disabled={loggingOut}>
                 {loggingOut ? <span className="button-spinner" aria-hidden="true" /> : null}
                 <span>{loggingOut ? "Logging out..." : "Logout"}</span>
               </button>
-              <a className="secondary-link" href="/">
+              <a /* @uxid examples/supabase-integration/src/app/dashboard/page::DashboardPage-13.link-2 */ className="secondary-link" href="/">
                 Return Home
               </a>
             </div>

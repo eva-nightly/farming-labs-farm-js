@@ -82,12 +82,13 @@ const checks = [
 
 // Synchronous like /agents, so the hero's grid and selection wire hydrate with the page. A report
 // for a form post without JavaScript arrives through the middleware's data.
+// @uxid docs/src/app/agents/check/page::AgentCheckPage
 export default function AgentCheckPage({
   middleware,
 }: PagePropsWithMiddleware<AgentCheckMiddlewareData, "/agents/check">) {
   return (
     <div className="farm-home farm-agents min-h-screen overflow-x-clip bg-black font-sans text-white">
-      <a className="agents-skip-link" href="#agent-check-content">
+      <a /* @uxid docs/src/app/agents/check/page::AgentCheckPage.link */ className="agents-skip-link" href="#agent-check-content">
         Skip to content
       </a>
       <AnnouncementBar />
@@ -95,7 +96,7 @@ export default function AgentCheckPage({
         <div aria-hidden className="farm-page-rail" />
         <div className="farm-page-content min-w-0">
           <SiteHeader activePage="agents" />
-          <main id="agent-check-content" tabIndex={-1}>
+          <main /* @uxid docs/src/app/agents/check/page::AgentCheckPage.main */ id="agent-check-content" tabIndex={-1}>
             <AgentCheckIntro initialScan={middleware?.data.get("agentCheckScan")}>
               <section className="agents-hero farm-full-rule" aria-labelledby="agent-check-title">
                 <div className="agents-hero-copy">
@@ -193,10 +194,10 @@ export default function AgentCheckPage({
                   further: one gateway for your tools, and a trace of every agent run.
                 </p>
                 <div className="agents-links">
-                  <a href="/agents">
+                  <a /* @uxid docs/src/app/agents/check/page::AgentCheckPage.link-2 */ href="/agents">
                     Agent infrastructure <ArrowRight size={14} aria-hidden />
                   </a>
-                  <a href="/docs/getting-started">
+                  <a /* @uxid docs/src/app/agents/check/page::AgentCheckPage.link-3 */ href="/docs/getting-started">
                     Get started <ArrowRight size={14} aria-hidden />
                   </a>
                 </div>

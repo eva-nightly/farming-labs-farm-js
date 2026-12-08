@@ -1,5 +1,6 @@
 import { Clicker, HydrationCrash } from "../../../components/battle/crash";
 
+// @uxid examples/server-components/src/app/battle/crash/page::CrashPage
 export default function CrashPage() {
   return (
     <section>

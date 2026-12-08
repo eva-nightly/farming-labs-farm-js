@@ -15,6 +15,7 @@ export const metadata = {
 
 const art = POST_ART[agentWebsitePost.href];
 
+// @uxid docs/src/app/blog/ship-your-agent-with-your-website/layout::AgentWebsiteLayout
 export default function AgentWebsiteLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

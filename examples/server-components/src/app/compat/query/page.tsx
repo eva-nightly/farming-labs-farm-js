@@ -1,5 +1,6 @@
 import { QueryCount, QueryProvider } from "../../../components/compat/query-client";
 
+// @uxid examples/server-components/src/app/compat/query/page::ServerBlock
 async function ServerBlock() {
   await Promise.resolve();
   return (
@@ -10,6 +11,7 @@ async function ServerBlock() {
   );
 }
 
+// @uxid examples/server-components/src/app/compat/query/page::QueryPage
 export default function QueryPage() {
   return (
     <section>

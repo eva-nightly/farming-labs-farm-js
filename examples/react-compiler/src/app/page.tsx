@@ -13,6 +13,7 @@ import { RecursiveHostBlockExperiment } from "../components/recursive-host-block
 import { RecursiveKeyedScopeExperiment } from "../components/recursive-keyed-scope-experiment";
 import { StaticBindingExperiment } from "../components/static-binding-experiment";
 
+// @uxid examples/react-compiler/src/app/page::HomePage
 export default function HomePage() {
   return (
     <main className="page-shell">

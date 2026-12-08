@@ -50,6 +50,7 @@ export const RELEASES = {
   },
 } satisfies Record<string, Release>;
 
+// @uxid docs/src/components/blog/release-artwork::RollingDigit
 function RollingDigit({ value, order }: { value: number; order: number }) {
   return (
     <span className="blog-art-digit" style={{ animationDelay: `${order * 100}ms` }}>
@@ -63,6 +64,7 @@ function RollingDigit({ value, order }: { value: number; order: number }) {
   );
 }
 
+// @uxid docs/src/components/blog/release-artwork::ReleaseArtwork
 export function ReleaseArtwork({
   release,
   fullBleed = false,

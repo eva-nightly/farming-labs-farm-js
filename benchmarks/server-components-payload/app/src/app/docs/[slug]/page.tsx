@@ -3,6 +3,7 @@ import { CopyButton } from "../../../components/copy-button";
 import { Toc } from "../../../components/toc";
 import { getArticle, pages } from "../../../data";
 
+// @uxid benchmarks/server-components-payload/app/src/app/docs/[slug]/page::DocsPage
 export default function DocsPage({ params }: { params: { slug: string } }) {
   const article = getArticle(params.slug);
   if (!article) return <h1>Not found</h1>;
@@ -25,7 +26,7 @@ export default function DocsPage({ params }: { params: { slug: string } }) {
         </section>
       ))}
       {next ? (
-        <Link href={next.href} data-next>
+        <Link /* @uxid benchmarks/server-components-payload/app/src/app/docs/[slug]/page::DocsPage.link */ href={next.href} data-next>
           {`Next: ${next.title}`}
         </Link>
       ) : null}

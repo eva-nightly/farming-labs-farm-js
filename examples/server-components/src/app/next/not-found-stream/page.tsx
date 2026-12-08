@@ -9,6 +9,7 @@ async function LateMissing(): Promise<never> {
 }
 
 // notFound() after the shell has streamed: the status is already 200.
+// @uxid examples/server-components/src/app/next/not-found-stream/page::StreamedMissingPage
 export default function StreamedMissingPage() {
   return (
     <section>

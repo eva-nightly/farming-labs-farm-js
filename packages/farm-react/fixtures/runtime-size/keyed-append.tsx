@@ -6,13 +6,14 @@ interface Row {
   label: string;
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-append::AppendTable
 export function AppendTable() {
   const [rows, setRows] = useState<Row[]>(
     Array.from({ length: 1_000 }, (_, id) => ({ id, label: `Row ${id}` })),
   );
   return (
     <main>
-      <button
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-append::AppendTable.button */
         onClick={() =>
           setRows((current) => [...current, { id: current.length, label: `Row ${current.length}` }])
         }

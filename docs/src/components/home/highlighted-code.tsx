@@ -94,6 +94,7 @@ function copyWithSelection(value: string) {
   return didCopy;
 }
 
+// @uxid docs/src/components/home/highlighted-code::CopyCodeButton
 function CopyCodeButton({ code, label }: { code: string; label: string }) {
   const [copyState, setCopyState] = useState<"idle" | "copied" | "failed">("idle");
   const resetTimer = useRef<number | undefined>(undefined);
@@ -127,7 +128,7 @@ function CopyCodeButton({ code, label }: { code: string; label: string }) {
   }
 
   return (
-    <button
+    <button /* @uxid docs/src/components/home/highlighted-code::CopyCodeButton.button */
       aria-label={`${copyLabel} ${label} code`}
       className="inline-flex min-w-[4.5rem] items-center justify-center gap-1.5 border-l border-white/10 pl-3 uppercase text-white/42 transition-colors duration-150 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
       onClick={copyCode}
@@ -312,6 +313,7 @@ function useTypewriterVariant(
   return state;
 }
 
+// @uxid docs/src/components/home/highlighted-code::TypewriterValueCycle
 export function TypewriterValueCycle({
   className,
   holdMs,
@@ -338,6 +340,7 @@ export function TypewriterValueCycle({
   );
 }
 
+// @uxid docs/src/components/home/highlighted-code::HighlightedCodeBody
 function HighlightedCodeBody({
   ariaLabel,
   ariaLabelledBy,
@@ -360,7 +363,7 @@ function HighlightedCodeBody({
   const highlightedCode = renderHighlightedCode(code.trim(), highlightLines);
 
   return (
-    <pre
+    <pre /* @uxid docs/src/components/home/highlighted-code::HighlightedCodeBody.pre */
       aria-label={ariaLabel}
       aria-labelledby={ariaLabelledBy}
       className={[
@@ -389,6 +392,7 @@ function HighlightedCodeBody({
   );
 }
 
+// @uxid docs/src/components/home/highlighted-code::HighlightedCode
 export function HighlightedCode({
   className,
   code,
@@ -420,6 +424,7 @@ export function HighlightedCode({
   );
 }
 
+// @uxid docs/src/components/home/highlighted-code::HighlightedCodeValueCycle
 export function HighlightedCodeValueCycle({
   autoRotateMs,
   className,
@@ -454,7 +459,7 @@ export function HighlightedCodeValueCycle({
           {copyable ? <CopyCodeButton code={completeCode} label={label} /> : null}
         </span>
       </figcaption>
-      <pre
+      <pre /* @uxid docs/src/components/home/highlighted-code::HighlightedCodeValueCycle.pre */
         aria-label={`${label} code`}
         className={[
           "min-h-0 max-w-full flex-1 overflow-x-auto font-mono tracking-normal",
@@ -485,6 +490,7 @@ export function HighlightedCodeValueCycle({
   );
 }
 
+// @uxid docs/src/components/home/highlighted-code::HighlightedCodeTabs
 export function HighlightedCodeTabs({
   autoRotateMs,
   className,
@@ -526,12 +532,12 @@ export function HighlightedCodeTabs({
         >
           <Code2 className="size-3" strokeWidth={1.5} />
         </span>
-        <span aria-label={tabsLabel} className="flex min-w-0 flex-1 items-stretch" role="tablist">
+        <span /* @uxid docs/src/components/home/highlighted-code::HighlightedCodeTabs.span */ aria-label={tabsLabel} className="flex min-w-0 flex-1 items-stretch" role="tablist">
           {tabs.map((tab, index) => {
             const tabId = `${id}-${tab.id}-tab`;
 
             return (
-              <button
+              <button /* @uxid docs/src/components/home/highlighted-code::HighlightedCodeTabs.button */
                 key={tab.id}
                 aria-controls={panelId}
                 aria-selected={activeIndex === index}
@@ -557,7 +563,7 @@ export function HighlightedCodeTabs({
           {copyable ? <CopyCodeButton code={activeTab.code} label={activeTab.label} /> : null}
         </span>
       </figcaption>
-      <HighlightedCodeBody
+      <HighlightedCodeBody /* @uxid docs/src/components/home/highlighted-code::HighlightedCodeTabs.highlightedcodebody */
         key={activeTab.id}
         ariaLabelledBy={`${id}-${activeTab.id}-tab`}
         animated={Boolean(autoRotateMs)}

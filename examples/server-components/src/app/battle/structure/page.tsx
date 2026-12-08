@@ -5,6 +5,7 @@ import {
   ClientShape,
 } from "../../../components/battle/structure";
 
+// @uxid examples/server-components/src/app/battle/structure/page::StructurePage
 export default function StructurePage() {
   return (
     <section>
@@ -18,8 +19,8 @@ export default function StructurePage() {
           <ClientRow label="beta" />
         </tbody>
       </table>
-      <label htmlFor="flavor">Flavor</label>
-      <select id="flavor" data-testid="select" defaultValue="vanilla">
+      <label /* @uxid examples/server-components/src/app/battle/structure/page::StructurePage.label */ htmlFor="flavor">Flavor</label>
+      <select /* @uxid examples/server-components/src/app/battle/structure/page::StructurePage.select */ id="flavor" data-testid="select" defaultValue="vanilla">
         <ClientOption value="vanilla" />
         <ClientOption value="mint" />
       </select>

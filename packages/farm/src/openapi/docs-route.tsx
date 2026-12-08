@@ -6,13 +6,14 @@ interface DocsRouteProps {
   config?: any;
 }
 
+// @uxid packages/farm/src/openapi/docs-route::DocsRoute
 export function DocsRoute({ spec, config }: DocsRouteProps) {
   return (
     <html lang="en">
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="icon" href="data:," />
+        <link /* @uxid packages/farm/src/openapi/docs-route::DocsRoute.link */ rel="icon" href="data:," />
         <title>{config?.title || "API Documentation"}</title>
         <style>{`
           body {

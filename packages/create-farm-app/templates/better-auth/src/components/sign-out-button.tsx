@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { authClient } from "../lib/auth-client";
 
+// @uxid packages/create-farm-app/templates/better-auth/src/components/sign-out-button::SignOutButton
 export function SignOutButton() {
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -27,7 +28,7 @@ export function SignOutButton() {
 
   return (
     <div className="sign-out-control">
-      <button
+      <button /* @uxid packages/create-farm-app/templates/better-auth/src/components/sign-out-button::SignOutButton-2.button */
         className="button button-secondary"
         disabled={pending}
         onClick={signOut}
@@ -36,7 +37,7 @@ export function SignOutButton() {
         {pending ? "Signing out…" : "Sign out"}
       </button>
       {error ? (
-        <span className="inline-error" role="alert">
+        <span /* @uxid packages/create-farm-app/templates/better-auth/src/components/sign-out-button::SignOutButton-2.span */ className="inline-error" role="alert">
           {error}
         </span>
       ) : null}

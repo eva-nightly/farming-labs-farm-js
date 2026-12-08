@@ -6,6 +6,7 @@ export const metadata: Metadata = { title: "Islands" };
 // No "use client": the page ships HTML, and each Counter in it hydrates as its own island
 // (`serverComponents` in farm.config.ts). The layout's root keeps the page as
 // server HTML, so the islands keep working under a layout that hydrates.
+// @uxid examples/custom-renderer/src/app/islands/page::IslandsPage
 export default function IslandsPage() {
   const since = new Date("2026-03-01T00:00:00.000Z");
   const crops = new Map([

@@ -2,6 +2,7 @@
 
 import LocalDemoCard from "./local-demo-card";
 
+// @uxid examples/supabase-integration/src/app/page::Page
 export default function Page() {
   return (
     <main className="page-shell">
@@ -20,19 +21,19 @@ export default function Page() {
         <section className="card">
           <h2>Get Started</h2>
           <div className="link-grid">
-            <a className="nav-card" href="/sign-in?returnTo=/dashboard">
+            <a /* @uxid examples/supabase-integration/src/app/page::Page-24.link */ className="nav-card" href="/sign-in?returnTo=/dashboard">
               <strong>Sign In</strong>
               <span>Open the custom sign-in page backed by `apiClient.auth.login()`.</span>
             </a>
-            <a className="nav-card" href="/sign-up?returnTo=/dashboard">
+            <a /* @uxid examples/supabase-integration/src/app/page::Page-24.link-2 */ className="nav-card" href="/sign-up?returnTo=/dashboard">
               <strong>Sign Up</strong>
               <span>Create an account through the custom page and integration client.</span>
             </a>
-            <a className="nav-card" href="/dashboard">
+            <a /* @uxid examples/supabase-integration/src/app/page::Page-24.link-3 */ className="nav-card" href="/dashboard">
               <strong>Dashboard</strong>
               <span>Protected by the Supabase session middleware.</span>
             </a>
-            <a className="nav-card" href="/server-demo">
+            <a /* @uxid examples/supabase-integration/src/app/page::Page-24.link-4 */ className="nav-card" href="/server-demo">
               <strong>Server Demo</strong>
               <span>See the same local integration called during SSR on the server.</span>
             </a>

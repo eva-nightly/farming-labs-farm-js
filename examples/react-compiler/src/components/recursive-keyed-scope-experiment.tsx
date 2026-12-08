@@ -36,6 +36,7 @@ const initialBoards: RecursiveBoard[] = Array.from({ length: 48 }, (_, boardInde
 
 let recursiveKeyedOwnerExecutions = 0;
 
+// @uxid examples/react-compiler/src/components/recursive-keyed-scope-experiment::RecursiveKeyedScopeExperiment
 export function RecursiveKeyedScopeExperiment() {
   const [boards, setBoards] = useState(initialBoards);
   const [updates, setUpdates] = useState(0);
@@ -142,10 +143,10 @@ export function RecursiveKeyedScopeExperiment() {
       </dl>
 
       <div className="heavy-controls composable-controls">
-        <button data-action="recursive-keyed-reorder" type="button" onClick={reorderEveryLevel}>
+        <button /* @uxid examples/react-compiler/src/components/recursive-keyed-scope-experiment::RecursiveKeyedScopeExperiment.button */ data-action="recursive-keyed-reorder" type="button" onClick={reorderEveryLevel}>
           Reorder every level <span aria-hidden="true">↗</span>
         </button>
-        <button data-action="recursive-keyed-replace" type="button" onClick={replaceDeepestRow}>
+        <button /* @uxid examples/react-compiler/src/components/recursive-keyed-scope-experiment::RecursiveKeyedScopeExperiment.button-2 */ data-action="recursive-keyed-replace" type="button" onClick={replaceDeepestRow}>
           Replace one card
         </button>
       </div>

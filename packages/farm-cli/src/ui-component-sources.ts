@@ -30,6 +30,7 @@ export function shadcnComponentDependencies(component: ShadcnComponentName): rea
 export function shadcnComponentTemplate(component: ShadcnComponentName): string {
   switch (component) {
     case "badge":
+      // @uxid packages/farm-cli/src/ui-component-sources::shadcnComponentTemplate.prompt
       return `import * as React from "react";
 import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";

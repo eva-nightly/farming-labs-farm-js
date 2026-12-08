@@ -2,6 +2,7 @@ import { createEndpoint } from "@farm.js/core/api";
 import { z } from "zod";
 import { deleteTodo, getTodo, updateTodo } from "../../../../lib/todos";
 
+// @uxid examples/api-server/src/app/api/todos/[id]/route::todoNotFound
 function todoNotFound(id: string) {
   return Response.json({ error: "Todo not found", id }, { status: 404 });
 }

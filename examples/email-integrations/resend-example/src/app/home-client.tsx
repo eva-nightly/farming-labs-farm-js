@@ -41,6 +41,7 @@ type SendState =
       to: string[];
     };
 
+// @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient
 export function HomeClient(props: {
   defaultFrom?: string;
   defaultTo?: string;
@@ -251,36 +252,36 @@ export function HomeClient(props: {
 
         <section className="card">
           <h2>Compose</h2>
-          <label className="field">
+          <label /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.label */ className="field">
             <span>Template</span>
-            <select
+            <select /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.select */
               onChange={(event) => setTemplateId(event.target.value as "inviteUser" | "resetPassword")}
               value={templateId}
             >
-              <option value="inviteUser">inviteUser</option>
-              <option value="resetPassword">resetPassword</option>
+              <option /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.option */ value="inviteUser">inviteUser</option>
+              <option /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.option-2 */ value="resetPassword">resetPassword</option>
             </select>
           </label>
 
-          <label className="field">
+          <label /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.label-2 */ className="field">
             <span>Recipient</span>
-            <input onChange={(event) => setTo(event.target.value)} value={to} />
+            <input /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.input */ onChange={(event) => setTo(event.target.value)} value={to} />
           </label>
 
           {templateId === "inviteUser" ? (
             <div className="stack">
-              <label className="field">
+              <label /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.label-3 */ className="field">
                 <span>Organization Name</span>
-                <input
+                <input /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.input-2 */
                   onChange={(event) =>
                     setInviteData((current) => ({ ...current, orgName: event.target.value }))
                   }
                   value={inviteData.orgName}
                 />
               </label>
-              <label className="field">
+              <label /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.label-4 */ className="field">
                 <span>Invite URL</span>
-                <input
+                <input /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.input-3 */
                   onChange={(event) =>
                     setInviteData((current) => ({ ...current, inviteUrl: event.target.value }))
                   }
@@ -291,9 +292,9 @@ export function HomeClient(props: {
           ) : null}
 
           {templateId === "resetPassword" ? (
-            <label className="field">
+            <label /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.label-5 */ className="field">
               <span>Reset URL</span>
-              <input
+              <input /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.input-4 */
                 onChange={(event) =>
                   setResetData((current) => ({ ...current, resetUrl: event.target.value }))
                 }
@@ -303,10 +304,10 @@ export function HomeClient(props: {
           ) : null}
 
           <div className="actions">
-            <button onClick={() => void requestPreview()} type="button">
+            <button /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.button */ onClick={() => void requestPreview()} type="button">
               {preview.status === "loading" ? "Refreshing Preview…" : "Refresh Preview"}
             </button>
-            <button className="primary" onClick={() => void handleSend()} type="button">
+            <button /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.button-2 */ className="primary" onClick={() => void handleSend()} type="button">
               {sendState.status === "sending" ? "Sending…" : "Send Email"}
             </button>
           </div>
@@ -337,13 +338,13 @@ export function HomeClient(props: {
                   title={`${preview.subject} rendered email preview`}
                 />
               </div>
-              <label className="field">
+              <label /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.label-6 */ className="field">
                 <span>Plain Text</span>
-                <textarea readOnly rows={8} value={preview.text} />
+                <textarea /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.textarea */ readOnly rows={8} value={preview.text} />
               </label>
-              <label className="field">
+              <label /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.label-7 */ className="field">
                 <span>HTML</span>
-                <textarea readOnly rows={12} value={preview.html} />
+                <textarea /* @uxid examples/email-integrations/resend-example/src/app/home-client::HomeClient-4.textarea-2 */ readOnly rows={12} value={preview.html} />
               </label>
             </div>
           ) : null}

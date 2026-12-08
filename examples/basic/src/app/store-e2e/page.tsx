@@ -2,6 +2,7 @@
 
 import StoreDemo from "./store-demo";
 
+// @uxid examples/basic/src/app/store-e2e/page::StoreE2EPage
 export default function StoreE2EPage() {
   return (
     <div className="space-y-6">

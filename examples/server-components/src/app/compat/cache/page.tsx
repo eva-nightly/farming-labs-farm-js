@@ -4,12 +4,14 @@ import { getMemberEntry } from "../../../server/compat-cache-member";
 
 export const dynamic = "force-dynamic";
 
+// @uxid examples/server-components/src/app/compat/cache/page::Entry
 async function Entry({ testId, member }: { testId: string; member?: boolean }) {
   const entry = await (member ? getMemberEntry : getEntry)(1);
   return <p data-testid={testId}>{`entry ${entry.id}: ${entry.nonce}`}</p>;
 }
 
 // cacheSignal() is the request's signal while it renders, which aborts when the request ends.
+// @uxid examples/server-components/src/app/compat/cache/page::Signal
 function Signal() {
   const signal = cacheSignal();
   return (
@@ -19,6 +21,7 @@ function Signal() {
   );
 }
 
+// @uxid examples/server-components/src/app/compat/cache/page::CachePage
 export default function CachePage() {
   return (
     <section>

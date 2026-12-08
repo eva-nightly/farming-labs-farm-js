@@ -2,6 +2,7 @@ import { preloadQuery } from "@farm.js/convex/server";
 import { api } from "../../convex/_generated/api";
 import { Messages } from "../components/Messages";
 
+// @uxid examples/convex-integration/src/app/page::HomePage
 export default async function HomePage() {
   const messages = await preloadQuery(api.messages.list);
   return (
@@ -13,7 +14,7 @@ export default async function HomePage() {
       </p>
       <Messages preloaded={messages} />
       <nav>
-        <a href="/account">Account</a> · <a href="/sign-in">Sign in</a>
+        <a /* @uxid examples/convex-integration/src/app/page::HomePage-5.link */ href="/account">Account</a> · <a /* @uxid examples/convex-integration/src/app/page::HomePage-5.link-2 */ href="/sign-in">Sign in</a>
       </nav>
     </main>
   );

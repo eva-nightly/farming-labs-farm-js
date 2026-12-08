@@ -2,6 +2,7 @@
 
 import { UserButton, useAuth, useClerk, useUser } from "@clerk/react";
 
+// @uxid examples/clerk-integration/src/app/home-client::HomeClient
 export function HomeClient() {
   const { isLoaded, userId } = useAuth();
   const clerk = useClerk();
@@ -30,15 +31,15 @@ export function HomeClient() {
 
           {isLoaded && !userId ? (
             <div className="link-grid">
-              <a className="nav-card" href="/sign-in">
+              <a /* @uxid examples/clerk-integration/src/app/home-client::HomeClient-3.link */ className="nav-card" href="/sign-in">
                 <strong>Sign In</strong>
                 <span>Open the real Clerk sign-in flow.</span>
               </a>
-              <a className="nav-card" href="/sign-up">
+              <a /* @uxid examples/clerk-integration/src/app/home-client::HomeClient-3.link-2 */ className="nav-card" href="/sign-up">
                 <strong>Sign Up</strong>
                 <span>Create a user through Clerk’s React component.</span>
               </a>
-              <a className="nav-card" href="/dashboard">
+              <a /* @uxid examples/clerk-integration/src/app/home-client::HomeClient-3.link-3 */ className="nav-card" href="/dashboard">
                 <strong>Dashboard</strong>
                 <span>Protected by Clerk-backed middleware.</span>
               </a>
@@ -52,10 +53,10 @@ export function HomeClient() {
                 <strong>{user?.primaryEmailAddress?.emailAddress ?? "Signed in"}</strong>
               </div>
               <div className="action-row">
-                <a className="primary-link" href="/dashboard">
+                <a /* @uxid examples/clerk-integration/src/app/home-client::HomeClient-3.link-4 */ className="primary-link" href="/dashboard">
                   Open Dashboard
                 </a>
-                <button
+                <button /* @uxid examples/clerk-integration/src/app/home-client::HomeClient-3.button */
                   className="secondary-button"
                   onClick={() => void clerk.signOut({ redirectUrl: "/" })}
                   type="button"

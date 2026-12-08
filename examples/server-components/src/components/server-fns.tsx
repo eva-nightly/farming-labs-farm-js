@@ -5,16 +5,17 @@ import { prefetchServerQuery, useServerQuery } from "@farm.js/core/server-query/
 import { inspectMiddleware } from "../server/middleware-fn";
 import { productQuery, updateProduct } from "../server/query";
 
+// @uxid examples/server-components/src/components/server-fns::MiddlewareCalls
 export function MiddlewareCalls() {
   const action = useServerFn(inspectMiddleware);
   return (
     <div>
-      <button type="button" onClick={() => action.submit({ message: "from the browser" })}>
+      <button /* @uxid examples/server-components/src/components/server-fns::MiddlewareCalls.button */ type="button" onClick={() => action.submit({ message: "from the browser" })}>
         Call with middleware
       </button>
-      <form action={action.formAction}>
-        <input type="hidden" name="message" value="from a form" />
-        <button type="submit">Submit with middleware</button>
+      <form /* @uxid examples/server-components/src/components/server-fns::MiddlewareCalls.form */ action={action.formAction}>
+        <input /* @uxid examples/server-components/src/components/server-fns::MiddlewareCalls.hidden */ type="hidden" name="message" value="from a form" />
+        <button /* @uxid examples/server-components/src/components/server-fns::MiddlewareCalls.button-2 */ type="submit">Submit with middleware</button>
       </form>
       <output data-testid="middleware-result">
         {action.error ? `error:${action.error.message}` : action.result ? JSON.stringify(action.result) : action.status}
@@ -25,6 +26,7 @@ export function MiddlewareCalls() {
 
 const input = { id: "7" } as const;
 
+// @uxid examples/server-components/src/components/server-fns::Product
 function Product({ testId }: { testId: string }) {
   const query = useServerQuery(productQuery, input);
   return (
@@ -34,13 +36,14 @@ function Product({ testId }: { testId: string }) {
   );
 }
 
+// @uxid examples/server-components/src/components/server-fns::ProductQueries
 export function ProductQueries() {
   const [shown, setShown] = useState(false);
   const [prefetched, setPrefetched] = useState("idle");
   const update = useServerFn(updateProduct);
   return (
     <div>
-      <button
+      <button /* @uxid examples/server-components/src/components/server-fns::ProductQueries.button */
         type="button"
         onClick={async () => {
           const product = await prefetchServerQuery(productQuery, input);
@@ -50,10 +53,10 @@ export function ProductQueries() {
         Prefetch product
       </button>
       <output data-testid="prefetch-status">{prefetched}</output>
-      <button type="button" onClick={() => setShown(true)}>
+      <button /* @uxid examples/server-components/src/components/server-fns::ProductQueries.button-2 */ type="button" onClick={() => setShown(true)}>
         Show products
       </button>
-      <button type="button" onClick={() => update.submit(input)}>
+      <button /* @uxid examples/server-components/src/components/server-fns::ProductQueries.button-3 */ type="button" onClick={() => update.submit(input)}>
         Update product
       </button>
       {shown ? (

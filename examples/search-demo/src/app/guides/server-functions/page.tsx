@@ -4,6 +4,7 @@ export const metadata = {
   description: "Typed server functions with explicit authorization boundaries.",
 };
 
+// @uxid examples/search-demo/src/app/guides/server-functions/page::ServerFunctionsPage
 export default function ServerFunctionsPage() {
   return (
     <main className="article" data-pagefind-body data-pagefind-filter="section:Guides">
@@ -19,7 +20,7 @@ export default function ServerFunctionsPage() {
         can read or change a resource. Server middleware should check the session, tenant, and
         permission for every client-reachable call.
       </p>
-      <a className="back-link" href="/">← Back to search</a>
+      <a /* @uxid examples/search-demo/src/app/guides/server-functions/page::ServerFunctionsPage.link */ className="back-link" href="/">← Back to search</a>
     </main>
   );
 }

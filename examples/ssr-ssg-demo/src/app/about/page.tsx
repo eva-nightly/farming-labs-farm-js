@@ -18,6 +18,7 @@ export const metadata = {
   description: "This page is pre-rendered at build time",
 };
 
+// @uxid examples/ssr-ssg-demo/src/app/about/page::AboutPage
 export default function AboutPage() {
   // Note: This runs at BUILD TIME, not on each request
   const buildTime = new Date().toISOString();

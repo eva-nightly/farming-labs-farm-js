@@ -3,11 +3,12 @@
 import { useState } from "react";
 import { authClient } from "../lib/auth-client";
 
+// @uxid examples/convex-integration/src/components/SignInForm::SignInForm
 export function SignInForm() {
   const [status, setStatus] = useState("");
 
   return (
-    <form
+    <form /* @uxid examples/convex-integration/src/components/SignInForm::SignInForm.form */
       onSubmit={async (event) => {
         event.preventDefault();
         const form = new FormData(event.currentTarget);
@@ -26,10 +27,10 @@ export function SignInForm() {
         window.location.assign("/account");
       }}
     >
-      <input name="email" type="email" aria-label="Email" placeholder="you@example.com" required />
-      <input name="password" type="password" aria-label="Password" minLength={8} required />
-      <button type="submit">Sign in or sign up</button>
-      {status ? <p role="alert">{status}</p> : null}
+      <input /* @uxid examples/convex-integration/src/components/SignInForm::SignInForm.email */ name="email" type="email" aria-label="Email" placeholder="you@example.com" required />
+      <input /* @uxid examples/convex-integration/src/components/SignInForm::SignInForm.password */ name="password" type="password" aria-label="Password" minLength={8} required />
+      <button /* @uxid examples/convex-integration/src/components/SignInForm::SignInForm.button */ type="submit">Sign in or sign up</button>
+      {status ? <p /* @uxid examples/convex-integration/src/components/SignInForm::SignInForm.p */ role="alert">{status}</p> : null}
     </form>
   );
 }

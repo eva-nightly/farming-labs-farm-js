@@ -7,10 +7,11 @@ interface SiteHeaderProps {
   user: HeaderUser | null;
 }
 
+// @uxid packages/create-farm-app/templates/auth/src/components/site-header::SiteHeader
 export function SiteHeader({ user }: SiteHeaderProps) {
   return (
     <header className="site-header">
-      <a className="brand" href="/" aria-label="FARMJS Auth Starter home">
+      <a /* @uxid packages/create-farm-app/templates/auth/src/components/site-header::SiteHeader-2.link */ className="brand" href="/" aria-label="FARMJS Auth Starter home">
         <span className="brand-mark" aria-hidden="true">
           F
         </span>
@@ -21,9 +22,9 @@ export function SiteHeader({ user }: SiteHeaderProps) {
       </a>
 
       <nav className="header-nav" aria-label="Primary navigation">
-        <a href="https://farmjs.dev">Docs</a>
+        <a /* @uxid packages/create-farm-app/templates/auth/src/components/site-header::SiteHeader-2.link-2 */ href="https://farmjs.dev">Docs</a>
         {user ? (
-          <a className="header-account" href="/dashboard">
+          <a /* @uxid packages/create-farm-app/templates/auth/src/components/site-header::SiteHeader-2.link-3 */ className="header-account" href="/dashboard">
             <span className="avatar" aria-hidden="true">
               {(user.name || user.email).slice(0, 1).toUpperCase()}
             </span>
@@ -34,8 +35,8 @@ export function SiteHeader({ user }: SiteHeaderProps) {
           </a>
         ) : (
           <>
-            <a href="/sign-in">Sign in</a>
-            <a className="button button-small button-primary" href="/sign-up">
+            <a /* @uxid packages/create-farm-app/templates/auth/src/components/site-header::SiteHeader-2.link-4 */ href="/sign-in">Sign in</a>
+            <a /* @uxid packages/create-farm-app/templates/auth/src/components/site-header::SiteHeader-2.link-5 */ className="button button-small button-primary" href="/sign-up">
               Get started
             </a>
           </>

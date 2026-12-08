@@ -71,6 +71,7 @@ function onBlack(hex: string) {
  * Farm.js gets the Farming Labs mark and links home, with its version when the site's manifest
  * names one; a framework the check recognizes gets its own mark; anything else shows nothing.
  */
+// @uxid docs/src/components/agents/check-made-with::AgentCheckMadeWith
 export function AgentCheckMadeWith({
   report,
 }: {
@@ -79,7 +80,7 @@ export function AgentCheckMadeWith({
   if (report.farm || report.framework === "Farm.js") {
     const label = `Made with Farm.js${report.farmVersion ? ` ${report.farmVersion}` : ""}`;
     return (
-      <a className="agent-check-made-with" href="/" aria-label={label} data-tip={label}>
+      <a /* @uxid docs/src/components/agents/check-made-with::AgentCheckMadeWith.link */ className="agent-check-made-with" href="/" aria-label={label} data-tip={label}>
         <img alt="" aria-hidden src={farmingLabsLogoUrl} />
       </a>
     );
@@ -88,7 +89,7 @@ export function AgentCheckMadeWith({
   if (!mark) return null;
   const label = `Made with ${report.framework}`;
   return (
-    <span className="agent-check-made-with" role="img" aria-label={label} data-tip={label}>
+    <span /* @uxid docs/src/components/agents/check-made-with::AgentCheckMadeWith.span */ className="agent-check-made-with" role="img" aria-label={label} data-tip={label}>
       <svg viewBox="0 0 24 24" aria-hidden>
         <path d={mark.path} fill={onBlack(mark.hex)} />
       </svg>

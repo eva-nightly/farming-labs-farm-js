@@ -614,6 +614,7 @@ function cx(...classes: Array<string | false | null | undefined>) {
 }
 
 // Decorative and never the largest paint: low priority keeps React from preloading each one.
+// @uxid docs/src/app/page::BrandIcon
 function BrandIcon({ src, className }: { src: string; className?: string }) {
   return (
     <img
@@ -626,6 +627,7 @@ function BrandIcon({ src, className }: { src: string; className?: string }) {
   );
 }
 
+// @uxid docs/src/app/page::ButtonLink
 function ButtonLink({
   href,
   children,
@@ -643,7 +645,7 @@ function ButtonLink({
   const isExternal = href.startsWith("http");
 
   return (
-    <a
+    <a /* @uxid docs/src/app/page::ButtonLink.link */
       className={cx(
         "farm-action-link font-mono",
         size === "default" && "h-11 gap-2 px-5 text-[11px]",
@@ -669,6 +671,7 @@ function ButtonLink({
   );
 }
 
+// @uxid docs/src/app/page::Hero
 function Hero() {
   return (
     <section className="farm-full-rule farm-hero-rule relative w-full overflow-hidden">
@@ -684,7 +687,7 @@ function Hero() {
         <div className="text-white/42">
           <IndexedLabel index="00" label="Build / Ship / Scale" />
         </div>
-        <HeroTitle
+        <HeroTitle /* @uxid docs/src/app/page::Hero.herotitle */
           after="apps"
           className="max-w-full text-[clamp(1.125rem,7.5vw,2.5rem)] font-medium leading-[1.07] tracking-[-0.055em] text-white min-[601px]:text-[clamp(40px,5vw,64px)]"
           href="/agents"
@@ -702,10 +705,10 @@ function Hero() {
           .
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
-          <ButtonLink href="/docs/getting-started" glyph=">_" size="compact">
+          <ButtonLink /* @uxid docs/src/app/page::Hero.buttonlink */ href="/docs/getting-started" glyph=">_" size="compact">
             Get Started
           </ButtonLink>
-          <ButtonLink href="/agents" glyph="#" size="compact" variant="secondary">
+          <ButtonLink /* @uxid docs/src/app/page::Hero.buttonlink-2 */ href="/agents" glyph="#" size="compact" variant="secondary">
             Agents
           </ButtonLink>
         </div>
@@ -731,6 +734,7 @@ function Hero() {
   );
 }
 
+// @uxid docs/src/app/page::ProductStackTile
 function ProductStackTile({
   item,
   itemIndex,
@@ -744,7 +748,7 @@ function ProductStackTile({
   const className = cx("farm-stack-tile font-mono", itemIndex % 2 === 0 && "bg-white/[0.045]");
 
   return (
-    <a
+    <a /* @uxid docs/src/app/page::ProductStackTile.link */
       aria-label={duplicate ? undefined : `${item.label} website (opens in a new tab)`}
       aria-hidden={duplicate ? true : undefined}
       className={className}
@@ -766,6 +770,7 @@ function ProductStackTile({
   );
 }
 
+// @uxid docs/src/app/page::EcosystemStrip
 function EcosystemStrip() {
   return (
     <section className="farm-full-rule w-full">
@@ -773,7 +778,7 @@ function EcosystemStrip() {
         <div className="flex min-w-0 items-center border-r border-white/12 px-4 text-white/36 sm:px-8">
           <IndexedLabel icon={Layers3} index="01" label="Product stack" />
         </div>
-        <div
+        <div /* @uxid docs/src/app/page::EcosystemStrip.div */
           aria-label="Supported product integrations and deployment targets. Hover or focus an item to pause animation."
           className="farm-logo-viewport min-w-0 overflow-hidden focus-within:outline focus-within:outline-1 focus-within:-outline-offset-1 focus-within:outline-white/28"
           role="region"
@@ -809,6 +814,7 @@ function EcosystemStrip() {
   );
 }
 
+// @uxid docs/src/app/page::TerminalRequestLine
 function TerminalRequestLine({
   type,
   method,
@@ -838,6 +844,7 @@ function TerminalRequestLine({
   );
 }
 
+// @uxid docs/src/app/page::TerminalVisual
 function TerminalVisual() {
   return (
     <div className="farm-feature-spotlight relative flex h-[340px] items-end justify-end overflow-hidden pl-6 sm:pl-10">
@@ -888,6 +895,7 @@ function TerminalVisual() {
   );
 }
 
+// @uxid docs/src/app/page::TypedApiVisual
 function TypedApiVisual() {
   return (
     <div className="farm-feature-spotlight relative flex h-[340px] min-w-0 items-end justify-end overflow-hidden pl-6 sm:pl-10">
@@ -903,6 +911,7 @@ function TypedApiVisual() {
   );
 }
 
+// @uxid docs/src/app/page::IntegrationVisual
 function IntegrationVisual() {
   return (
     <div className="farm-feature-spotlight relative flex h-[340px] min-w-0 items-end justify-end overflow-hidden pl-6 sm:pl-10">
@@ -917,6 +926,7 @@ function IntegrationVisual() {
   );
 }
 
+// @uxid docs/src/app/page::BuildVisual
 function BuildVisual() {
   return (
     <div className="farm-feature-spotlight relative flex h-[340px] items-end justify-end overflow-hidden pl-6 sm:pl-10">
@@ -967,6 +977,7 @@ function BuildVisual() {
   );
 }
 
+// @uxid docs/src/app/page::RendererVisual
 function RendererVisual() {
   return (
     <div className="farm-feature-spotlight relative flex h-[340px] min-w-0 items-end justify-end overflow-hidden pl-6 sm:pl-10">
@@ -979,7 +990,7 @@ function RendererVisual() {
           <span className="shrink-0 uppercase text-white/24">ts</span>
         </figcaption>
 
-        <pre
+        <pre /* @uxid docs/src/app/page::RendererVisual.pre */
           aria-label="farm.config.ts with the renderer set to Preact, Solid, Vue, or Svelte. React remains the default."
           className="min-h-0 max-w-full flex-1 overflow-x-auto py-5 font-mono text-[10.5px] leading-6 tracking-normal sm:text-[11px]"
           tabIndex={0}
@@ -1043,6 +1054,7 @@ function RendererVisual() {
   );
 }
 
+// @uxid docs/src/app/page::ReactCompilerVisual
 function ReactCompilerVisual() {
   return (
     <div className="farm-feature-spotlight relative flex h-[340px] min-w-0 items-end overflow-hidden px-6 sm:px-10">
@@ -1064,6 +1076,7 @@ function ReactCompilerVisual() {
   );
 }
 
+// @uxid docs/src/app/page::FeatureCell
 function FeatureCell({
   index,
   icon: Icon,
@@ -1095,6 +1108,7 @@ function FeatureCell({
   );
 }
 
+// @uxid docs/src/app/page::DeveloperExperienceGrid
 function DeveloperExperienceGrid() {
   return (
     <section
@@ -1176,6 +1190,7 @@ function DeveloperExperienceGrid() {
   );
 }
 
+// @uxid docs/src/app/page::FoundationCanvas
 function FoundationCanvas({
   children,
   interactive = false,
@@ -1198,6 +1213,7 @@ function FoundationCanvas({
   );
 }
 
+// @uxid docs/src/app/page::FoundationCodeVisual
 function FoundationCodeVisual({
   code,
   highlightLines,
@@ -1222,6 +1238,7 @@ function FoundationCodeVisual({
   );
 }
 
+// @uxid docs/src/app/page::FoundationCodeTabsVisual
 function FoundationCodeTabsVisual({
   compact = false,
   id,
@@ -1246,6 +1263,7 @@ function FoundationCodeTabsVisual({
   );
 }
 
+// @uxid docs/src/app/page::FileTreeVisual
 function FileTreeVisual() {
   const nodes: readonly FileTreeNode[] = [
     {
@@ -1293,10 +1311,11 @@ function FileTreeVisual() {
   );
 }
 
+// @uxid docs/src/app/page::DeploymentVisual
 function DeploymentVisual() {
   return (
     <FoundationCanvas interactive spotlight={false}>
-      <a
+      <a /* @uxid docs/src/app/page::DeploymentVisual.link */
         aria-label="Explore Farm.js deployment targets"
         className="group/deployment absolute inset-0 flex items-center justify-center overflow-hidden px-6 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-white sm:px-10"
         href="/docs/deployment"
@@ -1353,6 +1372,7 @@ function DeploymentVisual() {
   );
 }
 
+// @uxid docs/src/app/page::DocsVisual
 function DocsVisual() {
   return (
     <FoundationCodeVisual
@@ -1364,6 +1384,7 @@ function DocsVisual() {
   );
 }
 
+// @uxid docs/src/app/page::LayersVisual
 function LayersVisual() {
   return (
     <FoundationCodeTabsVisual
@@ -1374,6 +1395,7 @@ function LayersVisual() {
   );
 }
 
+// @uxid docs/src/app/page::StorageVisual
 function StorageVisual() {
   return (
     <FoundationCodeTabsVisual
@@ -1384,6 +1406,7 @@ function StorageVisual() {
   );
 }
 
+// @uxid docs/src/app/page::AdvancedRoutesVisual
 function AdvancedRoutesVisual() {
   return (
     <FoundationCodeTabsVisual
@@ -1395,6 +1418,7 @@ function AdvancedRoutesVisual() {
   );
 }
 
+// @uxid docs/src/app/page::OptimizedBoundaryVisual
 function OptimizedBoundaryVisual() {
   return (
     <div className="farm-feature-spotlight relative flex min-h-[340px] min-w-0 items-center overflow-hidden px-6 py-8 sm:px-10">
@@ -1405,6 +1429,7 @@ function OptimizedBoundaryVisual() {
   );
 }
 
+// @uxid docs/src/app/page::MarkdownMirrorsVisual
 function MarkdownMirrorsVisual() {
   return (
     <div className="farm-feature-spotlight relative flex min-h-[340px] min-w-0 items-center overflow-hidden px-6 py-8 sm:px-10">
@@ -1415,6 +1440,7 @@ function MarkdownMirrorsVisual() {
   );
 }
 
+// @uxid docs/src/app/page::BackendsVisual
 function BackendsVisual() {
   return (
     <div className="farm-feature-spotlight relative flex min-h-[340px] min-w-0 items-center overflow-hidden px-6 py-8 sm:px-10">
@@ -1425,6 +1451,7 @@ function BackendsVisual() {
   );
 }
 
+// @uxid docs/src/app/page::MobileVisual
 function MobileVisual() {
   return (
     <div className="farm-feature-spotlight relative flex min-h-[340px] min-w-0 items-center overflow-hidden px-6 py-8 sm:px-10">
@@ -1435,6 +1462,7 @@ function MobileVisual() {
   );
 }
 
+// @uxid docs/src/app/page::AgentRuntimeVisual
 function AgentRuntimeVisual() {
   return (
     <div className="farm-feature-spotlight relative flex min-h-[328px] min-w-0 items-center overflow-hidden px-6 py-8 sm:px-10">
@@ -1445,6 +1473,7 @@ function AgentRuntimeVisual() {
   );
 }
 
+// @uxid docs/src/app/page::AgentClientVisual
 function AgentClientVisual() {
   return (
     <FoundationCodeTabsVisual
@@ -1456,6 +1485,7 @@ function AgentClientVisual() {
   );
 }
 
+// @uxid docs/src/app/page::FoundationGrid
 function FoundationGrid() {
   return (
     <section data-foundation-grid className="farm-full-rule grid w-full lg:grid-cols-2">
@@ -1523,7 +1553,7 @@ function FoundationGrid() {
           <>
             Farm.js detects large, host-only Server Component regions and renders eligible trees
             through{" "}
-            <a
+            <a /* @uxid docs/src/app/page::FoundationGrid.link */
               className="font-medium text-white underline decoration-white/45 underline-offset-4 transition-[text-decoration-color] duration-150 hover:decoration-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               href="https://github.com/farming-labs/strata"
               rel="noreferrer"
@@ -1582,6 +1612,7 @@ function FoundationGrid() {
   );
 }
 
+// @uxid docs/src/app/page::AgentRuntimeIllustration
 function AgentRuntimeIllustration() {
   return (
     <div className="farm-feature-spotlight farm-agent-spotlight relative mx-auto w-full max-w-[28rem] md:mx-0">
@@ -1592,6 +1623,7 @@ function AgentRuntimeIllustration() {
   );
 }
 
+// @uxid docs/src/app/page::AgentSectionIntro
 function AgentSectionIntro() {
   return (
     <section id="agents" className="farm-wide-rule grid w-full lg:grid-cols-[14rem_minmax(0,1fr)]">
@@ -1610,7 +1642,7 @@ function AgentSectionIntro() {
               app in development and production while its native SDK stays intact.
             </p>
             <div className="mt-8 flex items-center">
-              <ButtonLink href="/docs/integrations#agent-runtimes" glyph="#">
+              <ButtonLink /* @uxid docs/src/app/page::AgentSectionIntro.buttonlink */ href="/docs/integrations#agent-runtimes" glyph="#">
                 Agent Integrations
               </ButtonLink>
             </div>
@@ -1625,6 +1657,7 @@ function AgentSectionIntro() {
   );
 }
 
+// @uxid docs/src/app/page::AgentFeatureGrid
 function AgentFeatureGrid() {
   return (
     <section data-agent-grid className="farm-full-rule grid w-full lg:grid-cols-2">
@@ -1651,6 +1684,7 @@ function AgentFeatureGrid() {
   );
 }
 
+// @uxid docs/src/app/page::VibyCallout
 function VibyCallout() {
   return (
     <section className="farm-wide-rule grid w-full lg:grid-cols-[14rem_minmax(0,1fr)]">
@@ -1683,7 +1717,7 @@ function VibyCallout() {
               ["SDK", "viby.farming-labs.dev"],
               ["Demo", "viby-app.farming-labs.dev"],
             ].map(([kind, host], index) => (
-              <a
+              <a /* @uxid docs/src/app/page::VibyCallout.link */
                 key={host}
                 className={`group flex h-11 items-center gap-4 ${index ? "border-t border-white/8 " : ""}text-white/80 transition-colors duration-150 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white`}
                 href={`https://${host}`}
@@ -1710,6 +1744,7 @@ function VibyCallout() {
   );
 }
 
+// @uxid docs/src/app/page::IntegrationsSection
 function IntegrationsSection() {
   return (
     <section
@@ -1732,7 +1767,7 @@ function IntegrationsSection() {
               your own.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-2">
-              <ButtonLink href="/docs/integrations" glyph="{}">
+              <ButtonLink /* @uxid docs/src/app/page::IntegrationsSection.buttonlink */ href="/docs/integrations" glyph="{}">
                 Explore Integrations
               </ButtonLink>
             </div>
@@ -1757,7 +1792,7 @@ function IntegrationsSection() {
               const Icon = "icon" in item ? item.icon : null;
 
               return (
-                <a
+                <a /* @uxid docs/src/app/page::IntegrationsSection.link */
                   key={item.label}
                   aria-label={`${item.label} integration documentation`}
                   className="farm-integration-tile group"
@@ -1794,6 +1829,7 @@ function IntegrationsSection() {
   );
 }
 
+// @uxid docs/src/app/page::FinalCta
 function FinalCta() {
   return (
     <section className="farm-full-rule w-full">
@@ -1807,7 +1843,7 @@ function FinalCta() {
         </p>
       </div>
       <div className="farm-top-rule flex items-center justify-center bg-white/[0.035] p-4">
-        <ButtonLink href="/docs/getting-started" glyph=">_">
+        <ButtonLink /* @uxid docs/src/app/page::FinalCta.buttonlink */ href="/docs/getting-started" glyph=">_">
           Get Started
         </ButtonLink>
       </div>
@@ -1815,6 +1851,7 @@ function FinalCta() {
   );
 }
 
+// @uxid docs/src/app/page::HomePage
 export default function HomePage(_props: PageProps) {
   return (
     <div className="farm-home min-h-screen overflow-x-hidden bg-black font-sans text-white selection:bg-white selection:text-black">

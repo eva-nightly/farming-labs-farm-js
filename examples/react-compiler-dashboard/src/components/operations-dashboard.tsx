@@ -4,6 +4,7 @@ import { useState } from "react";
 
 let dashboardExecutions = 0;
 
+// @uxid examples/react-compiler-dashboard/src/components/operations-dashboard::OperationsDashboard
 export function OperationsDashboard() {
   const [live, setLive] = useState(true);
   const [pulse, setPulse] = useState(0);
@@ -30,7 +31,7 @@ export function OperationsDashboard() {
           <p>Live commerce, risk, and fulfillment signals in one operational surface.</p>
         </div>
         <div className="dashboard-actions">
-          <button
+          <button /* @uxid examples/react-compiler-dashboard/src/components/operations-dashboard::OperationsDashboard.button */
             className="button button--quiet"
             data-action="dashboard-region"
             type="button"
@@ -38,7 +39,7 @@ export function OperationsDashboard() {
           >
             Region: {region === 0 ? "Global" : region === 1 ? "Americas" : "EMEA"}
           </button>
-          <button
+          <button /* @uxid examples/react-compiler-dashboard/src/components/operations-dashboard::OperationsDashboard.button-2 */
             className="button button--quiet"
             data-action="dashboard-toggle"
             type="button"
@@ -46,7 +47,7 @@ export function OperationsDashboard() {
           >
             {live ? "Pause feed" : "Resume feed"}
           </button>
-          <button
+          <button /* @uxid examples/react-compiler-dashboard/src/components/operations-dashboard::OperationsDashboard.button-3 */
             className="button button--primary"
             data-action="dashboard-pulse"
             type="button"
@@ -136,7 +137,7 @@ export function OperationsDashboard() {
             </div>
           </header>
 
-          <div
+          <div /* @uxid examples/react-compiler-dashboard/src/components/operations-dashboard::OperationsDashboard.div */
             className="bar-chart"
             aria-label={live ? "Live order velocity chart" : "Saved order velocity chart"}
             role="img"
@@ -458,7 +459,7 @@ export function OperationsDashboard() {
             <dd>96</dd>
           </div>
         </dl>
-        <button
+        <button /* @uxid examples/react-compiler-dashboard/src/components/operations-dashboard::OperationsDashboard.button-4 */
           className="button button--probe"
           data-action="dashboard-inactive"
           type="button"

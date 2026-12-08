@@ -1,5 +1,6 @@
 import { TypedProps } from "../../components/typed-props";
 
+// @uxid examples/server-components/src/app/types/page::TypesPage
 export default function TypesPage() {
   return (
     <section>

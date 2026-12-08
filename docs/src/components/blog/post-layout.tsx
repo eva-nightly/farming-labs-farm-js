@@ -10,6 +10,7 @@ import type { BlogPost, BlogSections } from "../../lib/blog";
  * beside the prose, and the explore footer. A post supplies its own heading markup, so a title can
  * break across lines where its author wants it to.
  */
+// @uxid docs/src/components/blog/post-layout::BlogPostLayout
 export function BlogPostLayout({
   post,
   sections,
@@ -28,7 +29,7 @@ export function BlogPostLayout({
   return (
     <>
       <div className="blog-breadcrumb">
-        <a href="/blog" aria-label="All posts" title="All posts">
+        <a /* @uxid docs/src/components/blog/post-layout::BlogPostLayout.link */ href="/blog" aria-label="All posts" title="All posts">
           <ArrowLeft aria-hidden size={16} />
         </a>
       </div>
@@ -58,8 +59,8 @@ export function BlogPostLayout({
           </div>
         </aside>
         <div className="blog-reading-column">
-          <details className="blog-mobile-contents">
-            <summary>
+          <details /* @uxid docs/src/components/blog/post-layout::BlogPostLayout.details */ className="blog-mobile-contents">
+            <summary /* @uxid docs/src/components/blog/post-layout::BlogPostLayout.summary */>
               In this article <span>{sections.length} sections</span>
             </summary>
             <BlogContents sections={sections} />

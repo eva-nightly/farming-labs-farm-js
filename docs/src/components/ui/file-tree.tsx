@@ -81,6 +81,7 @@ function collectOpenFolders(nodes: readonly FileTreeNode[], parentPath = ""): st
   });
 }
 
+// @uxid docs/src/components/ui/file-tree::FileTree
 export function FileTree({
   data,
   className,
@@ -171,7 +172,7 @@ export function FileTree({
   }, [filePaths, isPaused, reducedMotion]);
 
   return (
-    <div
+    <div /* @uxid docs/src/components/ui/file-tree::FileTree.div */
       aria-label={label}
       className={cn(
         "flex min-w-0 select-none flex-col overflow-hidden border border-white/12 bg-black font-mono",
@@ -204,7 +205,7 @@ export function FileTree({
           )}
           ref={listRef}
         >
-          <BoughIndex
+          <BoughIndex /* @uxid docs/src/components/ui/file-tree::FileTree.boughindex */
             className="text-[10px] sm:text-[11px]"
             defaultExpandedIds={openFolders}
             label="Route files"

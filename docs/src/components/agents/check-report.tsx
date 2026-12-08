@@ -40,6 +40,7 @@ function pointsLost(check: AgentCheckResult): number {
   return 0;
 }
 
+// @uxid docs/src/components/agents/check-report::StatusTag
 function StatusTag({ check }: { check: AgentCheckResult }) {
   return (
     <span className="agent-check-status" data-status={check.status}>
@@ -49,6 +50,7 @@ function StatusTag({ check }: { check: AgentCheckResult }) {
   );
 }
 
+// @uxid docs/src/components/agents/check-report::Evidence
 function Evidence({ lines, collapsed = false }: { lines: string[]; collapsed?: boolean }) {
   if (!lines.length) return null;
   const list = (
@@ -60,20 +62,21 @@ function Evidence({ lines, collapsed = false }: { lines: string[]; collapsed?: b
   );
   if (!collapsed) return list;
   return (
-    <details className="agent-check-saw">
-      <summary>What the check saw</summary>
+    <details /* @uxid docs/src/components/agents/check-report::Evidence.details */ className="agent-check-saw">
+      <summary /* @uxid docs/src/components/agents/check-report::Evidence.summary */>What the check saw</summary>
       {list}
     </details>
   );
 }
 
+// @uxid docs/src/components/agents/check-report::CheckRows
 function CheckRows({ checks }: { checks: AgentCheckResult[] }) {
   return (
     <ol className="agent-check-rows farm-full-rule">
       {checks.map((check, index) => (
         <li key={check.id}>
-          <details>
-            <summary>
+          <details /* @uxid docs/src/components/agents/check-report::CheckRows.details */>
+            <summary /* @uxid docs/src/components/agents/check-report::CheckRows.summary */>
               <IndexedLabel
                 index={String(index + 1).padStart(2, "0")}
                 icon={AGENT_CHECK_ICONS[check.id]}
@@ -93,6 +96,7 @@ function CheckRows({ checks }: { checks: AgentCheckResult[] }) {
   );
 }
 
+// @uxid docs/src/components/agents/check-report::AgentCheckReportSections
 export function AgentCheckReportSections({
   scan,
   actions,
@@ -119,7 +123,7 @@ export function AgentCheckReportSections({
         <div className="agent-check-hero-body">
           <div className="min-w-0">
             <div className="agent-check-host">
-              <h1 id="agent-check-host" tabIndex={-1}>
+              <h1 /* @uxid docs/src/components/agents/check-report::AgentCheckReportSections.h1 */ id="agent-check-host" tabIndex={-1}>
                 {host}
               </h1>
               <AgentCheckMadeWith report={report} />

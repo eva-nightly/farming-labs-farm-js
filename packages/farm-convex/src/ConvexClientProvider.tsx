@@ -7,6 +7,7 @@ import { readTokenAuth } from "./token-auth.js";
 
 import type { ConvexProviderProps } from "./types.js";
 
+// @uxid packages/farm-convex/src/ConvexClientProvider::ConvexClientProvider
 export const ConvexClientProvider = ({ url, tokenPath, children }: ConvexProviderProps) =>
   tokenPath ? (
     <ConvexProviderWithAuth client={readConvexReactClient(url)} useAuth={readTokenAuth(tokenPath)}>

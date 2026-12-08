@@ -99,6 +99,7 @@ const wrap = (text: string) => text.match(new RegExp(`.{1,${LINE}}`, "g")) ?? ["
  * An early all-in-one computer running Farm.js. Type a request for an agent; Enter asks whether
  * to allow it, and y or n answers. The switch on its side turns it off and on again.
  */
+// @uxid docs/src/components/agents/desk-computer::DeskComputer
 export function DeskComputer() {
   const input = useRef<HTMLInputElement>(null);
   const glow = `dc-glow-${useId().replace(/:/g, "")}`;
@@ -148,7 +149,7 @@ export function DeskComputer() {
       data-power={on ? "on" : "off"}
       data-focused={focused ? "" : undefined}
     >
-      <svg
+      <svg /* @uxid docs/src/components/agents/desk-computer::DeskComputer.svg */
         viewBox={`${VIEW.x} ${VIEW.y} ${VIEW.width} ${VIEW.height}`}
         role="img"
         aria-label="An early all-in-one computer showing the Farm.js logo, with a keyboard in front of it"
@@ -341,7 +342,7 @@ export function DeskComputer() {
         ))}
       </svg>
 
-      <button
+      <button /* @uxid docs/src/components/agents/desk-computer::DeskComputer.button */
         type="button"
         className="dc-power"
         aria-label={on ? "Turn the computer off" : "Turn the computer on"}
@@ -357,7 +358,7 @@ export function DeskComputer() {
         }}
       />
 
-      <input
+      <input /* @uxid docs/src/components/agents/desk-computer::DeskComputer.input */
         ref={input}
         className="dc-input"
         aria-label="Type a request for an agent, then press Enter"
@@ -393,7 +394,7 @@ export function DeskComputer() {
           }
         }}
       />
-      <p className="dc-status" role="status" aria-live="polite">
+      <p /* @uxid docs/src/components/agents/desk-computer::DeskComputer.p */ className="dc-status" role="status" aria-live="polite">
         {status}
       </p>
       <figcaption>Click the screen and type a request. Enter asks you to allow it.</figcaption>

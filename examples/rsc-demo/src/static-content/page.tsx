@@ -18,6 +18,7 @@ const concepts = [
   "invalidation",
 ] as const;
 
+// @uxid examples/rsc-demo/src/static-content/page::StaticContentDocument
 function StaticContentDocument({ sectionCount }: { sectionCount: number }) {
   return (
     <article
@@ -33,7 +34,7 @@ function StaticContentDocument({ sectionCount }: { sectionCount: number }) {
         <p>
           Escaping check: {`<script>globalThis.__strataInjected = true</script> & "quotes".`}
         </p>
-        <a
+        <a /* @uxid examples/rsc-demo/src/static-content/page::StaticContentDocument.link */
           href="https://github.com/farming-labs/strata"
           rel="noopener noreferrer"
           target="_blank"
@@ -91,6 +92,7 @@ function StaticContentDocument({ sectionCount }: { sectionCount: number }) {
   );
 }
 
+// @uxid examples/rsc-demo/src/static-content/page::StaticContentPage
 export default function StaticContentPage({ searchParams = {} }: PageProps) {
   const view = searchParams.view === "details" ? "details" : "summary";
   const sectionCount = view === "details" ? 36 : 24;
@@ -107,14 +109,14 @@ export default function StaticContentPage({ searchParams = {} }: PageProps) {
           select eligible host-only regions and fall back to React for everything else.
         </p>
         <div className="flex justify-center gap-3">
-          <a
+          <a /* @uxid examples/rsc-demo/src/static-content/page::StaticContentPage.link */
             href="/static-content?view=summary"
             data-view-link="summary"
             className="rounded-lg bg-emerald-600 px-4 py-2 font-semibold hover:bg-emerald-500"
           >
             Summary content
           </a>
-          <a
+          <a /* @uxid examples/rsc-demo/src/static-content/page::StaticContentPage.link-2 */
             href="/static-content?view=details"
             data-view-link="details"
             className="rounded-lg bg-slate-600 px-4 py-2 font-semibold hover:bg-slate-500"

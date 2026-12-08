@@ -8,6 +8,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return { title: getNote(String(params?.id))?.title ?? "Note" };
 }
 
+// @uxid examples/mobile/src/app/(styled)/notes/[id]/page::NotePage
 export default function NotePage({ params }: PageProps) {
   const note = getNote(String(params?.id));
   if (!note) {
@@ -32,11 +33,11 @@ export default function NotePage({ params }: PageProps) {
       <div className="actions">
         {next && next.id !== note.id ? (
           // Another push on the same tab: stacks grow per tab.
-          <Link className="button" href={`/notes/${next.id}`}>
+          <Link /* @uxid examples/mobile/src/app/(styled)/notes/[id]/page::NotePage.link */ className="button" href={`/notes/${next.id}`}>
             Next: {next.title}
           </Link>
         ) : null}
-        <Link className="button secondary" href="/settings">
+        <Link /* @uxid examples/mobile/src/app/(styled)/notes/[id]/page::NotePage.link-2 */ className="button secondary" href="/settings">
           Settings tab
         </Link>
       </div>

@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   description: "Server layout with isolated client islands",
 };
 
+// @uxid examples/isolated-hydration/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return (
     <html lang="en">
@@ -18,7 +19,7 @@ export default function RootLayout({ children }: LayoutProps) {
       <body data-catalog-count={catalogSeed.length} data-server-token={SERVER_ONLY_LAYOUT_TOKEN}>
         <header>
           <nav>
-            <a href="/">home</a> <a href="/about">about</a>
+            <a /* @uxid examples/isolated-hydration/src/app/layout::RootLayout-14.link */ href="/">home</a> <a /* @uxid examples/isolated-hydration/src/app/layout::RootLayout-14.link-2 */ href="/about">about</a>
           </nav>
           <CounterIsland start={0} />
           <DismissIsland label="dismiss me" />

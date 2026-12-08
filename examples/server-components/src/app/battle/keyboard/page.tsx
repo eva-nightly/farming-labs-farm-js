@@ -1,5 +1,6 @@
 import { Clicker } from "../../../components/battle/crash";
 
+// @uxid examples/server-components/src/app/battle/keyboard/page::KeyboardPage
 export default function KeyboardPage() {
   return (
     <section>

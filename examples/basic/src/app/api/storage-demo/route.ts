@@ -25,6 +25,7 @@ const availableBackends = [
   ...(STORAGE_DEMO_POSTGRES_URL ? ['postgres'] : []),
 ] as const;
 
+// @uxid examples/basic/src/app/api/storage-demo/route::isBackendAvailable
 function isBackendAvailable(backend: StorageDemoBackend) {
   return availableBackends.includes(backend);
 }
@@ -35,6 +36,7 @@ type DemoItem = {
   createdAt: string;
 };
 
+// @uxid examples/basic/src/app/api/storage-demo/route::normalizeDemoItem
 function normalizeDemoItem(id: string, raw: unknown): DemoItem {
   if (raw && typeof raw === 'object' && 'value' in raw && 'createdAt' in raw) {
     const value = (raw as { value?: unknown }).value;
@@ -67,6 +69,7 @@ function normalizeDemoItem(id: string, raw: unknown): DemoItem {
   };
 }
 
+// @uxid examples/basic/src/app/api/storage-demo/route::resolveDemoStorage
 function resolveDemoStorage(backend: StorageDemoBackend) {
   if (!isBackendAvailable(backend)) {
     throw new Error(
@@ -77,6 +80,7 @@ function resolveDemoStorage(backend: StorageDemoBackend) {
   return getStorage(STORAGE_DEMO_MOUNTS[backend]);
 }
 
+// @uxid examples/basic/src/app/api/storage-demo/route::listItems
 async function listItems(backend: StorageDemoBackend) {
   const storage = resolveDemoStorage(backend);
   const keys = (await storage.getKeys()).sort().reverse();

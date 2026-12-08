@@ -87,6 +87,7 @@ function useActiveSection(ids: readonly string[]) {
  * "In this article" links with the current section marked as the reader scrolls. Native anchors
  * still work without JavaScript; scrolling and history stay native.
  */
+// @uxid docs/src/components/blog/contents::BlogContents
 export function BlogContents({ sections }: { sections: readonly Section[] }) {
   const ids = useMemo(() => sections.map(([id]) => id), [sections]);
   const [active, navigate] = useActiveSection(ids);
@@ -131,7 +132,7 @@ export function BlogContents({ sections }: { sections: readonly Section[] }) {
   const finePointer = () => matchMedia("(hover: hover) and (pointer: fine)").matches;
 
   return (
-    <nav
+    <nav /* @uxid docs/src/components/blog/contents::BlogContents.nav */
       ref={nav}
       aria-label="On this page"
       className="blog-contents-links"
@@ -154,7 +155,7 @@ export function BlogContents({ sections }: { sections: readonly Section[] }) {
         style={layout ? { transform: `translateY(${layout.indicator}px)` } : undefined}
       />
       {sections.map(([id, label], index) => (
-        <a
+        <a /* @uxid docs/src/components/blog/contents::BlogContents.link */
           key={id}
           ref={(element) => {
             if (element) links.current.set(id, element);

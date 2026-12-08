@@ -6,6 +6,7 @@ import { useState } from "leaf";
 // and Farm renders the route in the browser instead. Later renders work.
 let browserRenders = 0;
 
+// @uxid examples/custom-renderer/src/app/recovers/page::RecoversPage
 export default function RecoversPage() {
   const [count, setCount] = useState(0);
   if (typeof window !== "undefined" && browserRenders++ === 0) {
@@ -14,7 +15,7 @@ export default function RecoversPage() {
   return (
     <section>
       <h1>This page recovers from a failed hydration</h1>
-      <button type="button" id="recovers-counter" onClick={() => setCount((n) => n + 1)}>
+      <button /* @uxid examples/custom-renderer/src/app/recovers/page::RecoversPage.button */ type="button" id="recovers-counter" onClick={() => setCount((n) => n + 1)}>
         Clicked {count} times
       </button>
     </section>

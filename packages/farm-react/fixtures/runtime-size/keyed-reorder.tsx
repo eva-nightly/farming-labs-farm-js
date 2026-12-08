@@ -12,6 +12,7 @@ interface Row {
   label: string;
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-reorder::ReorderTable
 export function ReorderTable() {
   const [rows, setRows] = useState<Row[]>([
     { id: 1, label: "Alpha" },
@@ -19,7 +20,7 @@ export function ReorderTable() {
   ]);
   return (
     <main>
-      <button onClick={() => setRows((current) => current.toReversed())}>Reverse rows</button>
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-reorder::ReorderTable.button */ onClick={() => setRows((current) => current.toReversed())}>Reverse rows</button>
       <ul>
         {rows.map((row) => (
           <li key={row.id}>{row.label}</li>

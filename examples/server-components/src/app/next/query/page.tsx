@@ -2,6 +2,7 @@ import type { PageProps } from "@farm.js/core";
 
 export const dynamic = "force-dynamic";
 
+// @uxid examples/server-components/src/app/next/query/page::QueryPage
 export default async function QueryPage({ searchParams }: PageProps) {
   const query = await searchParams;
   return (

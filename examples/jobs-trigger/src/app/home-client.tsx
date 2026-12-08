@@ -9,6 +9,7 @@ type TaskMetadata = Awaited<ReturnType<typeof apiClient.jobs.tasks.list>>["data"
     : never
   : never;
 
+// @uxid examples/jobs-trigger/src/app/home-client::HomeClient
 export function HomeClient() {
   const [pending, setPending] = useState(false);
   const [batchPending, setBatchPending] = useState(false);
@@ -174,10 +175,10 @@ export function HomeClient() {
           not need webhooks for this demo because the page checks status directly.
         </p>
         <div className="actions">
-          <button onClick={() => void triggerTask()} type="button" disabled={pending}>
+          <button /* @uxid examples/jobs-trigger/src/app/home-client::HomeClient-6.button */ onClick={() => void triggerTask()} type="button" disabled={pending}>
             {pending ? "Scheduling..." : "Schedule run in 15s"}
           </button>
-          <button
+          <button /* @uxid examples/jobs-trigger/src/app/home-client::HomeClient-6.button-2 */
             className="secondary"
             onClick={() => void triggerBatch()}
             type="button"
@@ -185,7 +186,7 @@ export function HomeClient() {
           >
             {batchPending ? "Batching..." : "Queue 3 extra runs"}
           </button>
-          <button
+          <button /* @uxid examples/jobs-trigger/src/app/home-client::HomeClient-6.button-3 */
             className="secondary"
             onClick={() => void refreshStatus()}
             type="button"

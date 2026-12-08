@@ -8,6 +8,7 @@ const labels = { en: "settings.english", es: "settings.spanish" } as const;
  * setLocale() is a document navigation to the locale URL, never a client visit, so the shell's
  * navigator does not see it: the WebView reloads the page in the new locale in place.
  */
+// @uxid examples/mobile/src/app/(styled)/settings/language-picker::LanguagePicker
 export function LanguagePicker() {
   const { locale, locales, setLocale } = useLocale();
   const t = useTranslations();
@@ -16,7 +17,7 @@ export function LanguagePicker() {
       <p data-testid="locale">{t("settings.current", { locale })}</p>
       <div className="actions">
         {locales.map((option) => (
-          <button
+          <button /* @uxid examples/mobile/src/app/(styled)/settings/language-picker::LanguagePicker.button */
             className={option === locale ? "button" : "button secondary"}
             aria-pressed={option === locale}
             key={option}

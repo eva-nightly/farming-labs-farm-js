@@ -295,6 +295,7 @@ function createDitherScript(config: DitherShaderScriptConfig) {
 `;
 }
 
+// @uxid docs/src/components/ui/dither-shader::DitherShader
 export function DitherShader({
   className,
   gridSize = 3,

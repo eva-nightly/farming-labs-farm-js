@@ -17,6 +17,7 @@ type RemoteState =
   | { status: "ready"; Component: ComponentType<UpgradeCardProps> }
   | { status: "error"; message: string };
 
+// @uxid examples/federation-demo/host/src/app/federated-checkout::FederatedCheckout
 export function FederatedCheckout() {
   const [attempt, setAttempt] = useState(0);
   const [state, setState] = useState<RemoteState>({ status: "loading" });
@@ -53,11 +54,11 @@ export function FederatedCheckout() {
 
   if (state.status === "error") {
     return (
-      <div className="remote-state remote-state--error" role="alert">
+      <div /* @uxid examples/federation-demo/host/src/app/federated-checkout::FederatedCheckout.div */ className="remote-state remote-state--error" role="alert">
         <span className="state-code">REMOTE_UNAVAILABLE</span>
         <strong>Checkout did not load</strong>
         <p>{state.message}</p>
-        <button
+        <button /* @uxid examples/federation-demo/host/src/app/federated-checkout::FederatedCheckout.button */
           type="button"
           onPointerEnter={() => void preloadRemote("checkout").catch(() => undefined)}
           onClick={() => setAttempt((current) => current + 1)}
@@ -71,7 +72,7 @@ export function FederatedCheckout() {
   const RemoteUpgradeCard = state.Component;
   return (
     <div className="remote-result">
-      <RemoteUpgradeCard
+      <RemoteUpgradeCard /* @uxid examples/federation-demo/host/src/app/federated-checkout::FederatedCheckout.remoteupgradecard */
         workspace="Acme storefront"
         onUpgrade={(seats) => setConfirmation(`Checkout received ${seats} seats from the host.`)}
       />

@@ -7,6 +7,7 @@ export const metadata: Metadata = {
 
 // No stylesheet here: the analyzer reads every layout above a route, and a CSS import would keep
 // the /lab routes web. Styled routes get globals.css from the (styled) group layout.
+// @uxid examples/mobile/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return <>{children}</>;
 }

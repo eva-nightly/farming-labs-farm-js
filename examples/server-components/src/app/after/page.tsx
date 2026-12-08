@@ -4,6 +4,7 @@ import { afterLog } from "../../lib/after-log";
 const TOKEN = /^[a-zA-Z0-9_-]{1,80}$/;
 
 // after() runs once the response has finished: the page is sent first, the marker written later.
+// @uxid examples/server-components/src/app/after/page::AfterPage
 export default async function AfterPage({
   searchParams,
 }: {

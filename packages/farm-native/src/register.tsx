@@ -35,6 +35,7 @@ export interface FarmNativeRegistration {
   screens: Record<string, FarmNativeScreenEntry>;
 }
 
+// @uxid packages/farm-native/src/register::FallbackBoundary
 class FallbackBoundary extends Component<
   { screen: number; module: string; children: ReactNode },
   { failed: boolean }
@@ -57,6 +58,7 @@ class FallbackBoundary extends Component<
   }
 }
 
+// @uxid packages/farm-native/src/register::Screen
 function Screen({
   module,
   entry,
@@ -88,6 +90,7 @@ function Screen({
 export function registerFarmScreens(registration: FarmNativeRegistration): void {
   farmApp.basePath = registration.basePath === "/" ? "" : registration.basePath;
   for (const [module, entry] of Object.entries(registration.screens)) {
+    // @uxid packages/farm-native/src/register::FarmScreenRoot
     function FarmScreenRoot(props: FarmScreenProps) {
       farmApp.server ||= props.server;
       const state = useMemo<FarmScreenState>(() => {

@@ -15,6 +15,7 @@ export const metadata = {
 
 const art = POST_ART[agentScanPost.href];
 
+// @uxid docs/src/app/blog/agent-markdown-scan/layout::AgentScanPostLayout
 export default function AgentScanPostLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

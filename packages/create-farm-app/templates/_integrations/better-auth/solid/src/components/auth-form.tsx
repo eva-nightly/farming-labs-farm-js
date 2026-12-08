@@ -3,6 +3,7 @@
 import { createSignal } from "solid-js";
 import { authClient } from "../lib/auth-client";
 
+// @uxid packages/create-farm-app/templates/_integrations/better-auth/solid/src/components/auth-form::AuthForm
 export function AuthForm(props: { mode: "sign-in" | "sign-up" }) {
   const isSignUp = () => props.mode === "sign-up";
   const [pending, setPending] = createSignal(false);
@@ -41,26 +42,26 @@ export function AuthForm(props: { mode: "sign-in" | "sign-up" }) {
         <h1>{isSignUp() ? "Create account." : "Welcome back."}</h1>
       </div>
 
-      <form class="auth-form" onSubmit={submit}>
+      <form /* @uxid packages/create-farm-app/templates/_integrations/better-auth/solid/src/components/auth-form::AuthForm-9.form */ class="auth-form" onSubmit={submit}>
         {isSignUp() ? (
-          <label class="field">
+          <label /* @uxid packages/create-farm-app/templates/_integrations/better-auth/solid/src/components/auth-form::AuthForm-9.label */ class="field">
             <span>
               <small>01</small> Name
             </span>
-            <input autocomplete="name" minlength={2} name="name" required type="text" />
+            <input /* @uxid packages/create-farm-app/templates/_integrations/better-auth/solid/src/components/auth-form::AuthForm-9.name */ autocomplete="name" minlength={2} name="name" required type="text" />
           </label>
         ) : null}
-        <label class="field">
+        <label /* @uxid packages/create-farm-app/templates/_integrations/better-auth/solid/src/components/auth-form::AuthForm-9.label-2 */ class="field">
           <span>
             <small>{isSignUp() ? "02" : "01"}</small> Email
           </span>
-          <input autocomplete="email" name="email" required type="email" />
+          <input /* @uxid packages/create-farm-app/templates/_integrations/better-auth/solid/src/components/auth-form::AuthForm-9.email */ autocomplete="email" name="email" required type="email" />
         </label>
-        <label class="field">
+        <label /* @uxid packages/create-farm-app/templates/_integrations/better-auth/solid/src/components/auth-form::AuthForm-9.label-3 */ class="field">
           <span>
             <small>{isSignUp() ? "03" : "02"}</small> Password
           </span>
-          <input
+          <input /* @uxid packages/create-farm-app/templates/_integrations/better-auth/solid/src/components/auth-form::AuthForm-9.password */
             autocomplete={isSignUp() ? "new-password" : "current-password"}
             minlength={8}
             name="password"
@@ -70,13 +71,13 @@ export function AuthForm(props: { mode: "sign-in" | "sign-up" }) {
         </label>
 
         {error() ? (
-          <div class="form-error" role="alert">
+          <div /* @uxid packages/create-farm-app/templates/_integrations/better-auth/solid/src/components/auth-form::AuthForm-9.div */ class="form-error" role="alert">
             <strong>Authentication failed</strong>
             <span>{error()}</span>
           </div>
         ) : null}
 
-        <button class="button button-primary auth-submit" disabled={pending()} type="submit">
+        <button /* @uxid packages/create-farm-app/templates/_integrations/better-auth/solid/src/components/auth-form::AuthForm-9.button */ class="button button-primary auth-submit" disabled={pending()} type="submit">
           <span>{pending() ? "Please wait…" : isSignUp() ? "Create account" : "Sign in"}</span>
           <span aria-hidden="true">{pending() ? "···" : "→"}</span>
         </button>
@@ -84,7 +85,7 @@ export function AuthForm(props: { mode: "sign-in" | "sign-up" }) {
 
       <p class="auth-switch">
         {isSignUp() ? "Have an account?" : "Need an account?"}{" "}
-        <a href={isSignUp() ? "/sign-in" : "/sign-up"}>{isSignUp() ? "Sign in →" : "Sign up →"}</a>
+        <a /* @uxid packages/create-farm-app/templates/_integrations/better-auth/solid/src/components/auth-form::AuthForm-9.link */ href={isSignUp() ? "/sign-in" : "/sign-up"}>{isSignUp() ? "Sign in →" : "Sign up →"}</a>
       </p>
     </div>
   );

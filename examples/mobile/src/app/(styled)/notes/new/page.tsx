@@ -7,6 +7,7 @@ export const mobile = { presentation: "modal" } satisfies FarmMobilePageConfig;
 
 export const metadata: Metadata = { title: "New note" };
 
+// @uxid examples/mobile/src/app/(styled)/notes/new/page::NewNotePage
 export default function NewNotePage() {
   return (
     <>

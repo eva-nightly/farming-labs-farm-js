@@ -1,6 +1,7 @@
 "use client";
 import { Command } from "cmdk";
 
+// @uxid examples/server-components/src/components/compat/command::CommandMenu
 export function CommandMenu() {
   return (
     <Command label="Commands" data-testid="command">

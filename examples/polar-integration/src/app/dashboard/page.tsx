@@ -128,6 +128,7 @@ function formatMeterFormula(meterUsage: PolarBillingMeterUsageResult | null) {
   )}`;
 }
 
+// @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage
 export default function DashboardPage() {
   const meterRetryCountRef = useRef(0);
   const [session, setSession] = useState<SessionState>({ status: "loading" });
@@ -483,10 +484,10 @@ export default function DashboardPage() {
           <h2>Sign in required</h2>
           <p>Create a Better Auth session first, then come back to the Polar dashboard.</p>
           <div className="action-row">
-            <a className="primary-link" href="/sign-in">
+            <a /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.link */ className="primary-link" href="/sign-in">
               Sign In
             </a>
-            <a className="secondary-link" href="/sign-up">
+            <a /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.link-2 */ className="secondary-link" href="/sign-up">
               Create Account
             </a>
           </div>
@@ -513,10 +514,10 @@ export default function DashboardPage() {
                 </div>
               </div>
               <div className="action-row">
-                <button className="ghost-button" type="button" onClick={() => void loadDashboard()}>
+                <button /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.button */ className="ghost-button" type="button" onClick={() => void loadDashboard()}>
                   Refresh Dashboard
                 </button>
-                <button
+                <button /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.button-2 */
                   className="secondary-link"
                   type="button"
                   onClick={() => void handleSignOut()}
@@ -529,8 +530,8 @@ export default function DashboardPage() {
 
             <section className="card">
               <h2>Organizations</h2>
-              <form className="inline-form" onSubmit={handleCreateOrganization}>
-                <input
+              <form /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.form */ className="inline-form" onSubmit={handleCreateOrganization}>
+                <input /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.name */
                   className="input"
                   name="name"
                   value={organizationName}
@@ -538,13 +539,13 @@ export default function DashboardPage() {
                   placeholder="Acme Polar"
                   type="text"
                 />
-                <input
+                <input /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.slug */
                   className="input"
                   name="slug"
                   placeholder={createSlug(organizationName) || "acme-polar"}
                   type="text"
                 />
-                <button
+                <button /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.button-3 */
                   className="primary-button"
                   type="submit"
                   disabled={busyAction === "create-organization"}
@@ -563,7 +564,7 @@ export default function DashboardPage() {
                         <strong>{organization.name}</strong>
                         <div className="muted-line">{organization.slug}</div>
                       </div>
-                      <button
+                      <button /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.button-4 */
                         className={active ? "secondary-link" : "ghost-button"}
                         disabled={busyAction === `set-active:${organization.id}` || active}
                         onClick={() => void handleSetActiveOrganization(organization.id)}
@@ -590,7 +591,7 @@ export default function DashboardPage() {
                           <strong>{invitation.organizationName ?? invitation.organizationId}</strong>
                           <div className="muted-line">{invitation.email}</div>
                         </div>
-                        <button
+                        <button /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.button-5 */
                           className="ghost-button"
                           disabled={busyAction === `accept:${invitation.id}`}
                           onClick={() => void handleAcceptInvitation(invitation.id)}
@@ -635,7 +636,7 @@ export default function DashboardPage() {
                   </div>
 
                   <div className="action-row">
-                    <button
+                    <button /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.button-6 */
                       className="primary-button"
                       disabled={busyAction === "portal"}
                       onClick={() => void handleOpenPortal()}
@@ -674,7 +675,7 @@ export default function DashboardPage() {
                             ? ` / ${product.interval}`
                             : ""}
                         </div>
-                        <button
+                        <button /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.button-7 */
                           className="primary-button"
                           disabled={!activeOrganization || isPending}
                           onClick={() => void handleCheckout(product.id)}
@@ -923,7 +924,7 @@ export default function DashboardPage() {
                   ) : null}
 
                   <div className="action-row">
-                    <button
+                    <button /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.button-8 */
                       className="primary-button"
                       disabled={busyAction === "report-usage"}
                       onClick={() => void handleReportUsage()}
@@ -933,7 +934,7 @@ export default function DashboardPage() {
                         ? "Reporting..."
                         : "Report 25k Metered Tokens"}
                     </button>
-                    <button
+                    <button /* @uxid examples/polar-integration/src/app/dashboard/page::DashboardPage-7.button-9 */
                       className="ghost-button"
                       type="button"
                       onClick={() => void loadDashboard()}

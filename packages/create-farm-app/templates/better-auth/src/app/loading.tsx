@@ -1,3 +1,4 @@
+// @uxid packages/create-farm-app/templates/better-auth/src/app/loading::Loading
 export default function Loading() {
   return (
     <main className="loading-shell" aria-label="Loading page" aria-live="polite">

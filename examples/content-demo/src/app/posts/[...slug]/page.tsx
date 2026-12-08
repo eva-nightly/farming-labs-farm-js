@@ -7,12 +7,13 @@ export async function getStaticPaths() {
   return (await getCollection("posts")).map((entry) => ({ slug: entry.id.split("/") }));
 }
 
+// @uxid examples/content-demo/src/app/posts/[...slug]/page::PostPage
 export default async function PostPage({ params }: PageProps<"/posts/[...slug]">) {
   const entry = await getEntryOrThrow("posts", params.slug);
 
   return (
     <article className="article">
-      <a className="back-link" href="/">
+      <a /* @uxid examples/content-demo/src/app/posts/[...slug]/page::PostPage.link */ className="back-link" href="/">
         ← All field notes
       </a>
       <header>

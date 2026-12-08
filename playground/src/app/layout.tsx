@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "Testing ground for Farm.js features",
 };
 
+// @uxid playground/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return (
     <html lang="en">
@@ -65,12 +66,12 @@ export default function RootLayout({ children }: LayoutProps) {
         <nav className="nav">
           <div className="nav-content">
             <div className="logo">🚜 Farm.js Playground</div>
-            <a href="/">Home</a>
-            <a href="/about">About</a>
-            <a href="/users">Users</a>
-            <a href="/users/123">User 123</a>
-            <a href="/blog">Blog</a>
-            <a href="/blog/hello-world">Blog Post</a>
+            <a /* @uxid playground/src/app/layout::RootLayout-45.link */ href="/">Home</a>
+            <a /* @uxid playground/src/app/layout::RootLayout-45.link-2 */ href="/about">About</a>
+            <a /* @uxid playground/src/app/layout::RootLayout-45.link-3 */ href="/users">Users</a>
+            <a /* @uxid playground/src/app/layout::RootLayout-45.link-4 */ href="/users/123">User 123</a>
+            <a /* @uxid playground/src/app/layout::RootLayout-45.link-5 */ href="/blog">Blog</a>
+            <a /* @uxid playground/src/app/layout::RootLayout-45.link-6 */ href="/blog/hello-world">Blog Post</a>
           </div>
         </nav>
         <div className="container">{children}</div>

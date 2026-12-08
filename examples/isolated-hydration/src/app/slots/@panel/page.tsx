@@ -1,5 +1,6 @@
 import { CounterIsland } from "../../../components/counter-island";
 
+// @uxid examples/isolated-hydration/src/app/slots/@panel/page::PanelSlot
 export default function PanelSlot() {
   // Deliberately the same client module the root layout isolates, so the slot
   // renders a module that the transform has rewritten into a boundary.

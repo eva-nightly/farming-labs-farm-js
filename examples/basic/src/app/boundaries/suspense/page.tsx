@@ -13,6 +13,7 @@ const DelayedContent = React.lazy(() =>
   })
 );
 
+// @uxid examples/basic/src/app/boundaries/suspense/page::Fallback
 const Fallback = () => (
   <div className="rounded-lg border border-amber-200 bg-amber-50 p-6" data-testid="suspense-fallback">
     <p className="font-semibold text-amber-900 mb-2">Loading…</p>
@@ -25,6 +26,7 @@ const Fallback = () => (
   </div>
 );
 
+// @uxid examples/basic/src/app/boundaries/suspense/page::SuspenseExamplePage
 export default function SuspenseExamplePage() {
   return (
     <section className="space-y-4">

@@ -21,6 +21,7 @@ const tailwindConfig = {
   presets: [pixelBasedPreset],
 };
 
+// @uxid examples/email-integrations/resend-example/src/lib/emails/reset-password::ResetPasswordEmail
 export function ResetPasswordEmail({
   resetUrl,
 }: ResetPasswordEmailProps) {
@@ -43,7 +44,7 @@ export function ResetPasswordEmail({
             </Text>
 
             <Section className="py-[28px]">
-              <Button
+              <Button /* @uxid examples/email-integrations/resend-example/src/lib/emails/reset-password::ResetPasswordEmail.button */
                 href={resetUrl}
                 className="rounded-full bg-[#bb4d1e] px-[20px] py-[14px] text-[14px] font-semibold text-[#fffaf4] no-underline"
               >

@@ -4,6 +4,7 @@ import { useLiveQuery, useSyncAction } from "@farm.js/sync/react";
 import { useState } from "react";
 import { completeTask } from "../lib/actions";
 
+// @uxid examples/local-first/src/app/page::LocalFirstPage
 export default function LocalFirstPage() {
   const [title, setTitle] = useState("");
 
@@ -64,20 +65,20 @@ export default function LocalFirstPage() {
               keeps the reason and the input until the user retries or lets
               it go, so nothing vanishes silently. */}
           {open.failures.map((failure) => (
-            <p key={failure.id} className="offline-note" role="alert" data-testid="error">
+            <p /* @uxid examples/local-first/src/app/page::LocalFirstPage.p */ key={failure.id} className="offline-note" role="alert" data-testid="error">
               Write failed — {failure.error.message}{" "}
-              <button onClick={() => failure.retry()}>Retry</button>{" "}
-              <button onClick={() => failure.dismiss()}>Dismiss</button>
+              <button /* @uxid examples/local-first/src/app/page::LocalFirstPage.button */ onClick={() => failure.retry()}>Retry</button>{" "}
+              <button /* @uxid examples/local-first/src/app/page::LocalFirstPage.button-2 */ onClick={() => failure.dismiss()}>Dismiss</button>
             </p>
           ))}
 
           {open.queued > 0 && (
-            <p className="offline-note" role="status">
+            <p /* @uxid examples/local-first/src/app/page::LocalFirstPage.p-2 */ className="offline-note" role="status">
               Offline — {open.queued} change(s) will send when the connection returns.
             </p>
           )}
 
-          <form
+          <form /* @uxid examples/local-first/src/app/page::LocalFirstPage.form */
             className="composer"
             onSubmit={(event) => {
               event.preventDefault();
@@ -89,14 +90,14 @@ export default function LocalFirstPage() {
             }}
           >
             <span>01</span>
-            <input
+            <input /* @uxid examples/local-first/src/app/page::LocalFirstPage.input */
               value={title}
               onChange={(event) => setTitle(event.target.value)}
               placeholder="Add a task"
               aria-label="Task title"
               data-testid="new-task"
             />
-            <button type="submit">Add</button>
+            <button /* @uxid examples/local-first/src/app/page::LocalFirstPage.button-3 */ type="submit">Add</button>
           </form>
 
           <h2 className="list-heading">
@@ -121,8 +122,8 @@ export default function LocalFirstPage() {
                   <span>{String(index + 1).padStart(2, "0")}</span>
                   <span className="task-title">{task.title}</span>
                   <span className="task-actions">
-                    <button onClick={() => complete({ id: task.id })}>Done</button>
-                    <button onClick={() => tasks.delete(task.id)}>Delete</button>
+                    <button /* @uxid examples/local-first/src/app/page::LocalFirstPage.button-4 */ onClick={() => complete({ id: task.id })}>Done</button>
+                    <button /* @uxid examples/local-first/src/app/page::LocalFirstPage.button-5 */ onClick={() => tasks.delete(task.id)}>Delete</button>
                   </span>
                 </li>
               ))}
@@ -147,7 +148,7 @@ export default function LocalFirstPage() {
                   <span>{String(index + 1).padStart(2, "0")}</span>
                   <span className="task-title">{task.title}</span>
                   <span className="task-actions">
-                    <button onClick={() => tasks.update(task.id, { status: "open" })}>Reopen</button>
+                    <button /* @uxid examples/local-first/src/app/page::LocalFirstPage.button-6 */ onClick={() => tasks.update(task.id, { status: "open" })}>Reopen</button>
                   </span>
                 </li>
               ))}

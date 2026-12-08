@@ -5,6 +5,7 @@ export const metadata = {
   description: 'A compact integration surface for Farm framework features.',
 };
 
+// @uxid examples/basic/src/app/feature-lab/page::FeatureLabPage
 export default function FeatureLabPage() {
   return (
     <main className="mx-auto max-w-4xl space-y-8 px-6 py-12">

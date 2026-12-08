@@ -14,6 +14,7 @@ interface TypedPropsProps {
 }
 
 // Receives values JSON cannot hold, and checks each arrives as its own type.
+// @uxid examples/server-components/src/components/typed-props::TypedProps
 export function TypedProps(props: TypedPropsProps) {
   const [clicks, setClicks] = useState(0);
   const checks = [
@@ -30,7 +31,7 @@ export function TypedProps(props: TypedPropsProps) {
   return (
     <section>
       <p data-testid="typed">{checks.join(" | ")}</p>
-      <button type="button" onClick={() => setClicks(clicks + 1)}>{`Typed clicks: ${clicks}`}</button>
+      <button /* @uxid examples/server-components/src/components/typed-props::TypedProps.button */ type="button" onClick={() => setClicks(clicks + 1)}>{`Typed clicks: ${clicks}`}</button>
     </section>
   );
 }

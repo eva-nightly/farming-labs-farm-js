@@ -325,6 +325,7 @@ function required<T extends Element>(root: ParentNode, selector: string): T {
 }
 
 function template(): string {
+  // @uxid packages/farm-hints/src/overlay::template.prompt
   return `<div class="root">
     <button class="launcher" type="button" data-action="toggle" aria-label="Open Farm Hints">
       <span class="launcher-mark" aria-hidden="true"><i></i><i></i><i></i></span>

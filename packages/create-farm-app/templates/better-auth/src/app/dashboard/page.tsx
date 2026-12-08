@@ -23,6 +23,7 @@ type SessionState =
       };
     };
 
+// @uxid packages/create-farm-app/templates/better-auth/src/app/dashboard/page::DashboardPage
 export default function DashboardPage() {
   const [sessionState, setSessionState] = useState<SessionState>({ status: "loading" });
 

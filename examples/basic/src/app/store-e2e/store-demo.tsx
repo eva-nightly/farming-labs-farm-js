@@ -23,6 +23,7 @@ let themeRenders = 0;
 let sidebarRenders = 0;
 let pairRenders = 0;
 
+// @uxid examples/basic/src/app/store-e2e/store-demo::StoreDemo
 export default function StoreDemo() {
   const [hydrated, setHydrated] = useState(false);
 
@@ -37,7 +38,7 @@ export default function StoreDemo() {
       </p>
 
       <div className="flex flex-wrap gap-3">
-        <button
+        <button /* @uxid examples/basic/src/app/store-e2e/store-demo::StoreDemo.button */
           type="button"
           data-testid="toggle-sidebar"
           className="rounded-md bg-blue-600 px-4 py-2 font-medium text-white hover:bg-blue-700"
@@ -45,7 +46,7 @@ export default function StoreDemo() {
         >
           Toggle sidebar
         </button>
-        <button
+        <button /* @uxid examples/basic/src/app/store-e2e/store-demo::StoreDemo.button-2 */
           type="button"
           data-testid="toggle-theme"
           className="rounded-md bg-slate-900 px-4 py-2 font-medium text-white hover:bg-slate-700"
@@ -65,6 +66,7 @@ export default function StoreDemo() {
   );
 }
 
+// @uxid examples/basic/src/app/store-e2e/store-demo::WholeStoreCard
 function WholeStoreCard({ hydrated }: { hydrated: boolean }) {
   const state = demoStore.use();
   wholeRenders += 1;
@@ -82,6 +84,7 @@ function WholeStoreCard({ hydrated }: { hydrated: boolean }) {
   );
 }
 
+// @uxid examples/basic/src/app/store-e2e/store-demo::ThemeCard
 function ThemeCard({ hydrated }: { hydrated: boolean }) {
   const theme = demoStore.theme();
 
@@ -100,6 +103,7 @@ function ThemeCard({ hydrated }: { hydrated: boolean }) {
   );
 }
 
+// @uxid examples/basic/src/app/store-e2e/store-demo::SidebarCard
 function SidebarCard({ hydrated }: { hydrated: boolean }) {
   const sidebar = demoStore.sidebar();
   sidebarRenders += 1;
@@ -117,6 +121,7 @@ function SidebarCard({ hydrated }: { hydrated: boolean }) {
   );
 }
 
+// @uxid examples/basic/src/app/store-e2e/store-demo::PairCard
 function PairCard({ hydrated }: { hydrated: boolean }) {
   const pair = demoStore.use(["theme", "sidebar"]);
   pairRenders += 1;

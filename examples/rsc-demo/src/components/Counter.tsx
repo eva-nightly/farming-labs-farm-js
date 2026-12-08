@@ -6,6 +6,7 @@
 
 import React, { useState } from "react";
 
+// @uxid examples/rsc-demo/src/components/Counter::Counter
 export function Counter() {
   const [count, setCount] = useState(0);
 
@@ -19,7 +20,7 @@ export function Counter() {
         because it needs useState for interactivity.
       </p>
       <div className="flex items-center gap-4">
-        <button
+        <button /* @uxid examples/rsc-demo/src/components/Counter::Counter-3.button */
           onClick={() => setCount((c) => c - 1)}
           className="px-4 py-2 bg-red-600 hover:bg-red-500 rounded-lg font-semibold transition-colors"
         >
@@ -28,7 +29,7 @@ export function Counter() {
         <span className="text-4xl font-mono text-white min-w-[80px] text-center">
           {count}
         </span>
-        <button
+        <button /* @uxid examples/rsc-demo/src/components/Counter::Counter-3.button-2 */
           onClick={() => setCount((c) => c + 1)}
           className="px-4 py-2 bg-green-600 hover:bg-green-500 rounded-lg font-semibold transition-colors"
         >

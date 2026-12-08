@@ -6,6 +6,7 @@ let logicalBlockExecutions = 0;
 let ternaryBlockExecutions = 0;
 let conditionalRangeExecutions = 0;
 
+// @uxid examples/react-compiler/src/components/conditional-block-experiment::LogicalBlockPanel
 export function LogicalBlockPanel() {
   const [loading, setLoading] = useState(false);
   const [updates, setUpdates] = useState(0);
@@ -43,14 +44,14 @@ export function LogicalBlockPanel() {
         </div>
       </dl>
       <div className="button-row">
-        <button
+        <button /* @uxid examples/react-compiler/src/components/conditional-block-experiment::LogicalBlockPanel.button */
           data-action="toggle-logical"
           type="button"
           onClick={() => setLoading((value) => !value)}
         >
           {loading ? "Remove branch" : "Mount branch"}
         </button>
-        <button
+        <button /* @uxid examples/react-compiler/src/components/conditional-block-experiment::LogicalBlockPanel.button-2 */
           data-action="increment-logical"
           type="button"
           onClick={() => setUpdates((value) => value + 1)}
@@ -62,6 +63,7 @@ export function LogicalBlockPanel() {
   );
 }
 
+// @uxid examples/react-compiler/src/components/conditional-block-experiment::TernaryBlockPanel
 export function TernaryBlockPanel() {
   const [enabled, setEnabled] = useState(true);
 
@@ -101,7 +103,7 @@ export function TernaryBlockPanel() {
           </dd>
         </div>
       </dl>
-      <button
+      <button /* @uxid examples/react-compiler/src/components/conditional-block-experiment::TernaryBlockPanel.button */
         data-action="toggle-ternary"
         type="button"
         onClick={() => setEnabled((value) => !value)}
@@ -112,6 +114,7 @@ export function TernaryBlockPanel() {
   );
 }
 
+// @uxid examples/react-compiler/src/components/conditional-block-experiment::ConditionalRangePanel
 export function ConditionalRangePanel() {
   const [loading, setLoading] = useState(false);
   const [enabled, setEnabled] = useState(true);
@@ -168,14 +171,14 @@ export function ConditionalRangePanel() {
         </div>
       </dl>
       <footer className="button-row" data-static="range-footer">
-        <button
+        <button /* @uxid examples/react-compiler/src/components/conditional-block-experiment::ConditionalRangePanel.button */
           data-action="increment-ranges"
           type="button"
           onClick={() => setUpdates((value) => value + 1)}
         >
           Update bindings
         </button>
-        <button
+        <button /* @uxid examples/react-compiler/src/components/conditional-block-experiment::ConditionalRangePanel.button-2 */
           data-action="toggle-ranges"
           type="button"
           onClick={() => {
@@ -190,6 +193,7 @@ export function ConditionalRangePanel() {
   );
 }
 
+// @uxid examples/react-compiler/src/components/conditional-block-experiment::ConditionalBlockExperiment
 export function ConditionalBlockExperiment() {
   "use no compiler";
 

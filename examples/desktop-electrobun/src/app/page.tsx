@@ -1,5 +1,6 @@
 import { Notes } from "../components/notes";
 
+// @uxid examples/desktop-electrobun/src/app/page::HomePage
 export default function HomePage() {
   return (
     <main className="page">

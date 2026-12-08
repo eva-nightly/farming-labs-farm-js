@@ -40,6 +40,7 @@ const UL: CSSProperties = {
   flexDirection: "column",
 };
 
+// @uxid packages/farm-ui/src/List::Row
 function Row({ row }: { row: ListRow }) {
   const content = (
     <View direction="row" align="center" gap="md" paddingX="md" paddingY="sm">
@@ -57,7 +58,7 @@ function Row({ row }: { row: ListRow }) {
   );
   if (row.href != null || row.onPress != null) {
     return (
-      <Pressable href={row.href} onPress={row.onPress}>
+      <Pressable /* @uxid packages/farm-ui/src/List::Row-4.pressable */ href={row.href} onPress={row.onPress}>
         {content}
       </Pressable>
     );
@@ -69,6 +70,7 @@ function Row({ row }: { row: ListRow }) {
  * A list rendered from data and a row template, so the same call renders as
  * `<ul>` rows on the web and as a recycling native list on a native screen.
  */
+// @uxid packages/farm-ui/src/List::List
 export function List<T>({ items, row, keyExtractor, empty, className }: ListProps<T>) {
   if (items.length === 0 && empty != null) {
     return <View className={className}>{empty}</View>;

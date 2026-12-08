@@ -7,6 +7,7 @@ async function getQuote() {
   return { text: "Promises cross the wire", at: new Date("2026-10-31T00:00:00.000Z") };
 }
 
+// @uxid examples/server-components/src/app/promise/page::PromisePage
 export default function PromisePage() {
   return (
     <section>

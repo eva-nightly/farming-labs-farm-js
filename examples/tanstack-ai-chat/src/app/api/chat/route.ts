@@ -17,6 +17,7 @@ const getFarmFactServer = getFarmFact.server(async ({ topic }) => ({ topic, fact
 
 // A plain web-standard handler: TanStack AI reads the Request and returns a
 // streaming Response, which is exactly the shape of a Farm.js API route.
+// @uxid examples/tanstack-ai-chat/src/app/api/chat/route::POST
 export async function POST(request: Request) {
   const adapter = chatModel();
   if (!adapter) {
@@ -42,6 +43,7 @@ export async function POST(request: Request) {
   return toServerSentEventsResponse(stream, { abortController });
 }
 
+// @uxid examples/tanstack-ai-chat/src/app/api/chat/route::abortOn
 function abortOn(signal: AbortSignal): AbortController {
   const controller = new AbortController();
   signal.addEventListener("abort", () => controller.abort(signal.reason), { once: true });

@@ -155,6 +155,7 @@ function xcodebuildArgs(destination: string): string[] {
 
 /** The commands that build, install, and open the debug app on a booted simulator. */
 function runInstructions(context: MobileShellContext): string {
+  // @uxid packages/farm-mobile/src/ios/index::runInstructions.prompt
   return [
     "Boot a simulator (open -a Simulator), then:",
     `  cd ${shown(context, context.projectDir)} && xcodebuild ${xcodebuildArgs(
@@ -170,6 +171,7 @@ function runInstructions(context: MobileShellContext): string {
 /** What to install when this machine cannot build iOS apps, then how to run the app. */
 function setupInstructions(context: MobileShellContext): string {
   if (process.platform !== "darwin") {
+    // @uxid packages/farm-mobile/src/ios/index::setupInstructions.prompt
     return (
       `iOS apps build only on macOS with Xcode. Copy ${shown(context, context.projectDir)} to a Mac ` +
       `with Xcode and the iOS 16 or newer SDK and run:\n${runInstructions(context)}`
@@ -190,6 +192,7 @@ function setupInstructions(context: MobileShellContext): string {
  * The project is written; a device build needs only Xcode.
  */
 function runtimeInstructions(context: MobileShellContext): string {
+  // @uxid packages/farm-mobile/src/ios/index::runtimeInstructions.prompt
   return [
     "No iOS simulator runtime is installed, so the simulator app was not built. The Xcode " +
       `project is ready: open ${shown(context, path.join(context.projectDir, IOS_PROJECT))} ` +

@@ -9,6 +9,7 @@ type ProfileState =
   | { status: "error"; message: string }
   | { status: "ready"; user: { email?: string; name?: string; sub?: string; picture?: string } };
 
+// @uxid examples/auth0-integration/src/app/home-client::HomeClient
 export function HomeClient() {
   const [profile, setProfile] = useState<ProfileState>({ status: "loading" });
   const [loggingOut, setLoggingOut] = useState(false);
@@ -78,15 +79,15 @@ export function HomeClient() {
         <section className="card">
           <h2>Get Started</h2>
           <div className="link-grid">
-            <a className="nav-card" href="/auth/login?returnTo=/dashboard">
+            <a /* @uxid examples/auth0-integration/src/app/home-client::HomeClient.link */ className="nav-card" href="/auth/login?returnTo=/dashboard">
               <strong>Login</strong>
               <span>Start the hosted Auth0 sign-in flow and continue to the dashboard.</span>
             </a>
-            <a className="nav-card" href="/auth/signup?returnTo=/dashboard">
+            <a /* @uxid examples/auth0-integration/src/app/home-client::HomeClient.link-2 */ className="nav-card" href="/auth/signup?returnTo=/dashboard">
               <strong>Sign Up</strong>
               <span>Open the hosted Auth0 sign-up flow with the same callback wiring.</span>
             </a>
-            <a className="nav-card" href="/dashboard">
+            <a /* @uxid examples/auth0-integration/src/app/home-client::HomeClient.link-3 */ className="nav-card" href="/dashboard">
               <strong>Dashboard</strong>
               <span>Rendered on the server through the typed integration API.</span>
             </a>
@@ -113,10 +114,10 @@ export function HomeClient() {
                 </div>
               </div>
               <div className="action-row">
-                <a className="primary-link" href="/dashboard">
+                <a /* @uxid examples/auth0-integration/src/app/home-client::HomeClient.link-4 */ className="primary-link" href="/dashboard">
                   Open Dashboard
                 </a>
-                <button className="ghost-button" onClick={() => void handleLogout()} type="button">
+                <button /* @uxid examples/auth0-integration/src/app/home-client::HomeClient.button */ className="ghost-button" onClick={() => void handleLogout()} type="button">
                   {loggingOut ? "Logging out..." : "Logout with apiClient"}
                 </button>
               </div>

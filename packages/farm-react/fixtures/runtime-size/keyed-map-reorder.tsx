@@ -7,6 +7,7 @@ interface Row {
   rank: number;
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-map-reorder::MapReorderTable
 export function MapReorderTable() {
   const [rows, setRows] = useState<Row[]>([
     { id: 1, label: "Alpha", rank: 1 },
@@ -14,7 +15,7 @@ export function MapReorderTable() {
   ]);
   return (
     <main>
-      <button
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-map-reorder::MapReorderTable.button */
         onClick={() =>
           setRows((current) =>
             current

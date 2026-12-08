@@ -3,6 +3,7 @@
 import { useState } from "preact/hooks";
 import { apiClient } from "./api";
 
+// @uxid examples/preact-renderer/src/features/greeting/greeting-panel::GreetingPanel
 export function GreetingPanel() {
   const [message, setMessage] = useState("Ready for a typed server call.");
   const [detail, setDetail] = useState("createServerFn is waiting on the server");
@@ -40,7 +41,7 @@ export function GreetingPanel() {
       </div>
       <div className="demo-row">
         <span>02</span>
-        <button
+        <button /* @uxid examples/preact-renderer/src/features/greeting/greeting-panel::GreetingPanel.button */
           type="button"
           className={failed ? "failed" : undefined}
           onClick={callServer}

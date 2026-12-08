@@ -6,13 +6,14 @@ interface Row {
   label: string;
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-prepend::PrependTable
 export function PrependTable() {
   const [rows, setRows] = useState<Row[]>(
     Array.from({ length: 1_000 }, (_, id) => ({ id, label: `Row ${id}` })),
   );
   return (
     <main>
-      <button
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-prepend::PrependTable.button */
         onClick={() =>
           setRows((current) => [{ id: current.length, label: `Row ${current.length}` }, ...current])
         }

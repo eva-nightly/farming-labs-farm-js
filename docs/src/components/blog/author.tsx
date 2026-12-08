@@ -2,10 +2,11 @@ import type { BlogPost } from "../../lib/blog";
 import { launchPost } from "../../lib/blog";
 
 /** A post's byline. Defaults to the launch post for callers that predate the collection. */
+// @uxid docs/src/components/blog/author::BlogAuthor
 export function BlogAuthor({ post = launchPost }: { post?: BlogPost }) {
   return (
     <span className="blog-author">
-      <a className="blog-author-profile" href={post.authorUrl} aria-label={`${post.author} on X`}>
+      <a /* @uxid docs/src/components/blog/author::BlogAuthor.link */ className="blog-author-profile" href={post.authorUrl} aria-label={`${post.author} on X`}>
         <img
           className="blog-author-avatar"
           src={post.authorAvatar}
@@ -19,7 +20,7 @@ export function BlogAuthor({ post = launchPost }: { post?: BlogPost }) {
       <span>
         <span className="blog-author-name">{post.author}</span>
         <small>
-          <a href={post.organizationUrl}>{post.organization}</a>
+          <a /* @uxid docs/src/components/blog/author::BlogAuthor.link-2 */ href={post.organizationUrl}>{post.organization}</a>
         </small>
       </span>
     </span>

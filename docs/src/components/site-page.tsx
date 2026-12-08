@@ -10,6 +10,7 @@ import "../app/design/design.css";
  * heading here replaces the markdown's own title on the rendered page, as on /design, and the
  * main element keeps /design's id so its skip link and focus styles apply unchanged.
  */
+// @uxid docs/src/components/site-page::SiteProsePage
 export function SiteProsePage({
   children,
   index,
@@ -23,7 +24,7 @@ export function SiteProsePage({
 }) {
   return (
     <div className="farm-home farm-design min-h-screen overflow-x-clip bg-black font-sans text-white">
-      <a className="design-skip-link" href="#design-content">
+      <a /* @uxid docs/src/components/site-page::SiteProsePage.link */ className="design-skip-link" href="#design-content">
         Skip to content
       </a>
       <AnnouncementBar />
@@ -31,7 +32,7 @@ export function SiteProsePage({
         <div aria-hidden className="farm-page-rail" />
         <div className="farm-page-content min-w-0">
           <SiteHeader />
-          <main id="design-content" tabIndex={-1} className="design-main farm-full-rule">
+          <main /* @uxid docs/src/components/site-page::SiteProsePage.main */ id="design-content" tabIndex={-1} className="design-main farm-full-rule">
             <header className="design-hero">
               <div className="text-white/42">
                 <IndexedLabel index={index} label={label} />

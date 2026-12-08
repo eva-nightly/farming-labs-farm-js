@@ -7,6 +7,7 @@ export async function generateMetadata({ params }: PageProps) {
   };
 }
 
+// @uxid examples/basic/src/app/feature-lab/metadata/[id]/page::MetadataProductPage
 export default function MetadataProductPage({ params }: PageProps) {
   return <h1 data-testid="metadata-product">Metadata product {params.id}</h1>;
 }

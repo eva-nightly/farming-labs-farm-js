@@ -10,6 +10,7 @@ interface LoadingBoundaryProps {
   params?: Record<string, string>;
 }
 
+// @uxid examples/basic/src/app/loading::LoadingBoundary
 export default function LoadingBoundary({ path }: LoadingBoundaryProps) {
   return (
     <div

@@ -10,6 +10,7 @@ import { productQuery, updateProduct } from "../actions/server-query";
 
 const input = { id: "123" } as const;
 
+// @uxid examples/rsc-demo/src/components/ServerQueryDemo::ProductResult
 function ProductResult({ testId }: { testId: string }) {
   const query = useServerQuery(productQuery, input);
 
@@ -24,6 +25,7 @@ function ProductResult({ testId }: { testId: string }) {
   );
 }
 
+// @uxid examples/rsc-demo/src/components/ServerQueryDemo::ServerQueryDemo
 export function ServerQueryDemo() {
   const [showConsumers, setShowConsumers] = useState(false);
   const [prefetchStatus, setPrefetchStatus] = useState("idle");
@@ -36,7 +38,7 @@ export function ServerQueryDemo() {
       </h2>
 
       <div className="flex flex-wrap gap-3">
-        <button
+        <button /* @uxid examples/rsc-demo/src/components/ServerQueryDemo::ServerQueryDemo.button */
           type="button"
           data-testid="prefetch-product-query"
           onClick={async () => {
@@ -49,7 +51,7 @@ export function ServerQueryDemo() {
           Prefetch product
         </button>
 
-        <button
+        <button /* @uxid examples/rsc-demo/src/components/ServerQueryDemo::ServerQueryDemo.button-2 */
           type="button"
           data-testid="show-product-consumers"
           onClick={() => setShowConsumers(true)}
@@ -58,7 +60,7 @@ export function ServerQueryDemo() {
           Show consumers
         </button>
 
-        <button
+        <button /* @uxid examples/rsc-demo/src/components/ServerQueryDemo::ServerQueryDemo.button-3 */
           type="button"
           data-testid="update-product-query"
           onClick={() => update.submit(input)}

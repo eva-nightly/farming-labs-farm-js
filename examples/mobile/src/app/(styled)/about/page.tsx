@@ -1,5 +1,6 @@
 export const ssg = true;
 
+// @uxid examples/mobile/src/app/(styled)/about/page::AboutPage
 export default function AboutPage() {
   return (
     <>

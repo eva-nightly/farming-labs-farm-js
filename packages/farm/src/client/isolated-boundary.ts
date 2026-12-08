@@ -475,6 +475,7 @@ export function createFarmIsolatedHydrationRuntime(options: FarmIsolatedHydratio
     });
   };
 
+  // @uxid packages/farm/src/client/isolated-boundary::FarmIsolatedRootErrorBoundary
   class FarmIsolatedRootErrorBoundary extends options.ReactRuntime.Component<
     { children?: React.ReactNode; onError(error: unknown): void },
     { failed: boolean }

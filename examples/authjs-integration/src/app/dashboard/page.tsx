@@ -8,6 +8,7 @@ type SessionState =
   | { status: "unauthorized" }
   | { status: "ready"; user: { email: string; name: string } };
 
+// @uxid examples/authjs-integration/src/app/dashboard/page::DashboardPage
 export default function DashboardPage() {
   const [session, setSession] = useState<SessionState>({ status: "loading" });
 
@@ -47,7 +48,7 @@ export default function DashboardPage() {
         {session.status === "unauthorized" ? (
           <>
             <p>You need to sign in before accessing the dashboard.</p>
-            <a className="primary-link" href="/sign-in">
+            <a /* @uxid examples/authjs-integration/src/app/dashboard/page::DashboardPage-3.link */ className="primary-link" href="/sign-in">
               Go to Sign In
             </a>
           </>
@@ -58,7 +59,7 @@ export default function DashboardPage() {
               Signed in as <strong>{session.user.name}</strong> ({session.user.email})
             </p>
             <div className="action-row">
-              <button className="primary-button" onClick={logout} type="button">
+              <button /* @uxid examples/authjs-integration/src/app/dashboard/page::DashboardPage-3.button */ className="primary-button" onClick={logout} type="button">
                 Logout
               </button>
             </div>

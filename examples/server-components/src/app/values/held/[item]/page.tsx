@@ -5,6 +5,7 @@ const entries = Array.from({ length: 40 }, (_, index) => `Waiting entry ${index}
 
 // Pages that pass the same list to an island that waits for a click, so a navigation between them
 // can run before islx loads.
+// @uxid examples/server-components/src/app/values/held/[item]/page::ValuesHeldPage
 export default async function ValuesHeldPage({
   params,
 }: {
@@ -15,7 +16,7 @@ export default async function ValuesHeldPage({
     <section>
       <h1>{`Held ${item}`}</h1>
       <WaitList entries={entries} />
-      <Link href={item === "a" ? "/values/held/b" : "/values/held/a"} data-next>
+      <Link /* @uxid examples/server-components/src/app/values/held/[item]/page::ValuesHeldPage.link */ href={item === "a" ? "/values/held/b" : "/values/held/a"} data-next>
         Next held
       </Link>
     </section>

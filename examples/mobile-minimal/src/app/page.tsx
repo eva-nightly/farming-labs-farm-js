@@ -7,6 +7,7 @@ import { trails } from "./trails";
 // page unportable, the build fails and names the exact blocker instead of quietly going web.
 export const mobile = { native: true } satisfies FarmMobilePageConfig;
 
+// @uxid examples/mobile-minimal/src/app/page::TrailsPage
 export default function TrailsPage() {
   return (
     <View padding="md" gap="sm">

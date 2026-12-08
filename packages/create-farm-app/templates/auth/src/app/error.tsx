@@ -2,6 +2,7 @@
 
 import type { ErrorProps } from "@farm.js/core";
 
+// @uxid packages/create-farm-app/templates/auth/src/app/error::ErrorBoundary
 export default function ErrorBoundary({ error, reset }: ErrorProps) {
   const message = error instanceof Error ? error.message : "An unexpected error occurred.";
 
@@ -12,10 +13,10 @@ export default function ErrorBoundary({ error, reset }: ErrorProps) {
         <h1>That route did not finish loading.</h1>
         <p>{message}</p>
         <div className="hero-actions">
-          <button className="button button-primary" onClick={reset} type="button">
+          <button /* @uxid packages/create-farm-app/templates/auth/src/app/error::ErrorBoundary-2.button */ className="button button-primary" onClick={reset} type="button">
             Try again
           </button>
-          <a className="button button-secondary" href="/">
+          <a /* @uxid packages/create-farm-app/templates/auth/src/app/error::ErrorBoundary-2.link */ className="button button-secondary" href="/">
             Return home
           </a>
         </div>

@@ -3,6 +3,7 @@ import { createContext, useContext, useState, type ReactNode } from "react";
 
 const Cart = createContext<{ items: string[]; add(id: string): void } | null>(null);
 
+// @uxid benchmarks/server-components-payload/app/src/components/cart::CartProvider
 export function CartProvider({ children }: { children: ReactNode }) {
   const [items, setItems] = useState<string[]>([]);
   return (
@@ -18,6 +19,7 @@ export function useCart() {
   return cart;
 }
 
+// @uxid benchmarks/server-components-payload/app/src/components/cart::CartBadge
 export function CartBadge() {
   return <p data-cart>{`Cart: ${useCart().items.length}`}</p>;
 }

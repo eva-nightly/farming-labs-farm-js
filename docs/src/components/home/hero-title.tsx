@@ -24,6 +24,7 @@ type HeroTitleProps = {
  * into a tag that links to that page and clicks it; then it all unwinds.
  * Hovering the word or the tag, or focusing the link, holds it connected.
  */
+// @uxid docs/src/components/home/hero-title::HeroTitle
 export function HeroTitle({
   className,
   lead,
@@ -47,7 +48,7 @@ export function HeroTitle({
           {after ? ` ${after}` : null}
         </span>
       </h1>
-      <a aria-label={linkLabel} className="farm-hero-tag" href={href}>
+      <a /* @uxid docs/src/components/home/hero-title::HeroTitle.link */ aria-label={linkLabel} className="farm-hero-tag" href={href}>
         {tag}
       </a>
       <SelectionWire

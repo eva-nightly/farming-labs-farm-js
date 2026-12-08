@@ -10,6 +10,7 @@ interface PrimitivePropPanelProps {
   step: number;
 }
 
+// @uxid examples/react-compiler/src/components/primitive-prop-experiment::PrimitivePropPanel
 export function PrimitivePropPanel({ active, label, step }: PrimitivePropPanelProps) {
   const [count, setCount] = useState(0);
 
@@ -45,7 +46,7 @@ export function PrimitivePropPanel({ active, label, step }: PrimitivePropPanelPr
       <div className="binding-preview" data-slot="status">
         {active ? <strong>{label} is active</strong> : <span>{label} is idle</span>}
       </div>
-      <button
+      <button /* @uxid examples/react-compiler/src/components/primitive-prop-experiment::PrimitivePropPanel.button */
         data-action="local-prop-step"
         onClick={() => setCount((value) => value + step)}
         type="button"
@@ -56,6 +57,7 @@ export function PrimitivePropPanel({ active, label, step }: PrimitivePropPanelPr
   );
 }
 
+// @uxid examples/react-compiler/src/components/primitive-prop-experiment::PrimitivePropExperiment
 export function PrimitivePropExperiment() {
   "use no compiler";
 
@@ -78,7 +80,7 @@ export function PrimitivePropExperiment() {
         <div className="primitive-prop-shell">
           <div className="primitive-prop-toolbar">
             <span>Parent source / version {version}</span>
-            <button
+            <button /* @uxid examples/react-compiler/src/components/primitive-prop-experiment::PrimitivePropExperiment.button */
               data-action="update-primitive-props"
               onClick={() => setVersion((value) => value + 1)}
               type="button"

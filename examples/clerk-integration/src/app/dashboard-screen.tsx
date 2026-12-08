@@ -2,6 +2,7 @@
 
 import { UserButton, useAuth, useClerk, useUser } from "@clerk/react";
 
+// @uxid examples/clerk-integration/src/app/dashboard-screen::DashboardScreen
 export function DashboardScreen() {
   const { isLoaded, userId } = useAuth();
   const clerk = useClerk();
@@ -15,7 +16,7 @@ export function DashboardScreen() {
         {isLoaded && !userId ? (
           <>
             <p>You need to sign in before accessing the dashboard.</p>
-            <a className="primary-link" href="/sign-in">
+            <a /* @uxid examples/clerk-integration/src/app/dashboard-screen::DashboardScreen.link */ className="primary-link" href="/sign-in">
               Go to Sign In
             </a>
           </>
@@ -31,7 +32,7 @@ export function DashboardScreen() {
               <strong>{user?.primaryEmailAddress?.emailAddress ?? "unknown@example.com"}</strong>
             </p>
             <div className="action-row">
-              <button
+              <button /* @uxid examples/clerk-integration/src/app/dashboard-screen::DashboardScreen.button */
                 className="primary-button"
                 onClick={() => void clerk.signOut({ redirectUrl: "/" })}
                 type="button"

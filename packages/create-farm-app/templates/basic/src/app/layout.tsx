@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   },
 };
 
+// @uxid packages/create-farm-app/templates/basic/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return (
     <html lang="en">

@@ -18,6 +18,7 @@ type Bar = {
   farm: boolean;
 };
 
+// @uxid docs/src/components/home/runtime-section::FigureCaption
 function FigureCaption({ children }: { children: string }) {
   return (
     <figcaption className="font-mono text-[10px] uppercase tracking-normal text-white/42">
@@ -27,6 +28,7 @@ function FigureCaption({ children }: { children: string }) {
 }
 
 /** One measured value: its label, a bar to scale against `max`, and the number itself. */
+// @uxid docs/src/components/home/runtime-section::BarRow
 function BarRow({ bar, max }: { bar: Bar; max: number }) {
   return (
     <li className="grid grid-cols-[6.75rem_minmax(0,1fr)_3.75rem] items-center gap-3 sm:grid-cols-[7.5rem_minmax(0,1fr)_4rem]">
@@ -59,6 +61,7 @@ function BarRow({ bar, max }: { bar: Bar; max: number }) {
   );
 }
 
+// @uxid docs/src/components/home/runtime-section::BarGroup
 function BarGroup({ caption, bars }: { caption: string; bars: readonly Bar[] }) {
   const max = Math.max(...bars.map((bar) => bar.value));
   return (
@@ -73,6 +76,7 @@ function BarGroup({ caption, bars }: { caption: string; bars: readonly Bar[] }) 
   );
 }
 
+// @uxid docs/src/components/home/runtime-section::CompilerFigure
 function CompilerFigure() {
   return (
     <div className="mt-4 flex flex-col justify-center gap-7 py-4 sm:min-h-72">
@@ -106,6 +110,7 @@ function CompilerFigure() {
   );
 }
 
+// @uxid docs/src/components/home/runtime-section::IslandsFigure
 function IslandsFigure() {
   const max = Math.max(...islandsBenchmark.mainThreadMs.map((row) => row.rsc));
   return (
@@ -149,11 +154,12 @@ function IslandsFigure() {
   );
 }
 
+// @uxid docs/src/components/home/runtime-section::SourceLinks
 function SourceLinks({ links }: { links: readonly { href: string; label: string }[] }) {
   return (
     <span className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
       {links.map((link) => (
-        <a
+        <a /* @uxid docs/src/components/home/runtime-section::SourceLinks.link */
           key={link.href}
           className="inline-flex min-h-11 items-center gap-1 font-mono text-[11px] uppercase tracking-normal text-white/62 underline decoration-white/24 underline-offset-4 transition-colors duration-150 hover:text-white hover:decoration-white/60 focus-visible:text-white sm:min-h-0"
           href={link.href}
@@ -167,6 +173,7 @@ function SourceLinks({ links }: { links: readonly { href: string; label: string 
   );
 }
 
+// @uxid docs/src/components/home/runtime-section::RuntimeBenchmarkSection
 export function RuntimeBenchmarkSection() {
   return (
     <section

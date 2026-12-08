@@ -5,6 +5,7 @@ import { authClient } from "../../lib/auth-client";
 
 type SessionData = NonNullable<Awaited<ReturnType<typeof authClient.getSession>>["data"]>;
 
+// @uxid packages/create-farm-app/templates/_integrations/better-auth/solid/src/app/dashboard/page::DashboardPage
 export default function DashboardPage() {
   const [session, setSession] = createSignal<SessionData | null>(null);
   const [pending, setPending] = createSignal(true);
@@ -54,7 +55,7 @@ export default function DashboardPage() {
               <p>{current().user.email}</p>
             </div>
             <div class="sign-out-control">
-              <button class="button button-secondary" disabled={pending()} onClick={signOut}>
+              <button /* @uxid packages/create-farm-app/templates/_integrations/better-auth/solid/src/app/dashboard/page::DashboardPage-16.button */ class="button button-secondary" disabled={pending()} onClick={signOut}>
                 {pending() ? "Signing out…" : "Sign out"}
               </button>
               {error() ? <span class="inline-error">{error()}</span> : null}

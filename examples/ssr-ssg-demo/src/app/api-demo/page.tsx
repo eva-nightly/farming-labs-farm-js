@@ -7,6 +7,7 @@ export const metadata = {
   description: "Demonstrating API routes with typed endpoints",
 };
 
+// @uxid examples/ssr-ssg-demo/src/app/api-demo/page::ApiDemoPage
 export default function ApiDemoPage() {
   const [helloResult, setHelloResult] = useState<any>(null);
   const [usersResult, setUsersResult] = useState<any>(null);
@@ -75,14 +76,14 @@ export default function ApiDemoPage() {
       <div className="bg-white rounded-lg shadow-md p-6">
         <h2 className="text-xl font-bold text-gray-900 mb-4">GET /api/hello</h2>
         <div className="flex gap-4 mb-4">
-          <button
+          <button /* @uxid examples/ssr-ssg-demo/src/app/api-demo/page::ApiDemoPage.button */
             onClick={() => fetchHello()}
             disabled={loading === "hello"}
             className="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700 disabled:opacity-50"
           >
             {loading === "hello" ? "Loading..." : "Call without name"}
           </button>
-          <button
+          <button /* @uxid examples/ssr-ssg-demo/src/app/api-demo/page::ApiDemoPage.button-2 */
             onClick={() => fetchHello("Farm.js User")}
             disabled={loading === "hello"}
             className="px-4 py-2 bg-green-600 text-white rounded hover:bg-green-700 disabled:opacity-50"
@@ -101,14 +102,14 @@ export default function ApiDemoPage() {
       <div className="bg-white rounded-lg shadow-md p-6">
         <h2 className="text-xl font-bold text-gray-900 mb-4">GET /api/users</h2>
         <div className="flex gap-4 mb-4">
-          <button
+          <button /* @uxid examples/ssr-ssg-demo/src/app/api-demo/page::ApiDemoPage.button-3 */
             onClick={() => fetchUsers()}
             disabled={loading === "users"}
             className="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700 disabled:opacity-50"
           >
             {loading === "users" ? "Loading..." : "Get all users"}
           </button>
-          <button
+          <button /* @uxid examples/ssr-ssg-demo/src/app/api-demo/page::ApiDemoPage.button-4 */
             onClick={() => fetchUsers("admin")}
             disabled={loading === "users"}
             className="px-4 py-2 bg-orange-600 text-white rounded hover:bg-orange-700 disabled:opacity-50"
@@ -126,7 +127,7 @@ export default function ApiDemoPage() {
       {/* POST API */}
       <div className="bg-white rounded-lg shadow-md p-6">
         <h2 className="text-xl font-bold text-gray-900 mb-4">POST /api/hello</h2>
-        <button
+        <button /* @uxid examples/ssr-ssg-demo/src/app/api-demo/page::ApiDemoPage.button-5 */
           onClick={createUser}
           disabled={loading === "post"}
           className="px-4 py-2 bg-indigo-600 text-white rounded hover:bg-indigo-700 disabled:opacity-50 mb-4"

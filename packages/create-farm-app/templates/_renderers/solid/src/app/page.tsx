@@ -4,6 +4,7 @@ import { createSignal } from "solid-js";
 import { ResourceLinks } from "../components/resource-links";
 import { apiClient } from "../lib/api";
 
+// @uxid packages/create-farm-app/templates/_renderers/solid/src/app/page::HomePage
 export default function HomePage() {
   const [message, setMessage] = createSignal("Call a typed server function");
   const [pending, setPending] = createSignal(false);
@@ -47,7 +48,7 @@ export default function HomePage() {
             </div>
             <div class="command-row">
               <span>02</span>
-              <button type="button" class="server-call" onClick={callServer} disabled={pending()}>
+              <button /* @uxid packages/create-farm-app/templates/_renderers/solid/src/app/page::HomePage-27.button */ type="button" class="server-call" onClick={callServer} disabled={pending()}>
                 {pending() ? "Calling…" : message()}
               </button>
             </div>

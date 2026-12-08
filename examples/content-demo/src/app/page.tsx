@@ -2,6 +2,7 @@ import { getCollection } from "@farm.js/content/server";
 
 export const dynamic = "force-static";
 
+// @uxid examples/content-demo/src/app/page::HomePage
 export default async function HomePage() {
   const posts = [...(await getCollection("posts"))].sort(
     (left, right) => right.data.publishedAt.getTime() - left.data.publishedAt.getTime(),
@@ -20,7 +21,7 @@ export default async function HomePage() {
       </section>
 
       {lead ? (
-        <a className="lead-story" href={`/posts/${lead.id}`}>
+        <a /* @uxid examples/content-demo/src/app/page::HomePage-4.link */ className="lead-story" href={`/posts/${lead.id}`}>
           <div>
             <span className="story-number">01</span>
             <p className="story-meta">{formatDate(lead.data.publishedAt)} · {lead.data.readingMinutes} min</p>
@@ -33,7 +34,7 @@ export default async function HomePage() {
 
       <section className="story-grid" aria-label="More field notes">
         {rest.map((entry, index) => (
-          <a className="story-card" href={`/posts/${entry.id}`} key={entry.id}>
+          <a /* @uxid examples/content-demo/src/app/page::HomePage-4.link-2 */ className="story-card" href={`/posts/${entry.id}`} key={entry.id}>
             <span className="story-number">{String(index + 2).padStart(2, "0")}</span>
             <p className="story-meta">{formatDate(entry.data.publishedAt)} · {entry.data.readingMinutes} min</p>
             <h2>{entry.data.title}</h2>

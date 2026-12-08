@@ -6,11 +6,12 @@ export const metadata: Metadata = {
   description: "Typed local content collections with Farm.js",
 };
 
+// @uxid examples/content-demo/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return (
     <div className="site-shell">
       <header className="site-header">
-        <a className="brand" href="/" aria-label="Field Notes home">
+        <a /* @uxid examples/content-demo/src/app/layout::RootLayout-9.link */ className="brand" href="/" aria-label="Field Notes home">
           <span aria-hidden="true">F/</span> Field Notes
         </a>
         <span className="edition">Issue 01 · 2026</span>

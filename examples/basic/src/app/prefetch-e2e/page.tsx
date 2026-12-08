@@ -2,6 +2,7 @@
 
 import PrefetchLab from "./prefetch-lab";
 
+// @uxid examples/basic/src/app/prefetch-e2e/page::PrefetchE2EPage
 export default function PrefetchE2EPage() {
   return (
     <main className="mx-auto max-w-4xl space-y-6 px-4 py-8">

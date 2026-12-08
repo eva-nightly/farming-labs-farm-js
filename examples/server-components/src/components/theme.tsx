@@ -6,6 +6,7 @@ const ThemeContext = createContext<{ theme: string; toggle: () => void }>({
   toggle: () => {},
 });
 
+// @uxid examples/server-components/src/components/theme::ThemeProvider
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useState("light");
   return (
@@ -15,6 +16,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   );
 }
 
+// @uxid examples/server-components/src/components/theme::ThemeLabel
 export function ThemeLabel() {
   return <p data-testid="theme-label">{`Theme: ${useTheme()}`}</p>;
 }
@@ -23,10 +25,11 @@ export function useTheme(): string {
   return useContext(ThemeContext).theme;
 }
 
+// @uxid examples/server-components/src/components/theme::ThemeToggle
 export function ThemeToggle() {
   const { toggle } = useContext(ThemeContext);
   return (
-    <button type="button" onClick={toggle}>
+    <button /* @uxid examples/server-components/src/components/theme::ThemeToggle-2.button */ type="button" onClick={toggle}>
       Toggle theme
     </button>
   );

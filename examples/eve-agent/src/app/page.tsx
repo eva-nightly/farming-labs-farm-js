@@ -3,6 +3,7 @@
 import { useEveAgent } from "eve/react";
 import { type FormEvent, useState } from "react";
 
+// @uxid examples/eve-agent/src/app/page::Page
 export default function Page() {
   const agent = useEveAgent();
   const [message, setMessage] = useState("");
@@ -51,10 +52,10 @@ export default function Page() {
 
       {agent.error ? <p className="error">{agent.error.message}</p> : null}
 
-      <form className="composer" onSubmit={submit}>
-        <label htmlFor="agent-message">Message</label>
+      <form /* @uxid examples/eve-agent/src/app/page::Page-9.form */ className="composer" onSubmit={submit}>
+        <label /* @uxid examples/eve-agent/src/app/page::Page-9.label */ htmlFor="agent-message">Message</label>
         <div className="composer-row">
-          <input
+          <input /* @uxid examples/eve-agent/src/app/page::Page-9.input */
             id="agent-message"
             value={message}
             onChange={(event) => setMessage(event.target.value)}
@@ -62,11 +63,11 @@ export default function Page() {
             disabled={isBusy}
           />
           {isBusy ? (
-            <button type="button" onClick={agent.stop}>
+            <button /* @uxid examples/eve-agent/src/app/page::Page-9.button */ type="button" onClick={agent.stop}>
               Stop
             </button>
           ) : (
-            <button type="submit" disabled={!message.trim()}>
+            <button /* @uxid examples/eve-agent/src/app/page::Page-9.button-2 */ type="submit" disabled={!message.trim()}>
               Send
             </button>
           )}

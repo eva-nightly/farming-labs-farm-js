@@ -11,6 +11,7 @@ interface CommonSyntaxCounterProps {
   onCommit(value: number): void;
 }
 
+// @uxid examples/react-compiler/src/components/common-syntax-experiment::CommonSyntaxCounter
 export function CommonSyntaxCounter({
   initial = 2,
   label: title,
@@ -56,7 +57,7 @@ export function CommonSyntaxCounter({
           </dd>
         </div>
       </dl>
-      <button
+      <button /* @uxid examples/react-compiler/src/components/common-syntax-experiment::CommonSyntaxCounter.button */
         aria-pressed={active}
         data-action="commit"
         type="button"
@@ -72,6 +73,7 @@ interface ControlledSyntaxProps {
   label?: string;
 }
 
+// @uxid examples/react-compiler/src/components/common-syntax-experiment::ControlledSyntax
 export function ControlledSyntax({
   label: fieldLabel = "Display name",
 }: ControlledSyntaxProps) {
@@ -91,9 +93,9 @@ export function ControlledSyntax({
           <p>A typed handler keeps value, text, and selection coherent.</p>
         </div>
       </header>
-      <label className="binding-preview">
+      <label /* @uxid examples/react-compiler/src/components/common-syntax-experiment::ControlledSyntax.label */ className="binding-preview">
         {fieldLabel}
-        <input data-input="controlled" value={value} onInput={update} />
+        <input /* @uxid examples/react-compiler/src/components/common-syntax-experiment::ControlledSyntax.input */ data-input="controlled" value={value} onInput={update} />
       </label>
       <dl className="compact-metrics" aria-live="polite">
         <div>
@@ -115,6 +117,7 @@ export function ControlledSyntax({
   );
 }
 
+// @uxid examples/react-compiler/src/components/common-syntax-experiment::CommonSyntaxExperiment
 export function CommonSyntaxExperiment() {
   "use no compiler";
 
@@ -134,7 +137,7 @@ export function CommonSyntaxExperiment() {
       </div>
       <p data-metric="parent-commit">Last parent commit: {committed}</p>
       <div className="edge-grid edge-grid--paired">
-        <CommonSyntaxCounter
+        <CommonSyntaxCounter /* @uxid examples/react-compiler/src/components/common-syntax-experiment::CommonSyntaxExperiment.commonsyntaxcounter */
           label={label}
           onCommit={(value) => {
             setCommitted(value);

@@ -15,6 +15,7 @@ export const metadata = {
 
 const art = POST_ART[polyrouteBetaPost.href];
 
+// @uxid docs/src/app/blog/rust-and-go-routes/layout::PolyrouteBetaLayout
 export default function PolyrouteBetaLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

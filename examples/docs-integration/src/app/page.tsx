@@ -1,5 +1,6 @@
 import { Link } from '@farm.js/core';
 
+// @uxid examples/docs-integration/src/app/page::Page
 export default function Page() {
   return (
     <main style={{ fontFamily: 'system-ui, sans-serif', padding: 48, maxWidth: 840 }}>
@@ -15,40 +16,40 @@ export default function Page() {
       </p>
       <ul>
         <li>
-          <Link href="/docs">Docs home</Link>
+          <Link /* @uxid examples/docs-integration/src/app/page::Page-7.link */ href="/docs">Docs home</Link>
         </li>
         <li>
-          <Link href="/docs/getting-started">Getting started</Link>
+          <Link /* @uxid examples/docs-integration/src/app/page::Page-7.link-2 */ href="/docs/getting-started">Getting started</Link>
         </li>
         <li>
-          <Link href="/docs/server-wrapper">Automatic API route</Link>
+          <Link /* @uxid examples/docs-integration/src/app/page::Page-7.link-3 */ href="/docs/server-wrapper">Automatic API route</Link>
         </li>
         <li>
-          <a href="/docs/getting-started.md">Markdown output</a>
+          <a /* @uxid examples/docs-integration/src/app/page::Page-7.link-4 */ href="/docs/getting-started.md">Markdown output</a>
         </li>
         <li>
-          <a href="/api/docs/getting-started.md">API markdown by path</a>
+          <a /* @uxid examples/docs-integration/src/app/page::Page-7.link-5 */ href="/api/docs/getting-started.md">API markdown by path</a>
         </li>
         <li>
-          <a href="/api/docs?format=config">Docs API config</a>
+          <a /* @uxid examples/docs-integration/src/app/page::Page-7.link-6 */ href="/api/docs?format=config">Docs API config</a>
         </li>
         <li>
-          <a href="/api/docs?format=markdown&path=getting-started">Docs API markdown</a>
+          <a /* @uxid examples/docs-integration/src/app/page::Page-7.link-7 */ href="/api/docs?format=markdown&path=getting-started">Docs API markdown</a>
         </li>
         <li>
-          <a href="/api/docs?query=api">Docs API search</a>
+          <a /* @uxid examples/docs-integration/src/app/page::Page-7.link-8 */ href="/api/docs?query=api">Docs API search</a>
         </li>
         <li>
-          <a href="/api/docs?format=llms">LLM summary</a>
+          <a /* @uxid examples/docs-integration/src/app/page::Page-7.link-9 */ href="/api/docs?format=llms">LLM summary</a>
         </li>
         <li>
-          <a href="/api/docs?format=sitemap-xml">Sitemap XML</a>
+          <a /* @uxid examples/docs-integration/src/app/page::Page-7.link-10 */ href="/api/docs?format=sitemap-xml">Sitemap XML</a>
         </li>
         <li>
-          <a href="/api/docs?format=skill">Skill markdown</a>
+          <a /* @uxid examples/docs-integration/src/app/page::Page-7.link-11 */ href="/api/docs?format=skill">Skill markdown</a>
         </li>
         <li>
-          <a href="/api/docs/agent/spec">Agent spec</a>
+          <a /* @uxid examples/docs-integration/src/app/page::Page-7.link-12 */ href="/api/docs/agent/spec">Agent spec</a>
         </li>
       </ul>
     </main>

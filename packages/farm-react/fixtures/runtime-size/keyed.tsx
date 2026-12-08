@@ -6,6 +6,7 @@ interface Row {
   label: string;
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed::KeyedTable
 export function KeyedTable() {
   const [rows, setRows] = useState<Row[]>(
     Array.from({ length: 1_000 }, (_, id) => ({ id, label: `Row ${id}` })),
@@ -15,10 +16,10 @@ export function KeyedTable() {
   const [queueById, setQueueById] = useState(() => new Map<number, string>());
   return (
     <main>
-      <button onClick={() => setRows((value) => [...value].reverse())}>Reverse</button>
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed::KeyedTable-2.button */ onClick={() => setRows((value) => [...value].reverse())}>Reverse</button>
       <ul>
         {rows.map((row) => (
-          <li
+          <li /* @uxid packages/farm-react/fixtures/runtime-size/keyed::KeyedTable-2.li */
             className={selected === row.id ? "selected" : ""}
             data-marked={marked.has(row.id)}
             data-queue={queueById.get(row.id) ?? "none"}

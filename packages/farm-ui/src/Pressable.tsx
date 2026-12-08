@@ -29,6 +29,7 @@ const RESET: CSSProperties = {
  * A tappable element. Renders an anchor when given `href` (so it is a real
  * link), otherwise a button. `onPress` is the tap handler on both.
  */
+// @uxid packages/farm-ui/src/Pressable::Pressable
 export function Pressable({
   children,
   onPress,
@@ -47,7 +48,7 @@ export function Pressable({
 
   if (href != null) {
     return (
-      <a
+      <a /* @uxid packages/farm-ui/src/Pressable::Pressable-2.link */
         href={href}
         className={className}
         aria-label={ariaLabel}
@@ -63,7 +64,7 @@ export function Pressable({
   }
 
   return (
-    <button
+    <button /* @uxid packages/farm-ui/src/Pressable::Pressable-2.button */
       type="button"
       className={className}
       aria-label={ariaLabel}

@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   description: "Sign in with FARMJS Auth.",
 };
 
+// @uxid packages/create-farm-app/templates/auth/src/app/sign-in/page::SignInPage
 export default function SignInPage() {
   return (
     <AuthShell>

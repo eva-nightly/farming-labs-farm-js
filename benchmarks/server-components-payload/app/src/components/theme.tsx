@@ -3,6 +3,7 @@ import { createContext, useContext, useState, type ReactNode } from "react";
 
 const Theme = createContext<{ dark: boolean; toggle(): void } | null>(null);
 
+// @uxid benchmarks/server-components-payload/app/src/components/theme::ThemeProvider
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const [dark, setDark] = useState(false);
   return (
@@ -12,10 +13,11 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   );
 }
 
+// @uxid benchmarks/server-components-payload/app/src/components/theme::ThemeToggle
 export function ThemeToggle() {
   const theme = useContext(Theme);
   return (
-    <button type="button" data-theme-toggle onClick={theme?.toggle}>
+    <button /* @uxid benchmarks/server-components-payload/app/src/components/theme::ThemeToggle.button */ type="button" data-theme-toggle onClick={theme?.toggle}>
       {theme?.dark ? "Light" : "Dark"}
     </button>
   );

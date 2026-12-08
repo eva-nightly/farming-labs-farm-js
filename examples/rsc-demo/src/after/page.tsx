@@ -9,6 +9,7 @@ interface AfterPageProps {
 
 const TOKEN_PATTERN = /^[a-zA-Z0-9_-]{1,80}$/;
 
+// @uxid examples/rsc-demo/src/after/page::AfterPage
 export default function AfterPage({ searchParams }: AfterPageProps) {
   const token = searchParams.token;
   const scheduledAt = Date.now();

@@ -1,6 +1,7 @@
 import React from "react";
 import type { PageProps } from "@farm.js/core";
 
+// @uxid playground/src/app/blog/page::BlogPage
 export default function BlogPage({ params, searchParams }: PageProps) {
   const posts = [
     {
@@ -48,7 +49,7 @@ export default function BlogPage({ params, searchParams }: PageProps) {
             }}
           >
             <h2 style={{ marginBottom: "0.5rem" }}>
-              <a
+              <a /* @uxid playground/src/app/blog/page::BlogPage-2.link */
                 href={`/blog/${post.slug}`}
                 style={{
                   color: "#1e293b",
@@ -83,7 +84,7 @@ export default function BlogPage({ params, searchParams }: PageProps) {
               {post.excerpt}
             </p>
 
-            <a
+            <a /* @uxid playground/src/app/blog/page::BlogPage-2.link-2 */
               href={`/blog/${post.slug}`}
               style={{
                 color: "#3b82f6",

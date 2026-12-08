@@ -1,3 +1,4 @@
+// @uxid examples/msw-demo/src/app/api/server-status/route::GET
 export async function GET() {
   const response = await fetch("https://inventory.farm.test/status?surface=server");
   if (!response.ok) {

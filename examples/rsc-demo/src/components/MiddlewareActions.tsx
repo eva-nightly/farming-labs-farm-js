@@ -3,6 +3,7 @@
 import { useServerFn } from "@farm.js/core/server-fn/client";
 import { inspectServerMiddleware } from "../actions/server-fn-middleware";
 
+// @uxid examples/rsc-demo/src/components/MiddlewareActions::MiddlewareActions
 export function MiddlewareActions() {
   const action = useServerFn(inspectServerMiddleware);
 
@@ -13,7 +14,7 @@ export function MiddlewareActions() {
       </h2>
 
       <div className="flex flex-wrap gap-3">
-        <button
+        <button /* @uxid examples/rsc-demo/src/components/MiddlewareActions::MiddlewareActions.button */
           type="button"
           data-testid="call-server-middleware"
           onClick={() => action.submit({ message: "browser middleware" })}
@@ -22,9 +23,9 @@ export function MiddlewareActions() {
           Call from browser
         </button>
 
-        <form action={action.formAction} className="flex gap-2">
-          <input type="hidden" name="message" value="form middleware" />
-          <button
+        <form /* @uxid examples/rsc-demo/src/components/MiddlewareActions::MiddlewareActions.form */ action={action.formAction} className="flex gap-2">
+          <input /* @uxid examples/rsc-demo/src/components/MiddlewareActions::MiddlewareActions.hidden */ type="hidden" name="message" value="form middleware" />
+          <button /* @uxid examples/rsc-demo/src/components/MiddlewareActions::MiddlewareActions.button-2 */
             type="submit"
             data-testid="submit-server-middleware-form"
             className="rounded border border-orange-500 px-3 py-2 text-sm font-semibold text-orange-300 hover:bg-orange-950"

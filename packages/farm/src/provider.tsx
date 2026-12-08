@@ -22,6 +22,7 @@ interface FarmProviderProps {
 /**
  * Farm.js context provider for client-side components
  */
+// @uxid packages/farm/src/provider::FarmProvider
 export function FarmProvider({ children, config }: FarmProviderProps) {
   const value: FarmContextValue = {
     config,

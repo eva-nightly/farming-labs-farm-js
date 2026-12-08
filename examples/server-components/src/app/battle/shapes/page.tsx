@@ -17,6 +17,7 @@ const TRICKY = "</script><script>window.__battlePwned = 1</script>     <!-- 
 
 export default function ShapesPage() {
   return (
+    // @uxid examples/server-components/src/app/battle/shapes/page::ShapesPage
     <section>
       <h1>Shapes</h1>
       <MemoCounter label="memo" />

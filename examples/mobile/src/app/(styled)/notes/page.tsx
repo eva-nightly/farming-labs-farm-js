@@ -6,6 +6,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = { title: "Notes" };
 
+// @uxid examples/mobile/src/app/(styled)/notes/page::NotesPage
 export default function NotesPage() {
   const notes = listNotes();
   return (
@@ -14,7 +15,7 @@ export default function NotesPage() {
       <ul className="list" data-testid="notes">
         {notes.map((note) => (
           <li key={note.id}>
-            <Link className="row" href={`/notes/${note.id}`}>
+            <Link /* @uxid examples/mobile/src/app/(styled)/notes/page::NotesPage.link */ className="row" href={`/notes/${note.id}`}>
               <strong>{note.title}</strong>
               <span>{note.body}</span>
             </Link>
@@ -22,7 +23,7 @@ export default function NotesPage() {
         ))}
       </ul>
       <div className="actions">
-        <Link className="button" href="/notes/new" data-testid="new-note">
+        <Link /* @uxid examples/mobile/src/app/(styled)/notes/page::NotesPage.link-2 */ className="button" href="/notes/new" data-testid="new-note">
           New note
         </Link>
       </div>

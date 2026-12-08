@@ -11,6 +11,7 @@ export const metadata = { title: "Field kit" };
 
 const DEFAULT_KIT = ["Notebook", "Soil probe", "Water bottle"];
 
+// @uxid examples/mobile/src/app/(styled)/kit/page.native::KitScreen
 export default function KitScreen() {
   const navigate = useNavigate();
   const [items, setItems] = useState(DEFAULT_KIT);
@@ -32,14 +33,14 @@ export default function KitScreen() {
         Native-only: a page.native.tsx with no page.tsx. The route exists only in the app.
       </Text>
       <View direction="row" gap="sm">
-        <TextInput
+        <TextInput /* @uxid examples/mobile/src/app/(styled)/kit/page.native::KitScreen.textinput */
           value={draft}
           onChange={setDraft}
           placeholder="Add gear"
           aria-label="Add gear"
           grow
         />
-        <Pressable onPress={add} padding="sm" background="accent" radius="md" aria-label="add">
+        <Pressable /* @uxid examples/mobile/src/app/(styled)/kit/page.native::KitScreen.pressable */ onPress={add} padding="sm" background="accent" radius="md" aria-label="add">
           <Text color="accentText" weight="semibold">
             Add
           </Text>
@@ -64,11 +65,11 @@ export default function KitScreen() {
         {packed.length}/{items.length} packed
       </Text>
       {/* The same picker as the web /settings screen; here it calls the module directly. */}
-      <PhotoPicker pick={() => Device.pickPhoto()} onPick={setPhoto} padding="sm" aria-label="kit photo">
+      <PhotoPicker /* @uxid examples/mobile/src/app/(styled)/kit/page.native::KitScreen.photopicker */ pick={() => Device.pickPhoto()} onPick={setPhoto} padding="sm" aria-label="kit photo">
         <Text color="accent">Photo of the kit</Text>
       </PhotoPicker>
       {photo ? <Image src={photo} alt="Your kit" height={160} radius="card" /> : null}
-      <Pressable onPress={() => navigate("/notes")} padding="sm" aria-label="open notes">
+      <Pressable /* @uxid examples/mobile/src/app/(styled)/kit/page.native::KitScreen.pressable-2 */ onPress={() => navigate("/notes")} padding="sm" aria-label="open notes">
         <Text color="accent">Open Notes (web screen)</Text>
       </Pressable>
     </View>

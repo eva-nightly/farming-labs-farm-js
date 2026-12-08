@@ -7,6 +7,7 @@ import { useState } from "react";
  * Written only with elements and inline styles that have native counterparts, with a controlled
  * input and a rendered list, so `farm config inspect --mobile --report` says "port".
  */
+// @uxid examples/mobile/src/app/lab/packing/page::PackingPage
 export default function PackingPage() {
   const [items, setItems] = useState(["Headlamp", "Water filter", "Map"]);
   const [draft, setDraft] = useState("");
@@ -15,13 +16,13 @@ export default function PackingPage() {
     <div style={{ display: "flex", flexDirection: "column", gap: 12, padding: 16 }}>
       <h1 style={{ fontSize: 24, fontWeight: "700" }}>Packing list</h1>
       <p style={{ color: "#555555" }}>{items.length} items</p>
-      <input
+      <input /* @uxid examples/mobile/src/app/lab/packing/page::PackingPage.input */
         value={draft}
         placeholder="Add an item"
         onChange={(event) => setDraft(event.target.value)}
         style={{ padding: 8, borderWidth: 1, borderColor: "#cccccc", borderRadius: 6 }}
       />
-      <button
+      <button /* @uxid examples/mobile/src/app/lab/packing/page::PackingPage.button */
         onClick={() => {
           if (draft.trim()) setItems([...items, draft.trim()]);
           setDraft("");
@@ -37,7 +38,7 @@ export default function PackingPage() {
           </li>
         ))}
       </ul>
-      <Link href="/" style={{ color: "#1f6f43" }}>
+      <Link /* @uxid examples/mobile/src/app/lab/packing/page::PackingPage.link */ href="/" style={{ color: "#1f6f43" }}>
         Home
       </Link>
     </div>

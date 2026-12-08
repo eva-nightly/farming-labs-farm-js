@@ -11,6 +11,7 @@ interface DemoApiResponse {
   };
 }
 
+// @uxid examples/basic/src/app/runtime-error-demo/page::RuntimeErrorDemoPage
 export default function RuntimeErrorDemoPage() {
   const [displayName, setDisplayName] = useState("Waiting for a profile");
 
@@ -64,7 +65,7 @@ export default function RuntimeErrorDemoPage() {
               </p>
               <p className="mt-2 font-mono text-xs text-gray-500">Preview: {displayName}</p>
             </div>
-            <button
+            <button /* @uxid examples/basic/src/app/runtime-error-demo/page::RuntimeErrorDemoPage.button */
               type="button"
               onClick={triggerRuntimeError}
               className="inline-flex min-h-11 items-center justify-center rounded-md bg-red-600 px-5 text-sm font-semibold text-white transition-colors hover:bg-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600"
@@ -80,7 +81,7 @@ export default function RuntimeErrorDemoPage() {
                 Rejects a promise without a catch handler, like a failed background task.
               </p>
             </div>
-            <button
+            <button /* @uxid examples/basic/src/app/runtime-error-demo/page::RuntimeErrorDemoPage.button-2 */
               type="button"
               onClick={triggerUnhandledRejection}
               className="inline-flex min-h-11 items-center justify-center rounded-md border border-gray-300 bg-white px-5 text-sm font-semibold text-gray-800 transition-colors hover:bg-gray-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-500"
@@ -93,7 +94,7 @@ export default function RuntimeErrorDemoPage() {
 
       <p className="mt-6 text-sm leading-6 text-gray-500">
         The overlay is development-only. Production builds keep the browser's normal error
-        behavior. <Link href="/" className="font-medium text-blue-700 hover:underline">Return home</Link>
+        behavior. <Link /* @uxid examples/basic/src/app/runtime-error-demo/page::RuntimeErrorDemoPage.link */ href="/" className="font-medium text-blue-700 hover:underline">Return home</Link>
       </p>
     </section>
   );

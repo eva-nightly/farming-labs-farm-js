@@ -1,3 +1,4 @@
+// @uxid examples/isolated-hydration/src/app/about/page::AboutPage
 export default function AboutPage() {
   return (
     <main>

@@ -6,6 +6,7 @@ export const dynamic = "force-dynamic";
 
 // Client components in keyed lists: an action that removes an item keeps each one's state with its
 // key, as React does, in a list keyed on the component and in one keyed on its parent element.
+// @uxid examples/server-components/src/app/action-keyed/page::ActionKeyedPage
 export default async function ActionKeyedPage({
   searchParams,
 }: {
@@ -28,9 +29,9 @@ export default async function ActionKeyedPage({
           </li>
         ))}
       </ul>
-      <form action={removeFirst}>
-        <input type="hidden" name="list" value={list} />
-        <button type="submit">Remove first</button>
+      <form /* @uxid examples/server-components/src/app/action-keyed/page::ActionKeyedPage.form */ action={removeFirst}>
+        <input /* @uxid examples/server-components/src/app/action-keyed/page::ActionKeyedPage.hidden */ type="hidden" name="list" value={list} />
+        <button /* @uxid examples/server-components/src/app/action-keyed/page::ActionKeyedPage.button */ type="submit">Remove first</button>
       </form>
     </section>
   );

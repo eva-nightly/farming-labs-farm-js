@@ -13,6 +13,7 @@ interface Todo {
 const addTodoInput = z.object({ label: z.string().trim().min(1).max(120) });
 const completeTodoInput = z.object({ id: z.number().int().positive() });
 
+// @uxid examples/webmcp-demo/src/app/todo-workspace::TodoWorkspace
 export function TodoWorkspace() {
   const [todos, setTodos] = useState<Todo[]>(() => [
     { id: 1, label: "Try the WebMCP tool inspector", completed: false },

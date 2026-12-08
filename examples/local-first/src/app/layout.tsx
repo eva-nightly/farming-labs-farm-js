@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "Local-first collections with optimistic writes and offline queueing",
 };
 
+// @uxid examples/local-first/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return (
     <html lang="en">

@@ -12,6 +12,7 @@ function renderRows(names: string[]) {
   return nodes;
 }
 
+// @uxid examples/isolated-hydration/src/app/map-helper/page::MapHelperPage
 export default function MapHelperPage() {
   return (
     <main>

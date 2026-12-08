@@ -7,6 +7,7 @@ function displayResult(result: { data: unknown; error: Error | null }) {
   return JSON.stringify(result.error ? { error: result.error.message } : result.data);
 }
 
+// @uxid examples/basic/src/app/feature-lab/integrations/integration-lab-client::IntegrationLabClient
 export default function IntegrationLabClient() {
   const [routeResult, setRouteResult] = useState('idle');
   const [endpointResult, setEndpointResult] = useState('idle');
@@ -56,7 +57,7 @@ export default function IntegrationLabClient() {
       <div className="grid gap-4 sm:grid-cols-3">
         <article className="space-y-3 rounded-md border border-slate-200 bg-white p-4">
           <h3 className="font-semibold">routes</h3>
-          <button
+          <button /* @uxid examples/basic/src/app/feature-lab/integrations/integration-lab-client::IntegrationLabClient.button */
             type="button"
             data-testid="call-integration-routes"
             onClick={callRouteIntegration}
@@ -71,7 +72,7 @@ export default function IntegrationLabClient() {
 
         <article className="space-y-3 rounded-md border border-slate-200 bg-white p-4">
           <h3 className="font-semibold">endpoints</h3>
-          <button
+          <button /* @uxid examples/basic/src/app/feature-lab/integrations/integration-lab-client::IntegrationLabClient.button-2 */
             type="button"
             data-testid="call-integration-endpoints"
             onClick={callEndpointIntegration}
@@ -86,7 +87,7 @@ export default function IntegrationLabClient() {
 
         <article className="space-y-3 rounded-md border border-slate-200 bg-white p-4">
           <h3 className="font-semibold">api</h3>
-          <button
+          <button /* @uxid examples/basic/src/app/feature-lab/integrations/integration-lab-client::IntegrationLabClient.button-3 */
             type="button"
             data-testid="call-integration-api"
             onClick={callContractIntegration}

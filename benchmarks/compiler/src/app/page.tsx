@@ -1,5 +1,6 @@
 import { Bench } from "../components/bench";
 
+// @uxid benchmarks/compiler/src/app/page::BenchmarkPage
 export default function BenchmarkPage() {
   return (
     <main data-benchmark-marker="compiler-benchmark-v1">

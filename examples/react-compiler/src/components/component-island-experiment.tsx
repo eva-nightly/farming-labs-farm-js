@@ -6,6 +6,7 @@ let ownerExecutions = 0;
 let staticTreeExecutions = 0;
 let islandExecutions = 0;
 
+// @uxid examples/react-compiler/src/components/component-island-experiment::StaticWorkload
 function StaticWorkload({ seed }: { seed: number }) {
   const execution =
     typeof window === "undefined" ? 1 : ++staticTreeExecutions;
@@ -26,6 +27,7 @@ function StaticWorkload({ seed }: { seed: number }) {
   );
 }
 
+// @uxid examples/react-compiler/src/components/component-island-experiment::LiveIsland
 function LiveIsland({ tick }: { tick: number }) {
   "use no compiler";
 
@@ -37,13 +39,14 @@ function LiveIsland({ tick }: { tick: number }) {
         <span>React-owned island</span>
         <strong data-island-tick>{tick}</strong>
       </div>
-      <button data-action="island-pin" type="button" onClick={() => setPinned((value) => !value)}>
+      <button /* @uxid examples/react-compiler/src/components/component-island-experiment::LiveIsland.button */ data-action="island-pin" type="button" onClick={() => setPinned((value) => !value)}>
         {pinned ? "Pinned" : "Pin child state"}
       </button>
     </div>
   );
 }
 
+// @uxid examples/react-compiler/src/components/component-island-experiment::ComponentIslandExperiment
 export function ComponentIslandExperiment() {
   const [tick, setTick] = useState(0);
 
@@ -80,7 +83,7 @@ export function ComponentIslandExperiment() {
       </dl>
 
       <div className="heavy-controls">
-        <button
+        <button /* @uxid examples/react-compiler/src/components/component-island-experiment::ComponentIslandExperiment.button */
           data-action="island-update"
           type="button"
           onClick={() => setTick((value) => value + 1)}

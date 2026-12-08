@@ -5,6 +5,7 @@ import { useEffect } from "react";
 import { SignOutButton } from "../../components/sign-out-button";
 import { SiteHeader } from "../../components/site-header";
 
+// @uxid packages/create-farm-app/templates/auth/src/app/dashboard/page::DashboardPage
 export default function DashboardPage() {
   const { isPending, session, user } = useAuth();
 

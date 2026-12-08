@@ -47,6 +47,7 @@ function readSearchState(): {
   };
 }
 
+// @uxid examples/stripe-integration/src/app/success/page::SuccessPage
 export default function SuccessPage() {
   const [state, setState] = useState<SessionState>(() => {
     const searchState = readSearchState();

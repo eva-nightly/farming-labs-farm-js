@@ -2,6 +2,7 @@
 import { use, useEffect, useState } from "react";
 import { touch } from "./actions";
 
+// @uxid examples/server-components/src/app/refresh-stream/later-note::LaterNote
 export function LaterNote({ note }: { note: Promise<string> }) {
   const [touched, setTouched] = useState(false);
   const [hydrated, setHydrated] = useState(false);
@@ -9,7 +10,7 @@ export function LaterNote({ note }: { note: Promise<string> }) {
   return (
     <div>
       <p data-testid="note">{use(note)}</p>
-      <button
+      <button /* @uxid examples/server-components/src/app/refresh-stream/later-note::LaterNote.button */
         type="button"
         data-hydrated={String(hydrated)}
         onClick={async () => {

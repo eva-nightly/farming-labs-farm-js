@@ -125,6 +125,7 @@ function usePointer() {
 const CAMERA: Camera = { yaw: Math.PI / 4, pitch: Math.PI / 6, scale: 1.25, shift: [0, 0] };
 const LENS = lens(CAMERA);
 
+// @uxid docs/src/components/home/benchmark-figures::Stage
 function Stage({
   rootRef,
   view,
@@ -167,6 +168,7 @@ function Stage({
 }
 
 /** A flat disc, its side band and its top: a platter, a hub, a base, a pan. */
+// @uxid docs/src/components/home/benchmark-figures::Disc
 function Disc({
   r,
   z: [z0, z1],
@@ -279,6 +281,7 @@ function dialFraction([sx, sy]: Point2) {
 }
 
 /** The hand: a flat blade with round ends, from just behind the hub out toward the rim. */
+// @uxid docs/src/components/home/benchmark-figures::Hand
 function Hand({ fraction }: { fraction: number }) {
   const angle = DIAL_START + fraction * Math.PI * 2;
   const [dx, dy] = [Math.cos(angle), Math.sin(angle)];
@@ -304,6 +307,7 @@ function Hand({ fraction }: { fraction: number }) {
 
 type DialState = { hand: number; lift: number[]; rival: number; sweeping: boolean };
 
+// @uxid docs/src/components/home/benchmark-figures::StartupFigure
 export function StartupFigure() {
   const rootRef = useRef<HTMLDivElement>(null);
   const [pointer, handlers] = usePointer();
@@ -488,6 +492,7 @@ const COLUMN_LABELS = (() => {
 })();
 
 /** A rounded column from the plinth up to `top`, one block per second of build. */
+// @uxid docs/src/components/home/benchmark-figures::Column
 function Column({ x, top, farm }: { x: number; top: number; farm: boolean }) {
   const cuts = [];
   for (let z = 0; z < top; z += PER_SECOND) cuts.push([z, Math.min(top, z + PER_SECOND)] as Point2);
@@ -524,6 +529,7 @@ function Column({ x, top, farm }: { x: number; top: number; farm: boolean }) {
 
 type ColumnState = { height: number[]; rival: number; elapsed: number; at: number };
 
+// @uxid docs/src/components/home/benchmark-figures::BuildFigure
 export function BuildFigure() {
   const rootRef = useRef<HTMLDivElement>(null);
   const [pointer, handlers] = usePointer();
@@ -655,6 +661,7 @@ const RACK_LABELS = (() => {
 
 type RackState = { bar: number[]; rival: number; elapsed: number; at: number };
 
+// @uxid docs/src/components/home/benchmark-figures::BootFigure
 export function BootFigure() {
   const rootRef = useRef<HTMLDivElement>(null);
   const [pointer, handlers] = usePointer();
@@ -848,6 +855,7 @@ function paperPath(kb: number): [number, number][] {
 const WORDS = [0.55, 0.3, 0.75, 0.4, 0.62, 0.25, 0.7, 0.45, 0.35, 0.8, 0.5];
 const ROWS = [0.13, 0.3, 0.47];
 
+// @uxid docs/src/components/home/benchmark-figures::Paper
 function Paper({ lane: [y0, y1], kb }: { lane: Point2; kb: number }) {
   if (kb <= 0.01) return null;
   const [a, b] = [y0 + PAPER_INSET, y1 - PAPER_INSET];
@@ -894,6 +902,7 @@ function Paper({ lane: [y0, y1], kb }: { lane: Point2; kb: number }) {
   );
 }
 
+// @uxid docs/src/components/home/benchmark-figures::Printer
 function Printer({ lane: [y0, y1], head, done }: { lane: Point2; head: number; done: boolean }) {
   const [x0, x1] = PRINTER_X;
   const middle = (y0 + y1) / 2;
@@ -941,6 +950,7 @@ function laneAt([px, py]: Point2) {
 
 type PrintState = { kb: [number, number]; head: [number, number]; rival: number; at: number };
 
+// @uxid docs/src/components/home/benchmark-figures::WeightFigure
 export function WeightFigure() {
   const rootRef = useRef<HTMLDivElement>(null);
   const [pointer, handlers] = usePointer();

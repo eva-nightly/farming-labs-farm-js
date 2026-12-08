@@ -5,6 +5,7 @@ import "../../app/globals.css";
 
 type StationPageProps = ProgrammaticRouteComponentProps<{ id: string }, {}, StationData>;
 
+// @uxid examples/mobile/src/features/stations/page::StationPage
 export function StationPage({ data }: StationPageProps) {
   return (
     <main className="page">
@@ -23,10 +24,10 @@ export function StationPage({ data }: StationPageProps) {
         ))}
       </ul>
       <div className="actions">
-        <Link className="button secondary" href="/stations/lake">
+        <Link /* @uxid examples/mobile/src/features/stations/page::StationPage.link */ className="button secondary" href="/stations/lake">
           Lake shelter
         </Link>
-        <Link className="button secondary" href="/stations/pass">
+        <Link /* @uxid examples/mobile/src/features/stations/page::StationPage.link-2 */ className="button secondary" href="/stations/pass">
           High pass
         </Link>
       </div>

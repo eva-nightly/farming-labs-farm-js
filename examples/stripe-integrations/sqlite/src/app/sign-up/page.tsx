@@ -2,6 +2,7 @@
 
 import { AuthForm } from "../auth-form";
 
+// @uxid examples/stripe-integrations/sqlite/src/app/sign-up/page::SignUpPage
 export default function SignUpPage() {
   return (
     <main className="page-shell">

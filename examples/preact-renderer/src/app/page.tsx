@@ -1,6 +1,7 @@
 import { ResourceLinks } from "../components/resource-links";
 import { GreetingPanel } from "../features/greeting/greeting-panel";
 
+// @uxid examples/preact-renderer/src/app/page::HomePage
 export default function HomePage() {
   return (
     <main className="page-shell">

@@ -13,6 +13,7 @@ import {
 } from "../../client/isolated-boundary";
 import { renderFarmServerTreePage } from "../../client/server-tree";
 
+// @uxid packages/farm/src/renderer/react/server::ErrorBoundary
 export class ErrorBoundary extends React.Component<
   {
     Fallback: React.ComponentType<any>;

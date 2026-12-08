@@ -4,6 +4,7 @@ import { useAgent } from "agents/react";
 import { useState } from "react";
 import type { CounterAgent, CounterState } from "../../agent";
 
+// @uxid examples/cf-agent/src/app/page::Page
 export default function Page() {
   const agent = useAgent<CounterAgent, CounterState>({
     agent: "CounterAgent",
@@ -43,7 +44,7 @@ export default function Page() {
         </div>
 
         <div className="controls">
-          <button
+          <button /* @uxid examples/cf-agent/src/app/page::Page-5.button */
             type="button"
             className="icon-button"
             onClick={() => run("decrement")}
@@ -53,7 +54,7 @@ export default function Page() {
           >
             &minus;
           </button>
-          <button
+          <button /* @uxid examples/cf-agent/src/app/page::Page-5.button-2 */
             type="button"
             className="reset-button"
             onClick={() => run("reset")}
@@ -61,7 +62,7 @@ export default function Page() {
           >
             {pending === "reset" ? "Resetting" : "Reset"}
           </button>
-          <button
+          <button /* @uxid examples/cf-agent/src/app/page::Page-5.button-3 */
             type="button"
             className="icon-button icon-button-primary"
             onClick={() => run("increment")}

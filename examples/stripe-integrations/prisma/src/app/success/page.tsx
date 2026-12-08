@@ -42,6 +42,7 @@ function readSearchState() {
   };
 }
 
+// @uxid examples/stripe-integrations/prisma/src/app/success/page::SuccessPage
 export default function SuccessPage() {
   const [state, setState] = useState<SessionState>(() => {
     const searchState = readSearchState();

@@ -5,10 +5,11 @@ interface AuthShellProps {
   children: ReactNode;
 }
 
+// @uxid packages/create-farm-app/templates/auth/src/components/auth-shell::AuthShell
 export function AuthShell({ children }: AuthShellProps) {
   return (
     <main className="auth-shell">
-      <a className="auth-home-link" href="/" aria-label="Back to starter home">
+      <a /* @uxid packages/create-farm-app/templates/auth/src/components/auth-shell::AuthShell-3.link */ className="auth-home-link" href="/" aria-label="Back to starter home">
         <span>00</span>
         <span>FARMJS / Auth starter</span>
       </a>

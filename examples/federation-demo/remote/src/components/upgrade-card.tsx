@@ -8,6 +8,7 @@ export interface UpgradeCardProps {
   onUpgrade?: (seats: number) => void;
 }
 
+// @uxid examples/federation-demo/remote/src/components/upgrade-card::UpgradeCard
 export default function UpgradeCard({ workspace, onUpgrade }: UpgradeCardProps) {
   const [seats, setSeats] = useState(4);
 
@@ -27,9 +28,9 @@ export default function UpgradeCard({ workspace, onUpgrade }: UpgradeCardProps) 
         This component, its state, and its styles came from the checkout deployment.
       </p>
       <div className="upgrade-card__controls">
-        <label htmlFor="seat-count">Seats</label>
+        <label /* @uxid examples/federation-demo/remote/src/components/upgrade-card::UpgradeCard.label */ htmlFor="seat-count">Seats</label>
         <div>
-          <button
+          <button /* @uxid examples/federation-demo/remote/src/components/upgrade-card::UpgradeCard.button */
             type="button"
             aria-label="Remove one seat"
             disabled={seats === 1}
@@ -40,7 +41,7 @@ export default function UpgradeCard({ workspace, onUpgrade }: UpgradeCardProps) 
           <output id="seat-count" aria-live="polite">
             {seats}
           </output>
-          <button
+          <button /* @uxid examples/federation-demo/remote/src/components/upgrade-card::UpgradeCard.button-2 */
             type="button"
             aria-label="Add one seat"
             onClick={() => setSeats((current) => current + 1)}
@@ -49,7 +50,7 @@ export default function UpgradeCard({ workspace, onUpgrade }: UpgradeCardProps) 
           </button>
         </div>
       </div>
-      <button className="upgrade-card__action" type="button" onClick={() => onUpgrade?.(seats)}>
+      <button /* @uxid examples/federation-demo/remote/src/components/upgrade-card::UpgradeCard.button-3 */ className="upgrade-card__action" type="button" onClick={() => onUpgrade?.(seats)}>
         Continue with {seats} seats
       </button>
     </article>
