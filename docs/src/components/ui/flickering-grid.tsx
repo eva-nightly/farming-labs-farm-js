@@ -21,6 +21,7 @@ type GridState = {
   height: number;
 };
 
+// @uxid docs/src/components/ui/flickering-grid::FlickeringGrid
 export function FlickeringGrid({
   squareSize = 4,
   gridGap = 6,

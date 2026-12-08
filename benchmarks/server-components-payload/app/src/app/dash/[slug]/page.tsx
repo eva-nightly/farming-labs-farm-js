@@ -6,6 +6,7 @@ import { Widget } from "../../../components/widget";
 const WIDGETS = 24;
 const VALUES = 20;
 
+// @uxid benchmarks/server-components-payload/app/src/app/dash/[slug]/page::DashboardPage
 export default async function DashboardPage({
   params,
 }: {

@@ -19,6 +19,7 @@ type DeviceState =
  * an `<img>` (Android serves `/__farm/files/<id>` from the file; iOS hands the page a `blob:` URL).
  * In a browser, the same `PhotoPicker` opens the file picker instead.
  */
+// @uxid examples/mobile/src/app/(styled)/settings/device-card::DeviceCard
 export function DeviceCard() {
   // The server render and the first client render agree; the shell is checked after hydration.
   const [device, setDevice] = useState<DeviceState>({ status: "checking" });
@@ -72,7 +73,7 @@ export function DeviceCard() {
       {biometry ? <p data-testid="web-device-key">Device key: {biometry}</p> : null}
       {device.status === "app" ? (
         <div className="actions">
-          <button
+          <button /* @uxid examples/mobile/src/app/(styled)/settings/device-card::DeviceCard.button */
             className="button"
             data-testid="web-vibrate"
             onClick={() => {
@@ -85,10 +86,10 @@ export function DeviceCard() {
           </button>
         </div>
       ) : null}
-      {vibrateError ? <p role="alert">{vibrateError}</p> : null}
+      {vibrateError ? <p /* @uxid examples/mobile/src/app/(styled)/settings/device-card::DeviceCard.p */ role="alert">{vibrateError}</p> : null}
       {device.status === "checking" ? null : (
         <div className="actions">
-          <PhotoPicker
+          <PhotoPicker /* @uxid examples/mobile/src/app/(styled)/settings/device-card::DeviceCard.photopicker */
             className="button"
             pick={device.status === "app" ? native.Device.pickPhoto : undefined}
             onPick={(uri) => {
@@ -104,7 +105,7 @@ export function DeviceCard() {
       {photo ? (
         <Image src={photo} alt="The photo you picked" width="100%" radius="card" fit="contain" />
       ) : null}
-      {photoError ? <p role="alert">{photoError}</p> : null}
+      {photoError ? <p /* @uxid examples/mobile/src/app/(styled)/settings/device-card::DeviceCard.p-2 */ role="alert">{photoError}</p> : null}
     </section>
   );
 }

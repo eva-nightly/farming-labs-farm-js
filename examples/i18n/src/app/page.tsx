@@ -3,6 +3,7 @@ import { LocaleSwitcher } from "./locale-switcher";
 
 export const ssg = true;
 
+// @uxid examples/i18n/src/app/page::HomePage
 export default function HomePage() {
   const locale = getLocale();
 

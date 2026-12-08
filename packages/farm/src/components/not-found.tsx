@@ -13,6 +13,7 @@ export interface NotFoundPageProps {
  * Default 404 Not Found page component.
  * Users can override this with their own component via the notFound config option.
  */
+// @uxid packages/farm/src/components/not-found::DefaultNotFoundPage
 export function DefaultNotFoundPage(_props: NotFoundPageProps) {
   return (
     <>
@@ -32,7 +33,7 @@ export function DefaultNotFoundPage(_props: NotFoundPageProps) {
           >
             Not found
           </p>
-          <a className="farm-default-not-found__home" href={applyFarmBasePath("/")}>
+          <a /* @uxid packages/farm/src/components/not-found::DefaultNotFoundPage.link */ className="farm-default-not-found__home" href={applyFarmBasePath("/")}>
             GO HOME
           </a>
         </div>

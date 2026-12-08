@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "A production-shaped starter powered by FARMJS built-in authentication.",
 };
 
+// @uxid packages/create-farm-app/templates/auth/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return <>{children}</>;
 }

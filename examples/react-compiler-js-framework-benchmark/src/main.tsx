@@ -79,6 +79,7 @@ function buildData(count: number): BenchmarkRow[] {
   return rows;
 }
 
+// @uxid examples/react-compiler-js-framework-benchmark/src/main::Main
 function Main() {
   const [rows, setRows] = useState<BenchmarkRow[]>([]);
   const [selected, setSelected] = useState(0);
@@ -93,7 +94,7 @@ function Main() {
           <div className="col-md-6">
             <div className="row">
               <div className="col-sm-6 smallpad">
-                <button
+                <button /* @uxid examples/react-compiler-js-framework-benchmark/src/main::Main.button */
                   className="btn btn-primary btn-block"
                   id="run"
                   onClick={() => {
@@ -106,7 +107,7 @@ function Main() {
                 </button>
               </div>
               <div className="col-sm-6 smallpad">
-                <button
+                <button /* @uxid examples/react-compiler-js-framework-benchmark/src/main::Main.button-2 */
                   className="btn btn-primary btn-block"
                   id="runlots"
                   onClick={() => {
@@ -119,7 +120,7 @@ function Main() {
                 </button>
               </div>
               <div className="col-sm-6 smallpad">
-                <button
+                <button /* @uxid examples/react-compiler-js-framework-benchmark/src/main::Main.button-3 */
                   className="btn btn-primary btn-block"
                   id="add"
                   onClick={() => setRows((current) => current.concat(buildData(1_000)))}
@@ -129,7 +130,7 @@ function Main() {
                 </button>
               </div>
               <div className="col-sm-6 smallpad">
-                <button
+                <button /* @uxid examples/react-compiler-js-framework-benchmark/src/main::Main.button-4 */
                   className="btn btn-primary btn-block"
                   id="update"
                   onClick={() =>
@@ -145,7 +146,7 @@ function Main() {
                 </button>
               </div>
               <div className="col-sm-6 smallpad">
-                <button
+                <button /* @uxid examples/react-compiler-js-framework-benchmark/src/main::Main.button-5 */
                   className="btn btn-primary btn-block"
                   id="clear"
                   onClick={() => {
@@ -158,7 +159,7 @@ function Main() {
                 </button>
               </div>
               <div className="col-sm-6 smallpad">
-                <button
+                <button /* @uxid examples/react-compiler-js-framework-benchmark/src/main::Main.button-6 */
                   className="btn btn-primary btn-block"
                   id="swaprows"
                   onClick={() =>
@@ -186,10 +187,10 @@ function Main() {
             <tr className={selected === row.id ? "danger" : ""} key={row.id}>
               <td className="col-md-1">{row.id}</td>
               <td className="col-md-4">
-                <a onClick={() => setSelected(row.id)}>{row.label}</a>
+                <a /* @uxid examples/react-compiler-js-framework-benchmark/src/main::Main.link */ onClick={() => setSelected(row.id)}>{row.label}</a>
               </td>
               <td className="col-md-1">
-                <a
+                <a /* @uxid examples/react-compiler-js-framework-benchmark/src/main::Main.link-2 */
                   onClick={() => setRows((current) => current.filter((item) => item.id !== row.id))}
                 >
                   <span aria-hidden="true" className="glyphicon glyphicon-remove" />

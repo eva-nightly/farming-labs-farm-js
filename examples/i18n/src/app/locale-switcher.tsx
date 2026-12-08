@@ -8,6 +8,7 @@ const labels = {
   ar: "locale.arabic",
 } as const;
 
+// @uxid examples/i18n/src/app/locale-switcher::LocaleSwitcher
 export function LocaleSwitcher() {
   const { locale, locales, setLocale } = useLocale();
   const t = useTranslations();
@@ -17,7 +18,7 @@ export function LocaleSwitcher() {
       <p>{t("home.current", { locale })}</p>
       <div>
         {locales.map((option) => (
-          <button
+          <button /* @uxid examples/i18n/src/app/locale-switcher::LocaleSwitcher.button */
             aria-pressed={option === locale}
             key={option}
             onClick={() => setLocale(option)}

@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 
 // An effect keeps a client component's strategy at `load`: it hydrates with the page.
+// @uxid benchmarks/server-components-payload/app/src/components/widget::Widget
 export function Widget({ title, values }: { title: string; values: number[] }) {
   const [live, setLive] = useState(false);
   const [clicks, setClicks] = useState(0);
@@ -14,7 +15,7 @@ export function Widget({ title, values }: { title: string; values: number[] }) {
           <li key={index}>{value}</li>
         ))}
       </ol>
-      <button type="button" onClick={() => setClicks(clicks + 1)}>
+      <button /* @uxid benchmarks/server-components-payload/app/src/components/widget::Widget.button */ type="button" onClick={() => setClicks(clicks + 1)}>
         {live ? `Live ${clicks}` : "Static"}
       </button>
     </section>

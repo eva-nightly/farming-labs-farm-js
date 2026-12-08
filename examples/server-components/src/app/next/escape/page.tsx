@@ -4,6 +4,7 @@ import { ESCAPE_TEXT } from "../../../server/escape";
 
 export const dynamic = "force-dynamic";
 
+// @uxid examples/server-components/src/app/next/escape/page::LateText
 async function LateText() {
   await new Promise((resolve) => setTimeout(resolve, 100));
   return <p data-testid="streamed-text">{ESCAPE_TEXT}</p>;
@@ -11,6 +12,7 @@ async function LateText() {
 
 // Text that would break out of a script or comment if it were not escaped: in server HTML, in a
 // client component's props, and in a streamed boundary.
+// @uxid examples/server-components/src/app/next/escape/page::EscapePage
 export default function EscapePage() {
   return (
     <section>

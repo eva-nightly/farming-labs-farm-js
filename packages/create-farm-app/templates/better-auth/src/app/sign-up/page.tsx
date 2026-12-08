@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   description: "Create an account with Better Auth.",
 };
 
+// @uxid packages/create-farm-app/templates/better-auth/src/app/sign-up/page::SignUpPage
 export default function SignUpPage() {
   return (
     <AuthShell>

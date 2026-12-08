@@ -2,6 +2,7 @@ interface NotFoundProps {
   pathname?: string;
 }
 
+// @uxid packages/create-farm-app/templates/auth/src/app/not-found::NotFound
 export default function NotFound({ pathname }: NotFoundProps) {
   return (
     <main className="error-shell">
@@ -17,7 +18,7 @@ export default function NotFound({ pathname }: NotFoundProps) {
             "The page you requested does not exist."
           )}
         </p>
-        <a className="button button-primary" href="/">
+        <a /* @uxid packages/create-farm-app/templates/auth/src/app/not-found::NotFound-4.link */ className="button button-primary" href="/">
           Return home
         </a>
       </section>

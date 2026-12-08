@@ -12,10 +12,11 @@ import "./design.css";
 
 // The page content is page.md, which Farm.js also serves as raw markdown at /design.md.
 // The heading here replaces the markdown's own title on the rendered page.
+// @uxid docs/src/app/design/layout::DesignLayout
 export default function DesignLayout({ children }: LayoutProps) {
   return (
     <div className="farm-home farm-design min-h-screen overflow-x-clip bg-black font-sans text-white">
-      <a className="design-skip-link" href="#design-content">
+      <a /* @uxid docs/src/app/design/layout::DesignLayout.link */ className="design-skip-link" href="#design-content">
         Skip to content
       </a>
       <AnnouncementBar />
@@ -23,12 +24,12 @@ export default function DesignLayout({ children }: LayoutProps) {
         <div aria-hidden className="farm-page-rail" />
         <div className="farm-page-content min-w-0">
           <SiteHeader />
-          <main id="design-content" tabIndex={-1} className="design-main farm-full-rule">
+          <main /* @uxid docs/src/app/design/layout::DesignLayout.main */ id="design-content" tabIndex={-1} className="design-main farm-full-rule">
             <header className="design-hero">
               <div className="text-white/42">
                 <IndexedLabel index="00" label="Design" />
               </div>
-              <HeroTitle
+              <HeroTitle /* @uxid docs/src/app/design/layout::DesignLayout.herotitle */
                 className="max-w-full text-[clamp(1.125rem,7.5vw,2.5rem)] font-medium leading-[1.07] tracking-[-0.055em] text-white min-[601px]:text-[clamp(40px,5vw,64px)]"
                 href="/design.md"
                 lead="the design behind"

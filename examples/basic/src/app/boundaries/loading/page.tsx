@@ -3,6 +3,7 @@ import { Link } from '@farm.js/core/client';
 import SlowDetails from './slow-details';
 
 
+// @uxid examples/basic/src/app/boundaries/loading/page::RouteLoadingBoundaryPage
 export default function RouteLoadingBoundaryPage() {
   const AsyncSlowDetails = SlowDetails as unknown as React.ComponentType;
 
@@ -13,7 +14,7 @@ export default function RouteLoadingBoundaryPage() {
         This segment has a <strong>loading.tsx</strong>. The framework wraps this page in Suspense
         with it as the fallback. While the content below is loading, you see that UI—no conditional
         rendering in the page.{' '}
-        <Link href="/boundaries/suspense" className="text-blue-600 hover:underline">
+        <Link /* @uxid examples/basic/src/app/boundaries/loading/page::RouteLoadingBoundaryPage.link */ href="/boundaries/suspense" className="text-blue-600 hover:underline">
           See also: React Suspense example
         </Link>
         .

@@ -12,6 +12,7 @@ function useScriptStatus(handle: typeof analytics | typeof supportChat) {
   );
 }
 
+// @uxid examples/scripts-demo/src/app/scripts-demo::ScriptsDemo
 export function ScriptsDemo() {
   const analyticsStatus = useScriptStatus(analytics);
   const chatStatus = useScriptStatus(supportChat);
@@ -54,7 +55,7 @@ export function ScriptsDemo() {
           </div>
           <h2>Wait for consent</h2>
           <p>The SDK is not requested until this app grants its analytics category.</p>
-          <button type="button" onClick={allowAndTrack}>
+          <button /* @uxid examples/scripts-demo/src/app/scripts-demo::ScriptsDemo.button */ type="button" onClick={allowAndTrack}>
             Allow and track event
           </button>
           <pre>{event ? JSON.stringify(event, null, 2) : "No event recorded"}</pre>
@@ -67,7 +68,7 @@ export function ScriptsDemo() {
           </div>
           <h2>Load only when asked</h2>
           <p>The support SDK costs nothing until a visitor actually opens it.</p>
-          <button type="button" onClick={openSupport}>
+          <button /* @uxid examples/scripts-demo/src/app/scripts-demo::ScriptsDemo.button-2 */ type="button" onClick={openSupport}>
             Open support
           </button>
           <pre>{chatMessage}</pre>

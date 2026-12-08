@@ -82,6 +82,7 @@ function pointAt({ points }: WireMeasure, at: number): [number, number] {
 }
 
 /** One layout of a figure. Before it is live it renders exactly the server's final frame. */
+// @uxid docs/src/components/blog/figures::FigureStage
 function FigureStage({
   geometry,
   variant,
@@ -123,7 +124,7 @@ function FigureStage({
 
   const painting = live && measures !== undefined;
   return (
-    <div
+    <div /* @uxid docs/src/components/blog/figures::FigureStage.div */
       className={`bf-stage${variant ? ` bf-stage--${variant}` : ""}`}
       role="img"
       aria-label={label}
@@ -265,6 +266,7 @@ function FigureStage({
  * on screen, pauses offscreen and in background tabs (resuming when seen again), and can be paused
  * or replayed by the reader. Under reduced motion the final frame stays.
  */
+// @uxid docs/src/components/blog/figures::BlogFigure
 export function BlogFigure({
   kind,
   caption,
@@ -399,7 +401,7 @@ export function BlogFigure({
       {/* Landing cards loop on their own; only the post offers pause, copy, and replay. */}
       {fit ? null : (
         <div className="bf-controls">
-          <button
+          <button /* @uxid docs/src/components/blog/figures::BlogFigure.button */
             type="button"
             className="bf-toggle"
             aria-label={live && status !== "playing" ? "Play illustration" : "Pause illustration"}
@@ -413,7 +415,7 @@ export function BlogFigure({
             </svg>
           </button>
           {spec.source ? (
-            <button
+            <button /* @uxid docs/src/components/blog/figures::BlogFigure.button-2 */
               type="button"
               className="bf-copy"
               data-state={copy === "copied" ? "copied" : undefined}
@@ -430,7 +432,7 @@ export function BlogFigure({
               </span>
             </button>
           ) : null}
-          <button
+          <button /* @uxid docs/src/components/blog/figures::BlogFigure.button-3 */
             type="button"
             className="bf-replay"
             aria-label="Replay illustration"

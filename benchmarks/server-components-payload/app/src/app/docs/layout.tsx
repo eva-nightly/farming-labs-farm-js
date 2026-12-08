@@ -5,6 +5,7 @@ import { tree } from "../../data";
 
 // Like most docs sites, the tree goes to two client components: the desktop sidebar and the
 // mobile drawer.
+// @uxid benchmarks/server-components-payload/app/src/app/docs/layout::DocsLayout
 export default function DocsLayout({ children }: { children: ReactNode }) {
   return (
     <div className="docs">

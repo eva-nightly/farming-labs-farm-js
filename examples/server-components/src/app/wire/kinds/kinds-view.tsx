@@ -22,6 +22,7 @@ function describe(value: Kinds, items: string[]) {
   ].join(" ");
 }
 
+// @uxid examples/server-components/src/app/wire/kinds/kinds-view::KindsView
 export function KindsView(props: Kinds) {
   // An iterator is read once, so keep its entries for later renders.
   const [items] = useState(() => [...props.items]);
@@ -30,7 +31,7 @@ export function KindsView(props: Kinds) {
     <div>
       <p data-testid="props">{describe(props, items)}</p>
       {props.panels.get("main")}
-      <button
+      <button /* @uxid examples/server-components/src/app/wire/kinds/kinds-view::KindsView.button */
         type="button"
         onClick={async () => {
           const answer = await kinds();

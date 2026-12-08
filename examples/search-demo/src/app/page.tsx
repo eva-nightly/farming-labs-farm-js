@@ -6,6 +6,7 @@ export const metadata = {
   description: "Search Farm guides without running a search server.",
 };
 
+// @uxid examples/search-demo/src/app/page::Page
 export default function Page() {
   return (
     <main data-pagefind-body data-pagefind-filter="section:Overview">

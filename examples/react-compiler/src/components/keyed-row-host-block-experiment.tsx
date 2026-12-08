@@ -20,6 +20,7 @@ const initialRows: HostRow[] = Array.from({ length: 1_000 }, (_, index) => ({
 
 let keyedRowHostOwnerExecutions = 0;
 
+// @uxid examples/react-compiler/src/components/keyed-row-host-block-experiment::KeyedRowHostBlockExperiment
 export function KeyedRowHostBlockExperiment() {
   const [items, setItems] = useState(initialRows);
   const [updates, setUpdates] = useState(0);
@@ -105,10 +106,10 @@ export function KeyedRowHostBlockExperiment() {
       </dl>
 
       <div className="heavy-controls composable-controls">
-        <button data-action="keyed-host-rotate" type="button" onClick={rotateAndUpdateBranches}>
+        <button /* @uxid examples/react-compiler/src/components/keyed-row-host-block-experiment::KeyedRowHostBlockExperiment.button */ data-action="keyed-host-rotate" type="button" onClick={rotateAndUpdateBranches}>
           Rotate + update conditions <span aria-hidden="true">↗</span>
         </button>
-        <button data-action="keyed-host-replace" type="button" onClick={removeAndInsert}>
+        <button /* @uxid examples/react-compiler/src/components/keyed-row-host-block-experiment::KeyedRowHostBlockExperiment.button-2 */ data-action="keyed-host-replace" type="button" onClick={removeAndInsert}>
           Remove + insert row
         </button>
       </div>

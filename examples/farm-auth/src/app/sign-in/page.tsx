@@ -2,6 +2,7 @@
 
 import { AuthForm } from "../auth-form";
 
+// @uxid examples/farm-auth/src/app/sign-in/page::SignInPage
 export default function SignInPage() {
   return (
     <main className="page-shell">

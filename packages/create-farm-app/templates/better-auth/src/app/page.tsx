@@ -1,6 +1,7 @@
 import { ResourceLinks } from "../components/resource-links";
 import { getServerSession } from "../lib/session";
 
+// @uxid packages/create-farm-app/templates/better-auth/src/app/page::HomePage
 export default async function HomePage() {
   const session = await getServerSession();
 

@@ -123,6 +123,7 @@ export type BoxProps = {
 };
 
 /** A box's three faces the camera can see: the front (+y), the right side (+x), and the top. */
+// @uxid docs/src/components/iso/scene::Box
 export function Box({ x: [x0, x1], y: [y0, y1], z: [z0, z1], className }: BoxProps) {
   const { points } = useLens();
   return (
@@ -165,6 +166,7 @@ export type RoundBoxProps = BoxProps & { r: number; children?: ReactNode; style?
  * top. The visible side is the outline's near arc, between its leftmost and
  * rightmost points on screen.
  */
+// @uxid docs/src/components/iso/scene::RoundBox
 export function RoundBox({ x, y, z: [z0, z1], r, className, children, style }: RoundBoxProps) {
   const { points, across, depth } = useLens();
   const outline = roundRect(x, y, r);
@@ -202,6 +204,7 @@ export function RoundBox({ x, y, z: [z0, z1], r, className, children, style }: R
 }
 
 /** Open lines through world points. */
+// @uxid docs/src/components/iso/scene::Line
 export function Line({
   lines,
   className,
@@ -216,12 +219,14 @@ export function Line({
 }
 
 /** A closed outline through world points. */
+// @uxid docs/src/components/iso/scene::Poly
 export function Poly({ corners, className }: { corners: Point3[]; className?: string }) {
   const { points } = useLens();
   return <polygon className={className} points={points(corners)} />;
 }
 
 /** A rounded outline lying flat at height z: an inset on a top, a footprint on the ground. */
+// @uxid docs/src/components/iso/scene::Inset
 export function Inset({
   x,
   y,
@@ -244,6 +249,7 @@ export function Inset({
 }
 
 /** A face-on rectangle standing on the plane y = `y`. */
+// @uxid docs/src/components/iso/scene::Panel
 export function Panel({
   x: [x0, x1],
   y,
@@ -269,6 +275,7 @@ export function Panel({
 }
 
 /** A circle lying flat at height z. */
+// @uxid docs/src/components/iso/scene::Dot
 export function Dot({
   at: [x, y, z],
   r,
@@ -295,6 +302,7 @@ export function Dot({
 }
 
 /** Short marks every `every` units along x or y, like a ruler's. */
+// @uxid docs/src/components/iso/scene::Ticks
 export function Ticks({
   from,
   to,
@@ -337,6 +345,7 @@ export type Face = "top" | "front";
  * as the camera levels off and tops turn edge-on. `size` is in drawing units;
  * the stylesheet scales it up a little on narrow screens.
  */
+// @uxid docs/src/components/iso/scene::Print
 export function Print({
   at: [x, y, z],
   face = "front",
@@ -367,6 +376,7 @@ export function Print({
 }
 
 /** The bright cube that stands for whatever is moving: a deploy, a request, a reply. */
+// @uxid docs/src/components/iso/scene::Packet
 export function Packet({ at: [x, y, z] }: { at: Point3 }) {
   return (
     <RoundBox
@@ -422,6 +432,7 @@ export function elbowed(line: Point2[], radius = 6): string {
  * along `route` (on screen, in view units) as `drawn` runs from 0 to 1, and
  * once it lands, an end mark and the label beside it.
  */
+// @uxid docs/src/components/iso/scene::Callout
 export function Callout({
   route,
   drawn,
@@ -572,6 +583,7 @@ export function useLoop(
 export type View = [number, number, number, number];
 
 /** Small rounded feet under a plate's corners, drawn before the plate itself. */
+// @uxid docs/src/components/iso/scene::Feet
 export function Feet({ at, z }: { at: Point2[]; z: Point2 }) {
   return (
     <>
@@ -589,6 +601,7 @@ export function Feet({ at, z }: { at: Point2[]; z: Point2 }) {
 }
 
 /** Screw heads in a plate's corners. */
+// @uxid docs/src/components/iso/scene::Screws
 export function Screws({ at, z }: { at: Point2[]; z: number }) {
   return (
     <>

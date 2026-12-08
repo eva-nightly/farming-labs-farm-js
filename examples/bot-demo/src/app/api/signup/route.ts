@@ -1,5 +1,6 @@
 import { verifyBot } from "@farm.js/bot/server";
 
+// @uxid examples/bot-demo/src/app/api/signup/route::POST
 export async function POST(request: Request) {
   const form = await request.formData();
   const check = await verifyBot(form);

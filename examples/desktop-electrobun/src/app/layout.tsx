@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "A Farm.js app running as a desktop app with Electrobun",
 };
 
+// @uxid examples/desktop-electrobun/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return (
     <html lang="en">

@@ -1,6 +1,7 @@
 import "./globals.css";
 import type { LayoutProps } from "@farm.js/core";
 
+// @uxid examples/auth0-integration/src/app/layout::Layout
 export default function Layout({ children }: LayoutProps) {
   return <div data-example="auth0">{children}</div>;
 }

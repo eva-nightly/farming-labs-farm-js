@@ -305,6 +305,7 @@ function formatDate(value: Date | null | undefined): string {
   }).format(value);
 }
 
+// @uxid docs/src/app/telemetry/page::PageRails
 function PageRails() {
   return (
     <div className="pointer-events-none fixed inset-0 hidden lg:block" aria-hidden="true">
@@ -314,6 +315,7 @@ function PageRails() {
   );
 }
 
+// @uxid docs/src/app/telemetry/page::StatCard
 function StatCard({
   label,
   value,
@@ -341,6 +343,7 @@ function StatCard({
   );
 }
 
+// @uxid docs/src/app/telemetry/page::GroupTable
 function GroupTable({ title, rows }: { title: string; rows: GroupCount[] }) {
   return (
     <section className="border border-white/10 bg-black">
@@ -388,6 +391,7 @@ function GroupTable({ title, rows }: { title: string; rows: GroupCount[] }) {
   );
 }
 
+// @uxid docs/src/app/telemetry/page::ProductionSitesTable
 function ProductionSitesTable({ sites }: { sites: ProductionSite[] }) {
   return (
     <section className="border border-white/10 bg-black">
@@ -422,7 +426,7 @@ function ProductionSitesTable({ sites }: { sites: ProductionSite[] }) {
               sites.map((site) => (
                 <tr key={site.id}>
                   <td className="px-4 py-2.5 font-mono text-xs">
-                    <a
+                    <a /* @uxid docs/src/app/telemetry/page::ProductionSitesTable.link */
                       href={site.url}
                       target="_blank"
                       rel="noreferrer"
@@ -460,6 +464,7 @@ function ProductionSitesTable({ sites }: { sites: ProductionSite[] }) {
   );
 }
 
+// @uxid docs/src/app/telemetry/page::StatusPanel
 function StatusPanel({ data }: { data: Exclude<TelemetryData, { status: "ready" }> }) {
   return (
     <main className="relative flex min-h-dvh items-center justify-center overflow-hidden bg-black px-5 py-16 text-white">
@@ -478,6 +483,7 @@ function StatusPanel({ data }: { data: Exclude<TelemetryData, { status: "ready" 
   );
 }
 
+// @uxid docs/src/app/telemetry/page::AccessPanel
 function AccessPanel({ error }: { error?: string }) {
   const message =
     error === "rate-limited"
@@ -499,14 +505,14 @@ function AccessPanel({ error }: { error?: string }) {
         <p className="mt-3 text-sm text-white/55">
           Enter the server-side dashboard token to open anonymous product-health metrics.
         </p>
-        <form action="/api/telemetry/dashboard/session" method="post" className="mt-6">
-          <label
+        <form /* @uxid docs/src/app/telemetry/page::AccessPanel.form */ action="/api/telemetry/dashboard/session" method="post" className="mt-6">
+          <label /* @uxid docs/src/app/telemetry/page::AccessPanel.label */
             htmlFor="telemetry-dashboard-token"
             className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/45"
           >
             Dashboard token
           </label>
-          <input
+          <input /* @uxid docs/src/app/telemetry/page::AccessPanel.password */
             id="telemetry-dashboard-token"
             name="token"
             type="password"
@@ -515,11 +521,11 @@ function AccessPanel({ error }: { error?: string }) {
             className="mt-2 h-11 w-full border border-white/15 bg-black px-3 font-mono text-sm text-white outline-none transition-colors focus:border-white/45"
           />
           {message ? (
-            <p role="alert" className="mt-3 text-xs text-[#fca5a5]/80">
+            <p /* @uxid docs/src/app/telemetry/page::AccessPanel.p */ role="alert" className="mt-3 text-xs text-[#fca5a5]/80">
               {message}
             </p>
           ) : null}
-          <button
+          <button /* @uxid docs/src/app/telemetry/page::AccessPanel.button */
             type="submit"
             className="mt-4 h-10 w-full border border-white bg-white px-4 font-mono text-xs font-medium uppercase tracking-[0.14em] text-black transition-colors hover:bg-white/85 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           >
@@ -535,6 +541,7 @@ function AccessPanel({ error }: { error?: string }) {
   );
 }
 
+// @uxid docs/src/app/telemetry/page::TelemetryPage
 export default async function TelemetryPage({ searchParams }: TelemetryPageProps) {
   const params = (await searchParams) ?? {};
   if (!hasDashboardAccess()) return <AccessPanel error={first(params.error)} />;
@@ -566,9 +573,9 @@ export default async function TelemetryPage({ searchParams }: TelemetryPageProps
               Refreshed {formatDate(new Date())}
             </p>
             {process.env.FARM_TELEMETRY_DASHBOARD_TOKEN ? (
-              <form action="/api/telemetry/dashboard/session" method="post">
-                <input type="hidden" name="action" value="logout" />
-                <button
+              <form /* @uxid docs/src/app/telemetry/page::TelemetryPage.form */ action="/api/telemetry/dashboard/session" method="post">
+                <input /* @uxid docs/src/app/telemetry/page::TelemetryPage.hidden */ type="hidden" name="action" value="logout" />
+                <button /* @uxid docs/src/app/telemetry/page::TelemetryPage.button */
                   type="submit"
                   className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/40 underline decoration-white/20 underline-offset-4 hover:text-white"
                 >

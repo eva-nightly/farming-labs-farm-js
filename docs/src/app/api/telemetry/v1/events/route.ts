@@ -81,6 +81,7 @@ type TelemetryEvent = z.infer<typeof telemetryEventSchema>;
 
 let lastPruneAt = 0;
 
+// @uxid docs/src/app/api/telemetry/v1/events/route::json
 function json(body: Record<string, unknown>, status: number): Response {
   return Response.json(body, {
     status,
@@ -91,10 +92,12 @@ function json(body: Record<string, unknown>, status: number): Response {
   });
 }
 
+// @uxid docs/src/app/api/telemetry/v1/events/route::identityHash
 function identityHash(anonymousId: string, salt: string): string {
   return createHmac("sha256", salt).update(anonymousId).digest("hex");
 }
 
+// @uxid docs/src/app/api/telemetry/v1/events/route::retentionDays
 function retentionDays(): number {
   const configured = Number.parseInt(process.env.FARM_TELEMETRY_RETENTION_DAYS || "", 10);
   return Number.isFinite(configured) && configured >= 1 && configured <= 3_650
@@ -102,6 +105,7 @@ function retentionDays(): number {
     : DEFAULT_RETENTION_DAYS;
 }
 
+// @uxid docs/src/app/api/telemetry/v1/events/route::pruneExpiredEvents
 async function pruneExpiredEvents(prisma: Awaited<ReturnType<typeof getPrisma>>): Promise<void> {
   const now = Date.now();
   if (now - lastPruneAt < PRUNE_INTERVAL_MS) return;
@@ -114,6 +118,7 @@ async function pruneExpiredEvents(prisma: Awaited<ReturnType<typeof getPrisma>>)
   }
 }
 
+// @uxid docs/src/app/api/telemetry/v1/events/route::databaseRecord
 function databaseRecord(event: TelemetryEvent, hash: string) {
   return {
     eventId: event.eventId,
@@ -139,6 +144,7 @@ function databaseRecord(event: TelemetryEvent, hash: string) {
 
 import { readTextWithLimit } from "../../../../../lib/request-body";
 
+// @uxid docs/src/app/api/telemetry/v1/events/route::POST
 export async function POST(request: Request): Promise<Response> {
   if (!takeRateLimit("global", GLOBAL_RATE_LIMIT)) {
     return json({ ok: false, error: "rate_limited" }, 429);

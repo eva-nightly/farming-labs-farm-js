@@ -1,5 +1,6 @@
 import { TableRowIsland } from "../../components/table-row-island";
 
+// @uxid examples/isolated-hydration/src/app/table/page::TablePage
 export default function TablePage() {
   return (
     <main>

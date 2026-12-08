@@ -4,6 +4,7 @@ export const metadata = {
   description: "Direct DOM updates for components that Farm can prove safe.",
 };
 
+// @uxid examples/search-demo/src/app/guides/compiler/page::CompilerPage
 export default function CompilerPage() {
   return (
     <main className="article" data-pagefind-body data-pagefind-filter="section:Guides">
@@ -18,7 +19,7 @@ export default function CompilerPage() {
         The compiler verifies ownership before patching. Refs, effects, and ambiguous expressions
         fall back instead of changing application behavior for a benchmark result.
       </p>
-      <a className="back-link" href="/">← Back to search</a>
+      <a /* @uxid examples/search-demo/src/app/guides/compiler/page::CompilerPage.link */ className="back-link" href="/">← Back to search</a>
     </main>
   );
 }

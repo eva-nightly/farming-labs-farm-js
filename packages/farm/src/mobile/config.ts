@@ -401,6 +401,7 @@ const PERMISSION_SPECS: PermissionSpecs<FarmMobilePermissionsConfig> = {
 function checkPermissionRules(name: string, entry: Record<string, unknown>): string | undefined {
   if (name !== "bluetooth") return undefined;
   if (entry.scan === false && entry.connect === false && entry.advertise !== true) {
+    // @uxid packages/farm/src/mobile/config::checkPermissionRules.prompt
     return "scan, connect and advertise are all off, so it declares nothing. Turn one on or leave bluetooth out.";
   }
   if (entry.neverForLocation === true && entry.scan === false) {

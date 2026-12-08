@@ -322,6 +322,7 @@ function bubbles(
 
 const agents: FigureSpec = {
   duration: 8.2,
+  // @uxid docs/src/components/blog/figure-scripts::agents.label
   label:
     "The app's chat runs on Eve, then on Cloudflare Agents after a one-line config change; each runtime answers by calling a tool",
   panels: [
@@ -849,6 +850,7 @@ const agentsCode: FigureSpec = {
   duration: 8.8,
   stage: { w: 760, h: 28 + A_H },
   source: `${EVE_LINES.join("\n")}\n\n${CF_LINES.join("\n")}`,
+  // @uxid docs/src/components/blog/figure-scripts::agentsCode.label
   label:
     "The Eve config runs the chat on Eve; switching to the Cloudflare Agents config runs the same chat on Cloudflare, each answering through a tool",
   panels: [
@@ -1198,6 +1200,7 @@ const forkDuration = BEAT + PULSE + BEAT + 2 * 0.35 + PULSE + BEAT + HOLD;
 const agentsFlow: FigureSpec = {
   duration: forkDuration,
   stage: { w: 660, h: 250 },
+  // @uxid docs/src/components/blog/figure-scripts::agentsFlow.label
   label:
     "Your app sends every request through Farm.js, which routes it on the same origin to your agents, your MCP tools, and your agent-readable site",
   panels: [
@@ -1333,6 +1336,7 @@ const DEPLOYED: [GlyphKey, string, string, string][] = [
 const agentsDeploy: FigureSpec = {
   duration: 1 + 3 * BEAT + HOLD,
   stage: CARD,
+  // @uxid docs/src/components/blog/figure-scripts::agentsDeploy.label
   label:
     "Your deployed agents and MCP server in one list with latency and status; a new agent finishes deploying and goes live",
   panels: [{ id: "list", x: 0, y: 0, ...CARD, title: "Deployments" }],
@@ -1377,6 +1381,7 @@ const LANE = (i: number) => 20 + i * 78; // top of each client / server pill
 const agentsConnect: FigureSpec = {
   duration: 0.6 + 2 * 0.3 + PULSE + BEAT + 2 * 0.3 + PULSE + BEAT + HOLD,
   stage: CARD,
+  // @uxid docs/src/components/blog/figure-scripts::agentsConnect.label
   label:
     "Three compatible clients connect to one gateway tool, which orchestrates the MCP servers behind it on each client's behalf",
   panels: [
@@ -1477,6 +1482,7 @@ const agentsConnect: FigureSpec = {
 const agentsSite: FigureSpec = {
   duration: 0.6 + PULSE + BEAT + PULSE + 4 * 0.3 + HOLD,
   stage: CARD,
+  // @uxid docs/src/components/blog/figure-scripts::agentsSite.label
   label:
     "An agent asks your site for /pricing as Markdown and receives the same content a person reads",
   panels: [
@@ -1557,6 +1563,7 @@ const TRACE: [GlyphKey, string, string, string, number][] = [
 const agentsObserve: FigureSpec = {
   duration: 0.4 + TRACE.length * BEAT + HOLD,
   stage: CARD,
+  // @uxid docs/src/components/blog/figure-scripts::agentsObserve.label
   label:
     "One agent run traced end to end: the request, the model, and each tool call with its result and duration",
   panels: [{ id: "run", x: 0, y: 0, ...CARD, title: "Run · support" }],
@@ -1720,6 +1727,7 @@ const agentScan: FigureSpec = {
   duration: 0.4 + SCAN_ROWS.length * BEAT + HOLD,
   // Six rows need the extra height on phones, where type stops shrinking with the stage.
   stage: { w: 440, h: 370 },
+  // @uxid docs/src/components/blog/figure-scripts::agentScan.label
   label:
     "Share of docs pages that answer Accept: text/markdown with Markdown, by category: AI companies 82%, hosting 75%, databases 71%, SaaS 70%, frameworks 38%, build tools 22%",
   panels: [{ id: "scan", x: 0, y: 0, w: 440, h: 370, title: "Accept: text/markdown · 105 sites" }],
@@ -2216,6 +2224,7 @@ const ACT_LINES: [string, string][] = [
 const agentLayers: FigureSpec = {
   duration: 0.5 + BEAT * 0.6 + PULSE + 4 * 0.3 + 0.6 + HOLD,
   stage: { w: 440, h: 258 },
+  // @uxid docs/src/components/blog/figure-scripts::agentLayers.label
   label:
     "One origin answers an agent twice: the page as Markdown it can read, and a typed tool it can call",
   panels: [
@@ -2295,6 +2304,7 @@ const READER_RESULTS = ["not found", "", "", ""];
 const WRITER_RESULTS = ["2 tools", "demo-writer", "valid", "project-3"];
 const agentAuthorize: FigureSpec = {
   duration: 0.6 + PULSE + CALL_STEPS.length * BEAT + HOLD,
+  // @uxid docs/src/components/blog/figure-scripts::agentAuthorize.label
   label:
     "One tools/call for create_project: the reader is refused at authorization, and the writer runs the route's own middleware, schema, and handler",
   panels: [
@@ -3483,6 +3493,7 @@ const awRow = (side: AwSide, i: number, t: number) => {
 const agentWebsite: FigureSpec = {
   duration: AW_END + 0.6,
   stage: AW_STAGE,
+  // @uxid docs/src/components/blog/figure-scripts::agentWebsite.label
   label:
     "An agent and a website wired into the same three things in one app. Maya approves the refund run, its refund step calls the refundOrder server function, withCaller reads maya, and the build serves the call at /api/agent, so the order is refunded. When Maya then clicks Refund on the order page, the same refundOrder answers already refunded, withCaller again reads maya, and the same build serves the page at /",
   panels: [

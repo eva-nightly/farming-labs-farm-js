@@ -4,6 +4,7 @@ import { navigateTo } from "@farm.js/core/client";
 import { useState } from "react";
 import { apiClient } from "../../../../lib/api";
 
+// @uxid examples/mobile/src/app/(styled)/notes/new/new-note-form::NewNoteForm
 export function NewNoteForm() {
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -28,17 +29,17 @@ export function NewNoteForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} data-testid="note-form">
-      <label>
+    <form /* @uxid examples/mobile/src/app/(styled)/notes/new/new-note-form::NewNoteForm.form */ onSubmit={onSubmit} data-testid="note-form">
+      <label /* @uxid examples/mobile/src/app/(styled)/notes/new/new-note-form::NewNoteForm.label */>
         Title
-        <input name="title" required maxLength={120} autoComplete="off" />
+        <input /* @uxid examples/mobile/src/app/(styled)/notes/new/new-note-form::NewNoteForm.title */ name="title" required maxLength={120} autoComplete="off" />
       </label>
-      <label>
+      <label /* @uxid examples/mobile/src/app/(styled)/notes/new/new-note-form::NewNoteForm.label-2 */>
         Body
-        <textarea name="body" maxLength={4000} />
+        <textarea /* @uxid examples/mobile/src/app/(styled)/notes/new/new-note-form::NewNoteForm.textarea */ name="body" maxLength={4000} />
       </label>
       {error ? <p className="error">{error}</p> : null}
-      <button className="button" type="submit" disabled={pending}>
+      <button /* @uxid examples/mobile/src/app/(styled)/notes/new/new-note-form::NewNoteForm.button */ className="button" type="submit" disabled={pending}>
         {pending ? "Saving" : "Save"}
       </button>
     </form>

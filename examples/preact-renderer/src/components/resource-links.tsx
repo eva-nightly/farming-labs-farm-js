@@ -2,6 +2,7 @@ interface ResourceLinksProps {
   className?: string;
 }
 
+// @uxid examples/preact-renderer/src/components/resource-links::DocsIcon
 function DocsIcon() {
   return (
     <svg
@@ -19,6 +20,7 @@ function DocsIcon() {
   );
 }
 
+// @uxid examples/preact-renderer/src/components/resource-links::GitHubIcon
 function GitHubIcon() {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -27,15 +29,16 @@ function GitHubIcon() {
   );
 }
 
+// @uxid examples/preact-renderer/src/components/resource-links::ResourceLinks
 export function ResourceLinks({ className = "" }: ResourceLinksProps) {
   return (
     <nav className={className} aria-label="Project resources">
-      <a href="https://farmjs.dev/docs/renderers/preact">
+      <a /* @uxid examples/preact-renderer/src/components/resource-links::ResourceLinks.link */ href="https://farmjs.dev/docs/renderers/preact">
         <DocsIcon />
         <span>Docs</span>
       </a>
       <span aria-hidden="true">/</span>
-      <a href="https://github.com/farming-labs/farm.js/tree/main/examples/preact-renderer">
+      <a /* @uxid examples/preact-renderer/src/components/resource-links::ResourceLinks.link-2 */ href="https://github.com/farming-labs/farm.js/tree/main/examples/preact-renderer">
         <GitHubIcon />
         <span>GitHub</span>
       </a>

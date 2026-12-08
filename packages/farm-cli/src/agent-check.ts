@@ -274,6 +274,7 @@ function checkOrganization(html: Probe, add: (check: FarmDoctorCheck) => void): 
     ].filter((field): field is string => field !== undefined);
   const nodes = organizations(html.body).sort((a, b) => missing(a).length - missing(b).length);
   const gaps = nodes[0] ? missing(nodes[0]) : undefined;
+  // @uxid packages/farm-cli/src/agent-check::action
   const action =
     'Describe who runs the site: agent: { jsonLd: { type: "Organization", properties: { contactPoint, address } } } in farm.config.';
   add(

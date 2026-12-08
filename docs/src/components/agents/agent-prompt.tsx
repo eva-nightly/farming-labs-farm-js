@@ -9,6 +9,7 @@ import { Check, Copy } from "../icons";
  * connects the app to Farm.js Infra with the CLI. `farm login` refuses to sign in without an
  * interactive terminal, so the user runs it and the agent takes over from `farm whoami`.
  */
+// @uxid docs/src/components/agents/agent-prompt::AGENT_SETUP_PROMPT
 export const AGENT_SETUP_PROMPT = [
   "Farm.js is the full-stack framework for the web and agents. Connect this project to Farm.js Infra with the Farm.js CLI: sign in, get an API key, and use it on the app.",
   "Before running anything:",
@@ -51,6 +52,7 @@ const labels = {
 } as const;
 
 /** Copies the setup prompt. The label states share one grid cell, so the button never resizes. */
+// @uxid docs/src/components/agents/agent-prompt::AgentPromptButton
 export function AgentPromptButton() {
   const [state, setState] = useState<keyof typeof labels>("idle");
   const resetTimer = useRef<number | undefined>(undefined);
@@ -66,7 +68,7 @@ export function AgentPromptButton() {
   const StateIcon = state === "copied" ? Check : Copy;
 
   return (
-    <button
+    <button /* @uxid docs/src/components/agents/agent-prompt::AgentPromptButton.button */
       aria-label={
         state === "idle" ? "Copy agent prompt for Claude Code, Codex, or Cursor" : labels[state]
       }

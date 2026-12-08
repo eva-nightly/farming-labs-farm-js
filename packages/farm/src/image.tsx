@@ -39,6 +39,7 @@ export function getImageProps(input: ImageProps): ImagePropsResult {
   return { props: attributes as ImgHTMLAttributes<HTMLImageElement> };
 }
 
+// @uxid packages/farm/src/image::Image
 export const Image = forwardRef<HTMLImageElement, ImageProps>(function Image(input, ref) {
   const { props } = getImageProps(input);
 

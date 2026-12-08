@@ -6,13 +6,14 @@ interface Row {
   label: string;
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-structural-append-map::StructuralAppendMapTable
 export function StructuralAppendMapTable() {
   const [rows, setRows] = useState<Row[]>(
     Array.from({ length: 1_000 }, (_, id) => ({ id, label: `Row ${id}` })),
   );
   return (
     <main>
-      <button
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-structural-append-map::StructuralAppendMapTable.button */
         onClick={() => {
           setRows((current) => current.slice(1));
           setRows((current) =>

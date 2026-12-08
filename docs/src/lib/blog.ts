@@ -67,7 +67,9 @@ export const launchSections = [
 
 export const agentNativePost: BlogPost = {
   href: "/blog/agent-native",
+  // @uxid docs/src/lib/blog::agentNativePost.title
   title: "Making your site agent-native",
+  // @uxid docs/src/lib/blog::agentNativePost.description
   description: "Four layers an agent meets at your origin, and the two most sites never reach.",
   ...AUTHOR,
   date: "Nov 2026",
@@ -134,7 +136,9 @@ export const nativeInternalsSections = [
 
 export const agentScanPost: BlogPost = {
   href: "/blog/agent-markdown-scan",
+  // @uxid docs/src/lib/blog::agentScanPost.title
   title: "I asked 105 developer sites for Markdown. A third answered with HTML.",
+  // @uxid docs/src/lib/blog::agentScanPost.description
   description:
     "What 105 developer-tool sites send an AI agent that asks for Markdown, and why the frameworks they are built on are furthest behind.",
   ...AUTHOR,
@@ -234,7 +238,9 @@ export const releasePreviewSections = [
 
 export const durableAgentsPost: BlogPost = {
   href: "/blog/durable-agents",
+  // @uxid docs/src/lib/blog::durableAgentsPost.title
   title: "Build durable agents with Farm.js. Wait for a person, resume after a deploy.",
+  // @uxid docs/src/lib/blog::durableAgentsPost.description
   description:
     "Keep your agent framework and your web app. agent-unit saves each finished step, and Farm.js Infra can store the run, wake it on time, and collect the approval.",
   ...AUTHOR,
@@ -306,7 +312,9 @@ export const serverFnToolsSections = [
 
 export const agentWebsitePost: BlogPost = {
   href: "/blog/ship-your-agent-with-your-website",
+  // @uxid docs/src/lib/blog::agentWebsitePost.title
   title: "Ship your agent with your website. Same functions. Same auth. One deploy.",
+  // @uxid docs/src/lib/blog::agentWebsitePost.description
   description:
     "Put the agent in the app it works for. It calls the server functions your pages call, passes the same auth check, and ships in the same build.",
   ...AUTHOR,

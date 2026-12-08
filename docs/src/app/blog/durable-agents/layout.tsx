@@ -14,6 +14,7 @@ export const metadata = {
 
 const art = POST_ART[durableAgentsPost.href];
 
+// @uxid docs/src/app/blog/durable-agents/layout::DurableAgentsLayout
 export default function DurableAgentsLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

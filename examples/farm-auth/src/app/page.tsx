@@ -1,5 +1,6 @@
 "use client";
 
+// @uxid examples/farm-auth/src/app/page::Page
 export default function Page() {
   return (
     <main className="page-shell">
@@ -18,15 +19,15 @@ export default function Page() {
           <section className="card">
             <h2>Get Started</h2>
             <div className="link-grid">
-              <a className="nav-card" href="/sign-in">
+              <a /* @uxid examples/farm-auth/src/app/page::Page-10.link */ className="nav-card" href="/sign-in">
                 <strong>Sign In</strong>
                 <span>Use the Farm Auth client to create a session.</span>
               </a>
-              <a className="nav-card" href="/sign-up">
+              <a /* @uxid examples/farm-auth/src/app/page::Page-10.link-2 */ className="nav-card" href="/sign-up">
                 <strong>Sign Up</strong>
                 <span>Create a demo user and continue to the dashboard.</span>
               </a>
-              <a className="nav-card" href="/dashboard">
+              <a /* @uxid examples/farm-auth/src/app/page::Page-10.link-3 */ className="nav-card" href="/dashboard">
                 <strong>Dashboard</strong>
                 <span>Open the protected dashboard backed by session state.</span>
               </a>

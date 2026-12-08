@@ -49,6 +49,7 @@ async function getUsersWithKey(
   )) as KeyedResult<UsersListResponse>;
 }
 
+// @uxid examples/basic/src/app/api-demo-client-advanced/page::APIClientAdvancedDemo
 export default function APIClientAdvancedDemo() {
   const [usersResponse, setUsersResponse] = useState<any>(null);
   const [usersKey, setUsersKey] = useState<string>(USERS_CACHE_KEY);
@@ -232,14 +233,14 @@ export default function APIClientAdvancedDemo() {
               <code className="bg-black/40 px-1 rounded">{usersKey}</code>
             </p>
             <div className="flex flex-wrap gap-3">
-              <button
+              <button /* @uxid examples/basic/src/app/api-demo-client-advanced/page::APIClientAdvancedDemo.button */
                 onClick={() => fetchUsers('cache-first')}
                 disabled={loading === 'users'}
                 className="px-4 py-2 bg-indigo-600 rounded-lg hover:bg-indigo-500 disabled:opacity-50"
               >
                 Fetch (cache-first)
               </button>
-              <button
+              <button /* @uxid examples/basic/src/app/api-demo-client-advanced/page::APIClientAdvancedDemo.button-2 */
                 onClick={() => fetchUsers('stale-while-revalidate')}
                 disabled={loading === 'users'}
                 className="px-4 py-2 bg-slate-700 rounded-lg hover:bg-slate-600 disabled:opacity-50"
@@ -275,7 +276,7 @@ export default function APIClientAdvancedDemo() {
               Adds a user to the cached list immediately, then invalidates the query after the
               mutation resolves.
             </p>
-            <button
+            <button /* @uxid examples/basic/src/app/api-demo-client-advanced/page::APIClientAdvancedDemo.button-3 */
               onClick={createOptimisticUser}
               disabled={loading === 'create'}
               className="px-4 py-2 bg-emerald-600 rounded-lg hover:bg-emerald-500 disabled:opacity-50"
@@ -290,29 +291,29 @@ export default function APIClientAdvancedDemo() {
               PATCH/DELETE mutations mark the cached query stale; the next fetch revalidates.
             </p>
             <div className="flex flex-col gap-3">
-              <select
+              <select /* @uxid examples/basic/src/app/api-demo-client-advanced/page::APIClientAdvancedDemo.select */
                 value={selectedUserId}
                 onChange={(event) => setSelectedUserId(event.target.value)}
                 className="bg-black/40 border border-white/20 rounded-lg px-3 py-2 text-sm"
               >
                 {users.length === 0 && (
-                  <option value="">Fetch users first</option>
+                  <option /* @uxid examples/basic/src/app/api-demo-client-advanced/page::APIClientAdvancedDemo.option */ value="">Fetch users first</option>
                 )}
                 {users.map((user: any) => (
-                  <option key={user.id} value={user.id}>
+                  <option /* @uxid examples/basic/src/app/api-demo-client-advanced/page::APIClientAdvancedDemo.option-2 */ key={user.id} value={user.id}>
                     {user.name} ({user.id})
                   </option>
                 ))}
               </select>
               <div className="flex flex-wrap gap-3">
-                <button
+                <button /* @uxid examples/basic/src/app/api-demo-client-advanced/page::APIClientAdvancedDemo.button-4 */
                   onClick={patchUser}
                   disabled={loading === 'patch' || !selectedUserId}
                   className="px-4 py-2 bg-yellow-600 rounded-lg hover:bg-yellow-500 disabled:opacity-50"
                 >
                   Patch Selected
                 </button>
-                <button
+                <button /* @uxid examples/basic/src/app/api-demo-client-advanced/page::APIClientAdvancedDemo.button-5 */
                   onClick={deleteUser}
                   disabled={loading === 'delete' || !selectedUserId}
                   className="px-4 py-2 bg-red-600 rounded-lg hover:bg-red-500 disabled:opacity-50"
@@ -353,7 +354,7 @@ console.log(created.data, created.error)`}
         </section>
 
         <div className="flex justify-center">
-          <Link
+          <Link /* @uxid examples/basic/src/app/api-demo-client-advanced/page::APIClientAdvancedDemo.link */
             href="/api-demo-client"
             className="inline-flex items-center px-5 py-2 bg-white text-black rounded-lg font-semibold hover:bg-gray-200 transition-colors"
           >

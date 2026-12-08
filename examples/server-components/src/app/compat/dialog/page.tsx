@@ -4,6 +4,7 @@ import * as Dialog from "@radix-ui/react-dialog";
 // namespace.
 const { Close } = Dialog;
 
+// @uxid examples/server-components/src/app/compat/dialog/page::DialogPage
 export default function DialogPage() {
   return (
     <section>
@@ -22,7 +23,7 @@ export default function DialogPage() {
       {/* asChild: the trigger gives its props and handlers to the server-rendered button. */}
       <Dialog.Root>
         <Dialog.Trigger asChild>
-          <button type="button" className="as-child-trigger">
+          <button /* @uxid examples/server-components/src/app/compat/dialog/page::DialogPage.button */ type="button" className="as-child-trigger">
             Open as child
           </button>
         </Dialog.Trigger>

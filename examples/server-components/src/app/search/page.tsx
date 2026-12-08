@@ -1,6 +1,7 @@
 import type { PageProps } from "@farm.js/core";
 
 // The query read without await, as an RSC page does, and with it, as Farm's contract types it.
+// @uxid examples/server-components/src/app/search/page::SearchPage
 export default async function SearchPage({ searchParams }: PageProps) {
   const awaited = await searchParams;
   return (

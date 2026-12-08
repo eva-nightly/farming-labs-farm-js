@@ -10,6 +10,7 @@ import { runAgentCheck, useAgentCheck } from "./check-store";
  * /api/agents/check, which redirects back here with `?url=` and the report (or with `?error=`).
  * `?url=` prefills it.
  */
+// @uxid docs/src/components/agents/check-form::AgentCheckForm
 export function AgentCheckForm() {
   const search = useSearchParams();
   const check = useAgentCheck();
@@ -27,7 +28,7 @@ export function AgentCheckForm() {
   const label = busy ? "Checking…" : "Run the check";
 
   return (
-    <form
+    <form /* @uxid docs/src/components/agents/check-form::AgentCheckForm.form */
       className="agent-waitlist agent-check-form"
       action="/api/agents/check"
       method="post"
@@ -40,9 +41,9 @@ export function AgentCheckForm() {
         void runAgentCheck(url);
       }}
     >
-      <label htmlFor="agent-check-url">Website address</label>
+      <label /* @uxid docs/src/components/agents/check-form::AgentCheckForm.label */ htmlFor="agent-check-url">Website address</label>
       <div className="agent-waitlist-row">
-        <input
+        <input /* @uxid docs/src/components/agents/check-form::AgentCheckForm.url */
           key={prefill}
           id="agent-check-url"
           name="url"
@@ -58,7 +59,7 @@ export function AgentCheckForm() {
           readOnly={busy}
           aria-describedby="agent-check-status"
         />
-        <button aria-label={label} type="submit" disabled={busy}>
+        <button /* @uxid docs/src/components/agents/check-form::AgentCheckForm.button */ aria-label={label} type="submit" disabled={busy}>
           <span className="agent-waitlist-button-content">
             <span className="agent-waitlist-loader" aria-hidden="true">
               {Array.from({ length: 9 }, (_, index) => (
@@ -78,7 +79,7 @@ export function AgentCheckForm() {
           </span>
         </button>
       </div>
-      <p
+      <p /* @uxid docs/src/components/agents/check-form::AgentCheckForm.p */
         id="agent-check-status"
         className="agent-waitlist-status"
         role="status"

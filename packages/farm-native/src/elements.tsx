@@ -355,6 +355,7 @@ function boxChildren(children: ReactNode, text: Style): ReactNode[] {
   return out;
 }
 
+// @uxid packages/farm-native/src/elements::Box
 function Box({
   tag,
   props,
@@ -378,7 +379,7 @@ function Box({
   );
   if (typeof props.onClick === "function") {
     return (
-      <Pressable
+      <Pressable /* @uxid packages/farm-native/src/elements::Box-2.pressable */
         {...accessibility(props)}
         style={style}
         onPress={(event) => props.onClick(domEvent("click", {}, event))}
@@ -394,6 +395,7 @@ function Box({
   );
 }
 
+// @uxid packages/farm-native/src/elements::TextElement
 function TextElement({ tag, props }: { tag: string; props: Props }) {
   const inherited = useContext(InheritedText);
   const inText = useContext(InText);
@@ -402,7 +404,7 @@ function TextElement({ tag, props }: { tag: string; props: Props }) {
     typeof props.onClick === "function" ? () => props.onClick(domEvent("click", {})) : undefined;
   if (tag === "br") return <Text>{"\n"}</Text>;
   return (
-    <Text
+    <Text /* @uxid packages/farm-native/src/elements::TextElement.text */
       {...accessibility(props)}
       style={resolveLineHeight(inText ? style : { ...inherited, ...style }) as TextStyle}
       onPress={onPress}
@@ -412,6 +414,7 @@ function TextElement({ tag, props }: { tag: string; props: Props }) {
   );
 }
 
+// @uxid packages/farm-native/src/elements::Anchor
 function Anchor(props: Props) {
   const navigate = useNavigate();
   const inText = useContext(InText);
@@ -427,7 +430,7 @@ function Anchor(props: Props) {
   const style = useOwn("a", props);
   if (inText || Children.toArray(props.children).every(isInline)) {
     return (
-      <Text
+      <Text /* @uxid packages/farm-native/src/elements::Anchor.text */
         {...accessibility(props)}
         accessibilityRole="link"
         style={resolveLineHeight(inText ? style : { ...inherited, ...style }) as TextStyle}
@@ -440,7 +443,7 @@ function Anchor(props: Props) {
   const { box, text } = split(style);
   const textStyle = { ...inherited, ...text };
   return (
-    <Pressable
+    <Pressable /* @uxid packages/farm-native/src/elements::Anchor.pressable */
       {...accessibility(props)}
       accessibilityRole="link"
       style={box as ViewStyle}
@@ -456,16 +459,18 @@ function Anchor(props: Props) {
 }
 
 /** `Link` from `@farm.js/core/client`: an anchor that navigates through the shell. */
+// @uxid packages/farm-native/src/elements::Link
 export function Link(props: Props) {
   return <Anchor {...props} />;
 }
 
+// @uxid packages/farm-native/src/elements::Button
 function Button(props: Props) {
   const inFlex = useContext(InFlex);
   const { box, text } = split(useOwn("button", props));
   const textStyle = { ...CONTROL_TEXT, ...text };
   return (
-    <Pressable
+    <Pressable /* @uxid packages/farm-native/src/elements::Button.pressable */
       {...accessibility(props)}
       accessibilityRole="button"
       disabled={props.disabled === true}
@@ -487,6 +492,7 @@ const KEYBOARDS: Record<string, string> = {
   url: "url",
 };
 
+// @uxid packages/farm-native/src/elements::Field
 function Field({ tag, props }: { tag: "input" | "textarea"; props: Props }) {
   const style = useOwn(tag, props);
   const type = typeof props.type === "string" ? props.type : "text";
@@ -496,7 +502,7 @@ function Field({ tag, props }: { tag: "input" | "textarea"; props: Props }) {
     props.onInput?.(event);
   };
   return (
-    <TextInput
+    <TextInput /* @uxid packages/farm-native/src/elements::Field.textinput */
       {...accessibility(props)}
       // Form controls take no font or color from the page unless its CSS sets them.
       style={resolveLineHeight(style) as TextStyle}
@@ -535,6 +541,7 @@ function useNaturalSize(uri: string, known: boolean): { width: number; height: n
   return size;
 }
 
+// @uxid packages/farm-native/src/elements::Img
 function Img(props: Props) {
   const screen = useContext(FarmScreenContext);
   const src = typeof props.src === "string" ? props.src : "";
@@ -544,7 +551,7 @@ function Img(props: Props) {
   const height = style.height ?? px(props.height);
   const natural = useNaturalSize(uri, width !== undefined && height !== undefined);
   return (
-    <Image
+    <Image /* @uxid packages/farm-native/src/elements::Img.image */
       {...accessibility(props)}
       accessibilityLabel={typeof props.alt === "string" ? props.alt : undefined}
       source={{ uri }}
@@ -562,6 +569,7 @@ function Img(props: Props) {
   );
 }
 
+// @uxid packages/farm-native/src/elements::List
 function List({ tag, props }: { tag: "ul" | "ol"; props: Props }) {
   const items = Children.toArray(props.children);
   return (
@@ -580,6 +588,7 @@ function List({ tag, props }: { tag: "ul" | "ol"; props: Props }) {
   );
 }
 
+// @uxid packages/farm-native/src/elements::Item
 function Item(props: Props) {
   const marker = useContext(ListMarker);
   const inherited = useContext(InheritedText);
@@ -643,6 +652,7 @@ const SIDES = ["Top", "Right", "Bottom", "Left"] as const;
  * Farm's emitter resolves), over the browser's white canvas, black text, and 8px margin. Dark
  * rules apply when the device is in dark mode.
  */
+// @uxid packages/farm-native/src/elements::FarmDomScreen
 export function FarmDomScreen({
   children,
   sheet = {},

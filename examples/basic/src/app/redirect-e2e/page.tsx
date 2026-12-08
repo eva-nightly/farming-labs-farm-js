@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "@farm.js/core/client";
 
+// @uxid examples/basic/src/app/redirect-e2e/page::RedirectE2EPage
 export default function RedirectE2EPage() {
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => setHydrated(true), []);
@@ -13,13 +14,13 @@ export default function RedirectE2EPage() {
       <p data-testid="hydrated">{hydrated ? "yes" : "no"}</p>
       <ul className="space-y-2">
         <li>
-          <Link href="/redirect-e2e/render">Page redirect</Link>
+          <Link /* @uxid examples/basic/src/app/redirect-e2e/page::RedirectE2EPage.link */ href="/redirect-e2e/render">Page redirect</Link>
         </li>
         <li>
-          <Link href="/redirect-e2e/async">Async page redirect</Link>
+          <Link /* @uxid examples/basic/src/app/redirect-e2e/page::RedirectE2EPage.link-2 */ href="/redirect-e2e/async">Async page redirect</Link>
         </li>
         <li>
-          <Link href="/redirect-e2e/guarded">Middleware redirect</Link>
+          <Link /* @uxid examples/basic/src/app/redirect-e2e/page::RedirectE2EPage.link-3 */ href="/redirect-e2e/guarded">Middleware redirect</Link>
         </li>
       </ul>
     </section>

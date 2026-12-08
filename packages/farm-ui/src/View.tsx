@@ -26,9 +26,10 @@ export interface ViewProps extends BoxStyleProps {
  * native), so `direction`, `gap`, `align` and `justify` behave the same here
  * and on a native screen.
  */
+// @uxid packages/farm-ui/src/View::View
 export function View({ children, className, id, role, as: Tag = "div", ...style }: ViewProps) {
   return (
-    <Tag
+    <Tag /* @uxid packages/farm-ui/src/View::View-2.tag */
       className={className}
       id={id}
       role={role}

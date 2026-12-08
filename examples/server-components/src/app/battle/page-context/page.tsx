@@ -1,6 +1,7 @@
 import { ThemeLabel, ThemeProvider, ThemeToggle } from "../../../components/theme";
 
 // The provider sits in the page, not a layout, with server output between it and its consumers.
+// @uxid examples/server-components/src/app/battle/page-context/page::PageContextPage
 export default function PageContextPage() {
   return (
     <section>

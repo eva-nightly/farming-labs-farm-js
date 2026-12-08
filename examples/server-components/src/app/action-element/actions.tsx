@@ -1,6 +1,7 @@
 "use server";
 import { Counter } from "../../components/counter";
 
+// @uxid examples/server-components/src/app/action-element/actions::Total
 async function Total({ items }: { items: number }) {
   await new Promise((resolve) => setTimeout(resolve, 10));
   return <strong>{items} items</strong>;

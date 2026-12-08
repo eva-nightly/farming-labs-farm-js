@@ -60,6 +60,7 @@ const RAIL_Y = ["0", "100%"];
 const THREADS = Array.from({ length: 15 }, (_, index) => (28 * index) / 14);
 
 /** The woven threads. The lit copy sits on top, and blog.css slides a band of light across it. */
+// @uxid docs/src/components/blog/integration-artwork::Weave
 function Weave({ lit = false }: { lit?: boolean }) {
   return (
     <svg
@@ -84,6 +85,7 @@ const PIPELINE = ["farm.config.ts", "farm build", ".farm/.output"];
  * motion: a beam runs the bottom rail, a band of light flows through the threads from one mark to
  * the other and lights the knot as it passes, and the partner's mark pings when the light arrives.
  */
+// @uxid docs/src/components/blog/integration-artwork::IntegrationArtwork
 export function IntegrationArtwork({
   integration,
   fullBleed = false,

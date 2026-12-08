@@ -50,6 +50,7 @@ const HIDDEN: CSSProperties = {
  * unmount. Given `pick`, it is a button that calls `pick` instead, which is how a web screen in
  * the app reaches a native module. Styling is the same token props as `Pressable`.
  */
+// @uxid packages/farm-ui/src/PhotoPicker::PhotoPicker
 export function PhotoPicker({
   children,
   onPick,
@@ -77,7 +78,7 @@ export function PhotoPicker({
 
   if (pick) {
     return (
-      <button
+      <button /* @uxid packages/farm-ui/src/PhotoPicker::PhotoPicker-2.button */
         type="button"
         className={className}
         aria-label={ariaLabel}
@@ -95,9 +96,9 @@ export function PhotoPicker({
   }
 
   return (
-    <label className={className} aria-label={ariaLabel} style={{ ...css, position: "relative" }}>
+    <label /* @uxid packages/farm-ui/src/PhotoPicker::PhotoPicker-2.label */ className={className} aria-label={ariaLabel} style={{ ...css, position: "relative" }}>
       {children}
-      <input
+      <input /* @uxid packages/farm-ui/src/PhotoPicker::PhotoPicker-2.file */
         type="file"
         accept="image/*"
         disabled={disabled}

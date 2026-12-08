@@ -20,6 +20,7 @@ interface FeaturePageState {
   panel?: 'details' | 'activity';
 }
 
+// @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient
 export default function FeatureLabClient() {
   const [dirty, setDirty] = useState(false);
   const [clientBoundary, setClientBoundary] = useState('pending');
@@ -52,7 +53,7 @@ export default function FeatureLabClient() {
       </div>
 
       <div className="flex flex-wrap gap-3">
-        <button
+        <button /* @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient.button */
           type="button"
           data-testid="push-page-state"
           onClick={() => router.pushState({ panel: 'details' })}
@@ -60,7 +61,7 @@ export default function FeatureLabClient() {
         >
           Open details state
         </button>
-        <button
+        <button /* @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient.button-2 */
           type="button"
           data-testid="replace-page-state"
           onClick={() => router.replaceState({ panel: 'activity' })}
@@ -68,8 +69,8 @@ export default function FeatureLabClient() {
         >
           Replace with activity
         </button>
-        <label className="flex items-center gap-2 rounded border border-slate-300 px-4 py-2">
-          <input
+        <label /* @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient.label */ className="flex items-center gap-2 rounded border border-slate-300 px-4 py-2">
+          <input /* @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient.checkbox */
             data-testid="dirty-toggle"
             type="checkbox"
             checked={dirty}
@@ -80,7 +81,7 @@ export default function FeatureLabClient() {
       </div>
 
       <nav className="flex flex-wrap gap-3">
-        <Link
+        <Link /* @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient.link */
           href="/feature-lab/products/[id]"
           params={{ id: '42' }}
           query={{ tab: 'reviews', locale: 'am', toast: 'opened' }}
@@ -91,7 +92,7 @@ export default function FeatureLabClient() {
         >
           Typed product link
         </Link>
-        <Link
+        <Link /* @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient.link-2 */
           href="/feature-lab/products/[id]"
           params={{ id: '43' }}
           query={{ locale: 'en' }}
@@ -101,10 +102,10 @@ export default function FeatureLabClient() {
         >
           Pending navigation link
         </Link>
-        <Link href="/feature-lab/layer" data-testid="layer-link">
+        <Link /* @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient.link-3 */ href="/feature-lab/layer" data-testid="layer-link">
           Layer route
         </Link>
-        <Link
+        <Link /* @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient.link-4 */
           href="/store-e2e"
           prefetch="none"
           viewTransition
@@ -118,15 +119,15 @@ export default function FeatureLabClient() {
         className="grid gap-3 rounded-md border border-slate-200 bg-white p-5"
         data-testid="fetcher-form"
       >
-        <label className="grid gap-1">
+        <label /* @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient.label-2 */ className="grid gap-1">
           Name
-          <input name="name" defaultValue="Fetcher user" />
+          <input /* @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient.name */ name="name" defaultValue="Fetcher user" />
         </label>
-        <label className="grid gap-1">
+        <label /* @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient.label-3 */ className="grid gap-1">
           Email
-          <input name="email" type="email" defaultValue="fetcher@example.com" />
+          <input /* @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient.email */ name="email" type="email" defaultValue="fetcher@example.com" />
         </label>
-        <button type="submit" disabled={createUser.pending}>
+        <button /* @uxid examples/basic/src/app/feature-lab/feature-lab-client::FeatureLabClient.button-3 */ type="submit" disabled={createUser.pending}>
           {createUser.pending ? 'Creating user' : 'Create user without navigation'}
         </button>
         <output data-testid="fetcher-state">{createUser.state}</output>

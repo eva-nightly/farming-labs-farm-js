@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import type { Holder } from "./actions";
 import { HolderView } from "./holder-view";
 
+// @uxid examples/server-components/src/app/wire/promise-cycle/page::PromiseCyclePage
 export default function PromiseCyclePage() {
   const holder: Holder = { name: "holder" };
   holder.self = Promise.resolve(holder);

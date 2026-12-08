@@ -56,6 +56,7 @@ async function getFeatures() {
   ];
 }
 
+// @uxid examples/rsc-demo/src/about/page::AboutPage
 export default async function AboutPage({ middlewareData = {} }: PageProps) {
   const features = await getFeatures();
   const { pageLoadedAt, company, team } = middlewareData;

@@ -2,6 +2,7 @@ import { publicEnv } from "@farm.js/core/env";
 import { CompilerComparison } from "../components/compiler-comparison";
 import { ResourceLinks } from "../components/resource-links";
 
+// @uxid packages/create-farm-app/templates/react-compiler/src/app/page::HomePage
 export default function HomePage() {
   const compilerMode = String(publicEnv.FARM_REACT_COMPILER_ENABLED);
 

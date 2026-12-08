@@ -8,6 +8,7 @@ export const metadata = {
   description: 'Static shell caching demo powered by Farm.js PPR route config',
 };
 
+// @uxid examples/basic/src/app/ppr-demo/page::PPRDemoPage
 export default function PPRDemoPage() {
   return (
     <main className="max-w-3xl mx-auto space-y-6">
@@ -30,6 +31,7 @@ export default function PPRDemoPage() {
   );
 }
 
+// @uxid examples/basic/src/app/ppr-demo/page::DynamicIslandFallback
 function DynamicIslandFallback() {
   return (
     <div
@@ -41,6 +43,7 @@ function DynamicIslandFallback() {
   );
 }
 
+// @uxid examples/basic/src/app/ppr-demo/page::DynamicIsland
 async function DynamicIsland() {
   await new Promise((resolve) => setTimeout(resolve, 120));
   const renderedAt = new Date().toISOString();

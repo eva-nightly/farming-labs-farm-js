@@ -12,6 +12,7 @@ interface ScalarAPIDocumentationProps {
   };
 }
 
+// @uxid packages/farm/src/openapi/scalar-component::ScalarAPIDocumentation
 export function ScalarAPIDocumentation({ spec, config = {} }: ScalarAPIDocumentationProps) {
   const [isLoaded, setIsLoaded] = React.useState(false);
   const scalar = React.useRef<{ destroy(): void } | null>(null);

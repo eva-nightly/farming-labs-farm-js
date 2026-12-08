@@ -15,6 +15,7 @@ const initialItems: Item[] = [
 
 let recursiveOwnerExecutions = 0;
 
+// @uxid examples/react-compiler/src/components/recursive-host-block-experiment::RecursiveHostBlockExperiment
 export function RecursiveHostBlockExperiment() {
   const [open, setOpen] = useState(true);
   const [loading, setLoading] = useState(false);
@@ -75,10 +76,10 @@ export function RecursiveHostBlockExperiment() {
       </dl>
 
       <div className="heavy-controls composable-controls">
-        <button data-action="recursive-update" type="button" onClick={updateInnerBlocks}>
+        <button /* @uxid examples/react-compiler/src/components/recursive-host-block-experiment::RecursiveHostBlockExperiment.button */ data-action="recursive-update" type="button" onClick={updateInnerBlocks}>
           Update nested blocks <span aria-hidden="true">↗</span>
         </button>
-        <button
+        <button /* @uxid examples/react-compiler/src/components/recursive-host-block-experiment::RecursiveHostBlockExperiment.button-2 */
           data-action="recursive-hide-update"
           type="button"
           onClick={() => {
@@ -88,10 +89,10 @@ export function RecursiveHostBlockExperiment() {
         >
           Hide and update
         </button>
-        <button data-action="recursive-hidden-update" type="button" onClick={updateInnerBlocks}>
+        <button /* @uxid examples/react-compiler/src/components/recursive-host-block-experiment::RecursiveHostBlockExperiment.button-3 */ data-action="recursive-hidden-update" type="button" onClick={updateInnerBlocks}>
           Update while hidden
         </button>
-        <button data-action="recursive-show" type="button" onClick={() => setOpen(true)}>
+        <button /* @uxid examples/react-compiler/src/components/recursive-host-block-experiment::RecursiveHostBlockExperiment.button-4 */ data-action="recursive-show" type="button" onClick={() => setOpen(true)}>
           Show latest state
         </button>
       </div>

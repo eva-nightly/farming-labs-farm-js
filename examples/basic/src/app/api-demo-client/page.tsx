@@ -8,6 +8,7 @@ type HelloResponse = NonNullable<Awaited<ReturnType<typeof apiClient.hello.get>>
 type UsersResponse = NonNullable<Awaited<ReturnType<typeof apiClient.users.get>>['data']>;
 type LoginResponse = NonNullable<Awaited<ReturnType<typeof apiClient.auth.login.post>>['data']>;
 
+// @uxid examples/basic/src/app/api-demo-client/page::APIClientDemo
 export default function APIClientDemo() {
   const [helloResponse, setHelloResponse] = useState<HelloResponse | null>(null);
   const [usersResponse, setUsersResponse] = useState<UsersResponse | null>(null);
@@ -131,7 +132,7 @@ export default function APIClientDemo() {
             <h2 className="text-2xl font-semibold mb-4 text-blue-400">
               GET /api/hello
             </h2>
-            <button
+            <button /* @uxid examples/basic/src/app/api-demo-client/page::APIClientDemo.button */
               onClick={fetchHello}
               disabled={loading === 'hello'}
               className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed mb-4"
@@ -153,7 +154,7 @@ export default function APIClientDemo() {
             <h2 className="text-2xl font-semibold mb-4 text-purple-400">
               GET /api/users
             </h2>
-            <button
+            <button /* @uxid examples/basic/src/app/api-demo-client/page::APIClientDemo.button-2 */
               onClick={fetchUsers}
               disabled={loading === 'users'}
               className="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 disabled:opacity-50 disabled:cursor-not-allowed mb-4"
@@ -175,7 +176,7 @@ export default function APIClientDemo() {
             <h2 className="text-2xl font-semibold mb-4 text-yellow-400">
               POST /api/auth/login
             </h2>
-            <button
+            <button /* @uxid examples/basic/src/app/api-demo-client/page::APIClientDemo.button-3 */
               onClick={handleLogin}
               disabled={loading === 'login'}
               className="px-4 py-2 bg-yellow-600 text-white rounded-lg hover:bg-yellow-700 disabled:opacity-50 disabled:cursor-not-allowed mb-4"
@@ -202,7 +203,7 @@ export default function APIClientDemo() {
             <h2 className="text-2xl font-semibold mb-4 text-green-400">
               POST /api/users
             </h2>
-            <button
+            <button /* @uxid examples/basic/src/app/api-demo-client/page::APIClientDemo.button-4 */
               onClick={createUser}
               disabled={loading === 'create'}
               className="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 disabled:opacity-50 disabled:cursor-not-allowed mb-4"
@@ -260,7 +261,7 @@ if (result.error) {
 
           {/* Navigation */}
           <div className="flex gap-4 justify-center pt-8">
-            <Link
+            <Link /* @uxid examples/basic/src/app/api-demo-client/page::APIClientDemo.link */
               href="/"
               className="inline-block px-6 py-3 bg-white text-black rounded-lg font-semibold hover:bg-gray-200 transition-colors"
             >

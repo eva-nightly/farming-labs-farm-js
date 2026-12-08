@@ -43,6 +43,7 @@ async function requestStorage<T>(input: RequestInfo, init?: RequestInit): Promis
   return response.json();
 }
 
+// @uxid examples/basic/src/app/storage-demo/storage-playground::StoragePlayground
 export function StoragePlayground({
   initialAvailableBackends = ['sqlite', 'local'],
 }: {
@@ -190,7 +191,7 @@ export function StoragePlayground({
             const isActive = backend === option.value;
 
             return (
-              <button
+              <button /* @uxid examples/basic/src/app/storage-demo/storage-playground::StoragePlayground.button */
                 key={option.value}
                 onClick={() => enabled && setBackend(option.value)}
                 disabled={!enabled}
@@ -227,18 +228,18 @@ export function StoragePlayground({
           </div>
 
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
-            <label className="block text-sm font-medium text-slate-900" htmlFor="storage-value">
+            <label /* @uxid examples/basic/src/app/storage-demo/storage-playground::StoragePlayground.label */ className="block text-sm font-medium text-slate-900" htmlFor="storage-value">
               New value
             </label>
             <div className="mt-3 flex flex-col gap-3 sm:flex-row">
-              <input
+              <input /* @uxid examples/basic/src/app/storage-demo/storage-playground::StoragePlayground.input */
                 id="storage-value"
                 value={value}
                 onChange={(event) => setValue(event.target.value)}
                 placeholder={`Write something into ${backend}`}
                 className="flex-1 rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm text-slate-900 outline-none ring-0 focus:border-slate-500"
               />
-              <button
+              <button /* @uxid examples/basic/src/app/storage-demo/storage-playground::StoragePlayground.button-2 */
                 onClick={createItem}
                 disabled={loading === 'create'}
                 className="rounded-lg bg-emerald-600 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-500 disabled:opacity-50"
@@ -247,14 +248,14 @@ export function StoragePlayground({
               </button>
             </div>
             <div className="mt-3 flex flex-wrap gap-3">
-              <button
+              <button /* @uxid examples/basic/src/app/storage-demo/storage-playground::StoragePlayground.button-3 */
                 onClick={() => fetchItems()}
                 disabled={loading === 'fetch'}
                 className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 disabled:opacity-50"
               >
                 Refresh
               </button>
-              <button
+              <button /* @uxid examples/basic/src/app/storage-demo/storage-playground::StoragePlayground.button-4 */
                 onClick={clearItems}
                 disabled={loading === 'clear' || (data?.total ?? 0) === 0}
                 className="rounded-lg border border-rose-300 bg-rose-50 px-4 py-2 text-sm font-medium text-rose-700 hover:bg-rose-100 disabled:opacity-50"
@@ -297,7 +298,7 @@ export function StoragePlayground({
                         {new Date(item.createdAt).toLocaleString()}
                       </p>
                     </div>
-                    <button
+                    <button /* @uxid examples/basic/src/app/storage-demo/storage-playground::StoragePlayground.button-5 */
                       onClick={() => deleteItem(item.id)}
                       disabled={loading === `delete:${item.id}`}
                       className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-medium text-rose-700 hover:bg-rose-100 disabled:opacity-50"

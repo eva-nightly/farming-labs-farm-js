@@ -143,6 +143,7 @@ export function buildFixPrompt(scan: StoredAgentCheck): string {
   } else if (update?.state === "current") {
     intro.push(`The site runs on Farm.js ${update.version}, the latest release.`);
   }
+  // @uxid docs/src/components/agents/check-next-steps::buildFixPrompt.prompt
   return [
     intro.join("\n"),
     `Gaps, the most points first:\n\n${gaps.map((check, index) => describeGap(check, index, farm)).join("\n\n")}`,
@@ -158,6 +159,7 @@ export function buildMigrationPrompt(scan: StoredAgentCheck): string {
   const { report } = scan;
   const guide = migrationGuideHref(report.framework);
   const from = guide === "/docs/migrations" ? "this project" : `this ${report.framework} project`;
+  // @uxid docs/src/components/agents/check-next-steps::buildMigrationPrompt.prompt
   return [
     `Migrate ${from} to Farm.js. The Farm.js agent-ready check (${SITE_URL}/agents/check) scored ${report.finalUrl} ${report.score}/100; Farm.js apps are agent-ready by default.`,
     `Read ${SITE_URL}${guide}.md first and follow it exactly: it is written for coding agents and covers the procedure and every feature to rewrite. Keep the old setup until \`pnpm dev\`, \`pnpm build\` and \`pnpm start\` all pass on Farm.js.`,
@@ -165,6 +167,7 @@ export function buildMigrationPrompt(scan: StoredAgentCheck): string {
   ].join("\n\n");
 }
 
+// @uxid docs/src/components/agents/check-next-steps::AgentCheckNextSteps
 export function AgentCheckNextSteps({ scan }: { scan: StoredAgentCheck }) {
   const { report } = scan;
   const hasGaps = reportGaps(scan).length > 0;
@@ -173,20 +176,20 @@ export function AgentCheckNextSteps({ scan }: { scan: StoredAgentCheck }) {
   if (update?.state === "current") {
     if (!hasGaps) return null;
     return (
-      <div className="agent-check-action-group" role="group" aria-label="Next step">
+      <div /* @uxid docs/src/components/agents/check-next-steps::AgentCheckNextSteps.div */ className="agent-check-action-group" role="group" aria-label="Next step">
         <AgentCheckCopyPrompt prompt={buildFixPrompt(scan)} className="agent-check-primary" />
       </div>
     );
   }
   return (
     <>
-      <div className="agent-check-action-group" role="group" aria-label="Next step">
+      <div /* @uxid docs/src/components/agents/check-next-steps::AgentCheckNextSteps.div-2 */ className="agent-check-action-group" role="group" aria-label="Next step">
         {update ? (
-          <a className="agent-check-primary" href={FARM_UPGRADE_DOCS}>
+          <a /* @uxid docs/src/components/agents/check-next-steps::AgentCheckNextSteps.link */ className="agent-check-primary" href={FARM_UPGRADE_DOCS}>
             Update Farm.js
           </a>
         ) : (
-          <a className="agent-check-primary" href={migrationGuideHref(report.framework)}>
+          <a /* @uxid docs/src/components/agents/check-next-steps::AgentCheckNextSteps.link-2 */ className="agent-check-primary" href={migrationGuideHref(report.framework)}>
             Migrate to Farm.js
           </a>
         )}

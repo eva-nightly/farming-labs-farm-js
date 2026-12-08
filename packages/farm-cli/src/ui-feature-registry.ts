@@ -791,6 +791,7 @@ function mergeComponentsJson(
 }
 
 function shadcnUtilsTemplate() {
+  // @uxid packages/farm-cli/src/ui-feature-registry::shadcnUtilsTemplate.prompt
   return `import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 
@@ -801,6 +802,7 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 function apiClientTemplate() {
+  // @uxid packages/farm-cli/src/ui-feature-registry::apiClientTemplate.prompt
   return `import { createIntegrations } from "@farm.js/core/client";
 import type { AppIntegrations } from "./integrations";
 
@@ -814,6 +816,7 @@ function billingPricingTemplate(input: {
   label: string;
   componentName: string;
 }) {
+  // @uxid packages/farm-cli/src/ui-feature-registry::billingPricingTemplate.prompt
   return `"use client";
 
 import * as React from "react";
@@ -1006,6 +1009,7 @@ function readErrorMessage(error: unknown, fallback: string) {
 }
 
 function aiChatTemplate() {
+  // @uxid packages/farm-cli/src/ui-feature-registry::aiChatTemplate.prompt
   return `"use client";
 
 import * as React from "react";
@@ -1115,6 +1119,7 @@ export function AIChat() {
 }
 
 function supabaseAuthTemplate(key: string) {
+  // @uxid packages/farm-cli/src/ui-feature-registry::supabaseAuthTemplate.prompt
   return `"use client";
 
 import * as React from "react";
@@ -1230,6 +1235,7 @@ function hostedAuthTemplate(input: {
   signupHref: string;
   statusLabel: string;
 }) {
+  // @uxid packages/farm-cli/src/ui-feature-registry::hostedAuthTemplate.prompt
   return `"use client";
 
 import * as React from "react";
@@ -1301,6 +1307,7 @@ function authRouteShellTemplate(input: {
   signUpHref: string;
   sessionHref: string;
 }) {
+  // @uxid packages/farm-cli/src/ui-feature-registry::authRouteShellTemplate.prompt
   return `"use client";
 
 import { Badge } from "@/components/ui/badge";
@@ -1335,6 +1342,7 @@ export function ${input.componentName}() {
 }
 
 function betterAuthClientTemplate() {
+  // @uxid packages/farm-cli/src/ui-feature-registry::betterAuthClientTemplate.prompt
   return `import { createAuthClient } from "better-auth/react";
 
 export const authClient = createAuthClient({
@@ -1344,6 +1352,7 @@ export const authClient = createAuthClient({
 }
 
 function betterAuthPanelTemplate() {
+  // @uxid packages/farm-cli/src/ui-feature-registry::betterAuthPanelTemplate.prompt
   return `"use client";
 
 import * as React from "react";
@@ -1515,6 +1524,7 @@ export function BetterAuthPanel() {
 }
 
 function resendEmailTemplate(key: string) {
+  // @uxid packages/farm-cli/src/ui-feature-registry::resendEmailTemplate.prompt
   return `"use client";
 
 import * as React from "react";
@@ -1608,6 +1618,7 @@ export function ResendEmailConsole() {
 function jobsConsoleTemplate(key: string, label: string, provider: "inngest" | "trigger") {
   const componentName = `${pascalCase(provider)}JobsConsole`;
 
+  // @uxid packages/farm-cli/src/ui-feature-registry::jobsConsoleTemplate.prompt
   return `"use client";
 
 import * as React from "react";
@@ -1709,6 +1720,7 @@ export function ${componentName}() {
 }
 
 function unkeyApiKeysTemplate() {
+  // @uxid packages/farm-cli/src/ui-feature-registry::unkeyApiKeysTemplate.prompt
   return `import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 
@@ -1770,6 +1782,7 @@ function contentConsoleTemplate(input: {
   example: string;
   webhook: string;
 }) {
+  // @uxid packages/farm-cli/src/ui-feature-registry::contentConsoleTemplate.prompt
   return `import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 
@@ -1805,6 +1818,7 @@ export function ${input.componentName}() {
 }
 
 function unkeyProtectedRouteTemplate() {
+  // @uxid packages/farm-cli/src/ui-feature-registry::unkeyProtectedRouteTemplate.prompt
   return `export function GET() {
   return Response.json({
     ok: true,

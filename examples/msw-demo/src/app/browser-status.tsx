@@ -8,6 +8,7 @@ interface MockStatus {
   inventory: number;
 }
 
+// @uxid examples/msw-demo/src/app/browser-status::BrowserStatus
 export function BrowserStatus() {
   const [server, setServer] = useState<MockStatus | null>(null);
   const [serverError, setServerError] = useState<string | null>(null);
@@ -50,6 +51,7 @@ export function BrowserStatus() {
   );
 }
 
+// @uxid examples/msw-demo/src/app/browser-status::RuntimeStatus
 function RuntimeStatus({
   label,
   waiting,

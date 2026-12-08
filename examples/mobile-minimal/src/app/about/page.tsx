@@ -2,6 +2,7 @@
 // views cannot express, so the analyzer keeps the route a web screen and the report says why.
 // That is the whole fallback story — the other routes go native, this one stays a web page, and
 // the app shows both without any extra code.
+// @uxid examples/mobile-minimal/src/app/about/page::AboutPage
 export default function AboutPage() {
   return (
     <main style={{ padding: 16 }}>
@@ -11,7 +12,7 @@ export default function AboutPage() {
         <code> page.tsx</code>. The build-time analyzer decides which ones can render as native
         views; this page cannot, because of the chart below, so it opens as a web screen.
       </p>
-      <svg viewBox="0 0 320 80" width="320" height="80" role="img" aria-label="Elevation sketch">
+      <svg /* @uxid examples/mobile-minimal/src/app/about/page::AboutPage-3.svg */ viewBox="0 0 320 80" width="320" height="80" role="img" aria-label="Elevation sketch">
         <polyline
           points="0,70 40,62 80,66 120,40 160,46 200,18 240,30 280,12 320,22"
           fill="none"

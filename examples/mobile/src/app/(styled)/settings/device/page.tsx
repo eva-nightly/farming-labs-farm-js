@@ -1,3 +1,4 @@
+// @uxid examples/mobile/src/app/(styled)/settings/device/page::DevicePage
 export default function DevicePage() {
   return (
     <>

@@ -10,6 +10,7 @@ export const Route = createFileRoute("/")({
   loader: () => ({ renderedAt: Date.now() }),
 });
 
+// @uxid benchmarks/frameworks/apps/tanstack/src/routes/index::BenchmarkPage
 function BenchmarkPage() {
   const { renderedAt } = Route.useLoaderData();
 

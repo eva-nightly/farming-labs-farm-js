@@ -15,6 +15,7 @@ export const metadata = {
 
 const art = POST_ART[whyFarmPost.href];
 
+// @uxid docs/src/app/blog/why-farmjs/layout::WhyFarmPostLayout
 export default function WhyFarmPostLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

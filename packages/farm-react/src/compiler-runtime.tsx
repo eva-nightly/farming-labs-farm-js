@@ -3493,6 +3493,7 @@ interface ConditionalBlockOwner {
 function createConditionalBlockComponent(
   owner: ConditionalBlockOwner,
 ): React.ComponentType<CompilerConditionalBlockProps> {
+  // @uxid packages/farm-react/src/compiler-runtime::FarmConditionalBlock
   class FarmConditionalBlock extends React.Component<CompilerConditionalBlockProps> {
     static displayName = "FarmCompiledConditionalBlock";
 
@@ -3575,6 +3576,7 @@ function createConditionalBlockComponent(
 function createKeyedListBlockComponent(
   owner: Pick<ConditionalBlockOwner, "subscribe">,
 ): React.ComponentType<CompilerKeyedListBlockProps> {
+  // @uxid packages/farm-react/src/compiler-runtime::FarmKeyedListBlock
   class FarmKeyedListBlock extends React.Component<CompilerKeyedListBlockProps> {
     static displayName = "FarmCompiledKeyedListBlock";
 
@@ -6278,6 +6280,7 @@ function createHostConditionalBlockComponent(
     fallback: boolean;
   }
 
+  // @uxid packages/farm-react/src/compiler-runtime::FarmHostConditionalBlock
   class FarmHostConditionalBlock extends React.Component<CompilerHostConditionalBlockProps, State> {
     static displayName = "FarmCompiledHostConditional";
 
@@ -6556,6 +6559,7 @@ function createConditionalRangesBlockComponent(
     host: CompilerHostInstance;
   }
 
+  // @uxid packages/farm-react/src/compiler-runtime::FarmConditionalRangesBlock
   class FarmConditionalRangesBlock extends React.Component<
     CompilerConditionalRangesBlockProps,
     State
@@ -9419,6 +9423,7 @@ const renderKeyedRowConditional: KeyedRowConditionalRender = (item, index, _id, 
   render(item, index);
 
 function createKeyedRowConditionalRuntime(): KeyedRowConditionalRuntime {
+  // @uxid packages/farm-react/src/compiler-runtime::FarmKeyedRowConditional
   class FarmKeyedRowConditional extends React.Component<RowConditionalProps, RowConditionalState> {
     static displayName = "FarmCompiledKeyedRowConditional";
 
@@ -9585,6 +9590,7 @@ function createKeyedRowsBlockComponentCore(
     fallback: boolean;
   }
 
+  // @uxid packages/farm-react/src/compiler-runtime::FarmKeyedRowsBlock
   class FarmKeyedRowsBlock extends React.Component<CompilerKeyedRowsBlockProps, State> {
     static displayName = "FarmCompiledKeyedRows";
 
@@ -10864,6 +10870,7 @@ function createKeyedRangesBlockComponent(
     keys: KeyedRowKey[];
   }
 
+  // @uxid packages/farm-react/src/compiler-runtime::FarmKeyedRangesBlock
   class FarmKeyedRangesBlock extends React.Component<CompilerKeyedRangesBlockProps, State> {
     static displayName = "FarmCompiledKeyedRanges";
 
@@ -11207,6 +11214,7 @@ function createMixedRangesBlockComponent(
     fallback: boolean;
   }
 
+  // @uxid packages/farm-react/src/compiler-runtime::FarmMixedRangesBlock
   class FarmMixedRangesBlock extends React.Component<CompilerMixedRangesBlockProps, State> {
     static displayName = "FarmCompiledMixedRanges";
 
@@ -11376,6 +11384,7 @@ function createMixedRangesBlockComponent(
 function createComponentBlockComponent(
   owner: Pick<ConditionalBlockOwner, "subscribe">,
 ): React.ComponentType<CompilerComponentBlockProps> {
+  // @uxid packages/farm-react/src/compiler-runtime::FarmComponentBlock
   class FarmComponentBlock extends React.Component<CompilerComponentBlockProps> {
     static displayName = "FarmCompiledComponentIsland";
 
@@ -12426,6 +12435,7 @@ function createCompiledComponentRuntime<Props>(
   runtimeFeatures: readonly CompilerRuntimeFeature[],
   refreshListeners?: Set<() => void>,
 ): React.ComponentType<Props> {
+  // @uxid packages/farm-react/src/compiler-runtime::FarmCompiledComponent
   class FarmCompiledComponent extends React.Component<Props, Record<string, never>, boolean> {
     private root: Element | null = null;
     private mounted = false;

@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { createRoot } from "react-dom/client";
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-nested::NestedTable
 export function NestedTable() {
   const [groups, setGroups] = useState([
     {
@@ -11,7 +12,7 @@ export function NestedTable() {
   ]);
   return (
     <main>
-      <button onClick={() => setGroups((current) => [...current])}>Refresh groups</button>
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-nested::NestedTable.button */ onClick={() => setGroups((current) => [...current])}>Refresh groups</button>
       <div>
         {groups.map((group) => (
           <section data-group={group.id} key={group.id}>

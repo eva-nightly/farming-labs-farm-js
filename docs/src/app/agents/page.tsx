@@ -134,10 +134,11 @@ const capabilities = [
   },
 ] as const;
 
+// @uxid docs/src/app/agents/page::AgentsPage
 export default function AgentsPage() {
   return (
     <div className="farm-home farm-agents min-h-screen overflow-x-clip bg-black font-sans text-white">
-      <a className="agents-skip-link" href="#agents-content">
+      <a /* @uxid docs/src/app/agents/page::AgentsPage.link */ className="agents-skip-link" href="#agents-content">
         Skip to content
       </a>
       <AnnouncementBar />
@@ -145,7 +146,7 @@ export default function AgentsPage() {
         <div aria-hidden className="farm-page-rail" />
         <div className="farm-page-content min-w-0">
           <SiteHeader activePage="agents" />
-          <main id="agents-content" tabIndex={-1}>
+          <main /* @uxid docs/src/app/agents/page::AgentsPage.main */ id="agents-content" tabIndex={-1}>
             <section className="agents-hero farm-full-rule" aria-labelledby="agents-title">
               <div className="agents-hero-copy">
                 <div className="agents-eyebrow">
@@ -164,7 +165,7 @@ export default function AgentsPage() {
                   .
                 </p>
                 <div className="agents-cta">
-                  <a className="agents-cta-start" href="https://app.farmjs.dev">
+                  <a /* @uxid docs/src/app/agents/page::AgentsPage.link-2 */ className="agents-cta-start" href="https://app.farmjs.dev">
                     <span aria-hidden>&gt;_</span>
                     Get started
                   </a>
@@ -232,7 +233,7 @@ export default function AgentsPage() {
                       <h3 className="font-geist-pixel">{title}</h3>
                       <code className="agents-now-code">{code}</code>
                       <p>{description}</p>
-                      <a className="agents-now-link" href={href}>
+                      <a /* @uxid docs/src/app/agents/page::AgentsPage.link-3 */ className="agents-now-link" href={href}>
                         {link} <ArrowRight size={14} aria-hidden />
                       </a>
                     </article>
@@ -290,13 +291,13 @@ export default function AgentsPage() {
                   Available today ships now, so start there.
                 </p>
                 <div className="agents-links">
-                  <a href="/docs/getting-started">
+                  <a /* @uxid docs/src/app/agents/page::AgentsPage.link-4 */ href="/docs/getting-started">
                     Get started <ArrowRight size={14} aria-hidden />
                   </a>
-                  <a href="/blog/0.1.0#agent-infrastructure">
+                  <a /* @uxid docs/src/app/agents/page::AgentsPage.link-5 */ href="/blog/0.1.0#agent-infrastructure">
                     Read the announcement <ArrowRight size={14} aria-hidden />
                   </a>
-                  <a href="/agents/check">
+                  <a /* @uxid docs/src/app/agents/page::AgentsPage.link-6 */ href="/agents/check">
                     Check your site <ArrowRight size={14} aria-hidden />
                   </a>
                 </div>

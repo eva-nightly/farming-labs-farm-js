@@ -50,6 +50,7 @@ function clamp(lines: number): CSSProperties {
 }
 
 /** A run of text. Renders a `span` by default. */
+// @uxid packages/farm-ui/src/Text::Text
 export function Text({
   children,
   size,

@@ -2,6 +2,7 @@
 import React from 'react';
 import { Link } from '@farm.js/core/client';
 import { api } from '../../lib/api';
+// @uxid examples/basic/src/app/api-demo/page::APIDemo
 export default async function APIDemo() {
   const [hello, users] = await Promise.all([
     api.hello.get({ query: { name: 'Farm.js' } }),
@@ -112,7 +113,7 @@ Response:
 
           {/* Back Link */}
           <div className="text-center pt-8">
-            <Link 
+            <Link /* @uxid examples/basic/src/app/api-demo/page::APIDemo.link */ 
               href="/" 
               className="inline-block px-6 py-3 bg-white text-black rounded-lg font-semibold hover:bg-gray-200 transition-colors"
             >

@@ -2,11 +2,12 @@
 
 import { useState } from "react";
 
+// @uxid examples/basic/src/app/navigation-loading/counter::NavigationLoadingCounter
 export default function NavigationLoadingCounter({ label }: { label: string }) {
   const [count, setCount] = useState(0);
 
   return (
-    <button
+    <button /* @uxid examples/basic/src/app/navigation-loading/counter::NavigationLoadingCounter.button */
       type="button"
       data-testid="navigation-loading-counter"
       className="rounded-md border border-gray-300 bg-white px-3 py-2 text-sm"

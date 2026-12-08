@@ -35,6 +35,7 @@ import {
   FARM_MCP_CATALOG_ETAG_HEADER,
 } from "./mcp-catalog";
 
+// @uxid packages/farm/src/agent-mcp-handler::INSTRUCTIONS
 const INSTRUCTIONS =
   "This server reads the site's public pages and skills. Call list_pages or search_pages to find a page, " +
   "then read_page (or read page:// and skill:// resources) to get Markdown content. It cannot change anything.";

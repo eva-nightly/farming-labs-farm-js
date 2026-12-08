@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "Move opted-in third-party scripts off the main thread",
 };
 
+// @uxid examples/partytown-demo/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return (
     <>

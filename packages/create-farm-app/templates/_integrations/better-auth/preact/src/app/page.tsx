@@ -1,5 +1,6 @@
 import { ResourceLinks } from "../components/resource-links";
 
+// @uxid packages/create-farm-app/templates/_integrations/better-auth/preact/src/app/page::HomePage
 export default function HomePage() {
   return (
     <main className="landing-main">

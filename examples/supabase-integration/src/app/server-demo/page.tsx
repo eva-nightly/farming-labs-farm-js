@@ -1,5 +1,6 @@
 import { api } from "../../lib/api";
 
+// @uxid examples/supabase-integration/src/app/server-demo/page::ServerDemoPage
 export default async function ServerDemoPage() {
   const result = await api.localDemo.message.get();
   const {data, error} = await api.localDemo.message.post({
@@ -74,7 +75,7 @@ export default async function ServerDemoPage() {
             </div>
           </div>
           <div className="action-row">
-            <a className="primary-link" href="/">
+            <a /* @uxid examples/supabase-integration/src/app/server-demo/page::ServerDemoPage.link */ className="primary-link" href="/">
               Return Home
             </a>
           </div>

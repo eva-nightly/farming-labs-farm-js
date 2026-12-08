@@ -3,6 +3,7 @@ import { LikeButton } from "./like-button";
 import { getPost } from "../data";
 
 // A long post: server-rendered prose and highlighted code (a span per token), one client button.
+// @uxid benchmarks/server-components-payload/app/src/components/post::Post
 export function Post({ slug, base }: { slug: string; base: string }) {
   const post = getPost(slug);
   if (!post) return <h1>Not found</h1>;
@@ -34,7 +35,7 @@ export function Post({ slug, base }: { slug: string; base: string }) {
         </section>
       ))}
       {n < 99 ? (
-        <Link href={`${base}/b${n + 1}`} data-next>
+        <Link /* @uxid benchmarks/server-components-payload/app/src/components/post::Post.link */ href={`${base}/b${n + 1}`} data-next>
           {`Next post`}
         </Link>
       ) : null}

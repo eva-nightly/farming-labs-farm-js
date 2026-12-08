@@ -11,6 +11,7 @@ const ROWS = Array.from({ length: 240 }, (_, index) => ({
 }));
 
 /** 240 server-rendered rows, for scroll and frame-time checks. */
+// @uxid examples/mobile/src/app/(styled)/feed/page::FeedPage
 export default function FeedPage() {
   return (
     <>
@@ -19,7 +20,7 @@ export default function FeedPage() {
       <ul className="list" data-testid="feed">
         {ROWS.map((row) => (
           <li key={row.id}>
-            <Link className="row" href={`/notes/${(row.id % 3) + 1}`}>
+            <Link /* @uxid examples/mobile/src/app/(styled)/feed/page::FeedPage.link */ className="row" href={`/notes/${(row.id % 3) + 1}`}>
               <strong>{row.title}</strong>
               <span>{row.detail}</span>
             </Link>

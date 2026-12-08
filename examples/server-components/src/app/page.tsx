@@ -1,6 +1,7 @@
 import { Counter } from "../components/counter";
 import { secretLength } from "../server/secret";
 
+// @uxid examples/server-components/src/app/page::HomePage
 export default function HomePage() {
   return (
     <section>

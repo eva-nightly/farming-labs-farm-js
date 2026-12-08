@@ -1,3 +1,4 @@
+// @uxid examples/autumn-integration/src/app/cancel/page::CancelPage
 export default function CancelPage() {
   return (
     <main className="page-shell">
@@ -9,10 +10,10 @@ export default function CancelPage() {
           different checkout session at any time.
         </p>
         <div className="action-row">
-          <a className="primary-link" href="/dashboard">
+          <a /* @uxid examples/autumn-integration/src/app/cancel/page::CancelPage.link */ className="primary-link" href="/dashboard">
             Return to Dashboard
           </a>
-          <a className="secondary-link" href="/sign-in">
+          <a /* @uxid examples/autumn-integration/src/app/cancel/page::CancelPage.link-2 */ className="secondary-link" href="/sign-in">
             Sign In Again
           </a>
         </div>

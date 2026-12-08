@@ -16,6 +16,7 @@ interface PositionTableProps {
   replacement: Row;
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-position::PositionTable
 export function PositionTable({ replacement }: PositionTableProps) {
   const [rows, setRows] = useState<Row[]>([
     { id: 1, label: "Alpha" },
@@ -23,7 +24,7 @@ export function PositionTable({ replacement }: PositionTableProps) {
   ]);
   return (
     <main>
-      <button onClick={() => setRows((current) => current.with(0, replacement))}>
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-position::PositionTable.button */ onClick={() => setRows((current) => current.with(0, replacement))}>
         Replace first row
       </button>
       <ul>

@@ -2,6 +2,7 @@ import { Link } from "@farm.js/core/client";
 import { RelatedProducts } from "../../../components/related";
 import { catalog, getArticle } from "../../../data";
 
+// @uxid benchmarks/server-components-payload/app/src/app/shop/[slug]/page::ProductPage
 export default async function ProductPage({
   params,
 }: {
@@ -22,7 +23,7 @@ export default async function ProductPage({
       ))}
       <RelatedProducts products={catalog} />
       {next ? (
-        <Link href={next.href} data-next>
+        <Link /* @uxid benchmarks/server-components-payload/app/src/app/shop/[slug]/page::ProductPage.link */ href={next.href} data-next>
           {`Next: ${next.name}`}
         </Link>
       ) : null}

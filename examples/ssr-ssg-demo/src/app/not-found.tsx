@@ -2,6 +2,7 @@ interface NotFoundProps {
   pathname?: string;
 }
 
+// @uxid examples/ssr-ssg-demo/src/app/not-found::NotFound
 export default function NotFound({ pathname }: NotFoundProps) {
   return (
     <div className="space-y-8">
@@ -27,7 +28,7 @@ export default function NotFound({ pathname }: NotFoundProps) {
           )}
         </p>
 
-        <a
+        <a /* @uxid examples/ssr-ssg-demo/src/app/not-found::NotFound-3.link */
           href="/"
           className="inline-block bg-green-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-green-700 transition-colors"
         >
@@ -38,27 +39,27 @@ export default function NotFound({ pathname }: NotFoundProps) {
       <div className="bg-white rounded-lg shadow-md p-6">
         <h2 className="text-xl font-bold text-gray-900 mb-4">Available Pages</h2>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-          <a href="/" className="p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
+          <a /* @uxid examples/ssr-ssg-demo/src/app/not-found::NotFound-3.link-2 */ href="/" className="p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
             <div className="font-medium text-gray-900">Home</div>
             <div className="text-sm text-gray-500">SSR Page</div>
           </a>
-          <a href="/about" className="p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
+          <a /* @uxid examples/ssr-ssg-demo/src/app/not-found::NotFound-3.link-3 */ href="/about" className="p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
             <div className="font-medium text-gray-900">About</div>
             <div className="text-sm text-gray-500">SSG Page</div>
           </a>
-          <a href="/team" className="p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
+          <a /* @uxid examples/ssr-ssg-demo/src/app/not-found::NotFound-3.link-4 */ href="/team" className="p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
             <div className="font-medium text-gray-900">Team</div>
             <div className="text-sm text-gray-500">SSG Page</div>
           </a>
-          <a href="/products" className="p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
+          <a /* @uxid examples/ssr-ssg-demo/src/app/not-found::NotFound-3.link-5 */ href="/products" className="p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
             <div className="font-medium text-gray-900">Products</div>
             <div className="text-sm text-gray-500">ISR Page</div>
           </a>
-          <a href="/dashboard" className="p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
+          <a /* @uxid examples/ssr-ssg-demo/src/app/not-found::NotFound-3.link-6 */ href="/dashboard" className="p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
             <div className="font-medium text-gray-900">Dashboard</div>
             <div className="text-sm text-gray-500">Client Page</div>
           </a>
-          <a href="/api-demo" className="p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
+          <a /* @uxid examples/ssr-ssg-demo/src/app/not-found::NotFound-3.link-7 */ href="/api-demo" className="p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
             <div className="font-medium text-gray-900">API Demo</div>
             <div className="text-sm text-gray-500">Client Page</div>
           </a>

@@ -4,6 +4,7 @@ import type { PageProps } from "@farm.js/core";
 // Route segments may contain dots (e.g. /repos/kinfish/farm.js). This page
 // exists so e2e coverage can assert dotted segments reach the router instead
 // of being treated as static assets.
+// @uxid examples/basic/src/app/repos/[owner]/[repo]/page::RepoPage
 export default function RepoPage({ params = {} }: PageProps) {
   const { owner = "", repo = "" } = params;
 

@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   },
 };
 
+// @uxid packages/create-farm-app/templates/_renderers/preact/src/app/layout::RootLayout
 export default function RootLayout({ children }: { children?: ComponentChildren }) {
   return <>{children}</>;
 }

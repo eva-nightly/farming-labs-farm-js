@@ -34,6 +34,7 @@ const status = await api.jobs.importCsv.status({
   query: { handleId: queued.data!.handleId },
 });`;
 
+// @uxid examples/jobs-integration/src/app/page::HomePage
 export default async function HomePage() {
   const result = await api.jobs.tasks.list();
   const tasks = result.data || [];

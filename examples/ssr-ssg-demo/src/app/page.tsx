@@ -23,6 +23,7 @@ export const metadata = {
   description: "This page is server-rendered on each request",
 };
 
+// @uxid examples/ssr-ssg-demo/src/app/page::HomePage
 export default async function HomePage() {
   const currentTime = await getCurrentTime();
 

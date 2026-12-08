@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "Explicit browser tools for agents in a Farm application",
 };
 
+// @uxid examples/webmcp-demo/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return <main className="shell">{children}</main>;
 }

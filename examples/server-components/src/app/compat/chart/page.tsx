@@ -1,6 +1,7 @@
 import { SalesChart } from "../../../components/compat/chart";
 
 // recharts draws in a client component; the data comes from the server component.
+// @uxid examples/server-components/src/app/compat/chart/page::ChartPage
 export default function ChartPage() {
   const data = [
     { month: "Jan", sales: 12 },

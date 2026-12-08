@@ -6,6 +6,7 @@ import { apiClient } from "../lib/api";
 type Note = { id: string; text: string; createdAt: string };
 type Runtime = { desktop: boolean; dataDir: string; server: string };
 
+// @uxid examples/desktop-electrobun/src/components/notes::Notes
 export function Notes() {
   const [notes, setNotes] = useState<Note[] | null>(null);
   const [runtime, setRuntime] = useState<Runtime | null>(null);
@@ -53,9 +54,9 @@ export function Notes() {
             : `Running in a browser (${runtime.server}). Notes are saved to ${runtime.dataDir}`}
       </p>
 
-      <form onSubmit={handleSubmit} className="note-form">
-        <input name="text" required maxLength={500} placeholder="Write a note…" />
-        <button type="submit" disabled={pending}>
+      <form /* @uxid examples/desktop-electrobun/src/components/notes::Notes.form */ onSubmit={handleSubmit} className="note-form">
+        <input /* @uxid examples/desktop-electrobun/src/components/notes::Notes.text */ name="text" required maxLength={500} placeholder="Write a note…" />
+        <button /* @uxid examples/desktop-electrobun/src/components/notes::Notes.button */ type="submit" disabled={pending}>
           {pending ? "Saving…" : "Save note"}
         </button>
       </form>

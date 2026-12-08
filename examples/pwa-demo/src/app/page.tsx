@@ -1,5 +1,6 @@
 export const ssg = true;
 
+// @uxid examples/pwa-demo/src/app/page::HomePage
 export default function HomePage() {
   return (
     <section className="card">
@@ -10,7 +11,7 @@ export default function HomePage() {
         This static page and its build assets are precached. Public images use SWR, and a dedicated
         fallback appears when an uncached navigation cannot reach the server.
       </p>
-      <a href="/offline">Preview the offline fallback</a>
+      <a /* @uxid examples/pwa-demo/src/app/page::HomePage-14.link */ href="/offline">Preview the offline fallback</a>
     </section>
   );
 }

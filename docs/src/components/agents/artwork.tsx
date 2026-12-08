@@ -18,6 +18,7 @@ const field = Array.from({ length: 54 }, (_, row) =>
   }).join(""),
 );
 
+// @uxid docs/src/components/agents/artwork::AgentArtwork
 export function AgentArtwork() {
   const [ref, motion] = useArtworkMotion<HTMLDivElement>();
   return (

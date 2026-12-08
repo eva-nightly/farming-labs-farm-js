@@ -5,6 +5,7 @@ import { useTheme } from "./theme";
 // it in the layout's tree, so it reads the provider like any other client component there.
 export const island = "visible";
 
+// @uxid examples/server-components/src/components/theme-later::ThemeLater
 export function ThemeLater() {
   return <p data-testid="theme-later">{`Later theme: ${useTheme()}`}</p>;
 }

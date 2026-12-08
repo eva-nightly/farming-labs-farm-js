@@ -1,5 +1,6 @@
 import { Counter } from "./counter";
 
+// @uxid examples/hints-demo/src/app/page::Page
 export default function Page() {
   return (
     <main className="shell">
@@ -19,7 +20,7 @@ export default function Page() {
               <p className="eyebrow">Intentional test case</p>
               <h2 id="demo-heading">Three things to inspect</h2>
             </div>
-            <button className="icon-button" type="button">
+            <button /* @uxid examples/hints-demo/src/app/page::Page-13.button */ className="icon-button" type="button">
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M12 5v14M5 12h14" />
               </svg>
@@ -34,8 +35,8 @@ export default function Page() {
             </div>
           </div>
 
-          <button className="nested-control" type="button">
-            View report <a href="#details">Open details</a>
+          <button /* @uxid examples/hints-demo/src/app/page::Page-13.button-2 */ className="nested-control" type="button">
+            View report <a /* @uxid examples/hints-demo/src/app/page::Page-13.link */ href="#details">Open details</a>
           </button>
         </section>
 

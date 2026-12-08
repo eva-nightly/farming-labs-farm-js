@@ -4,6 +4,7 @@ import { ResourceLinks } from "../components/resource-links";
 
 // This page renders on the server. The "use client" components below are
 // hydrated as islands, and the rest of the page ships no JavaScript.
+// @uxid examples/stackblitz/src/app/page::HomePage
 export default function HomePage() {
   const renderedAt = new Date().toLocaleTimeString("en-US", { hour12: false });
 

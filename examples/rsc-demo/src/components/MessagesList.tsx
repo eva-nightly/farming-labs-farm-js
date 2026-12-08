@@ -10,6 +10,7 @@ type Message = {
   timestamp: string;
 };
 
+// @uxid examples/rsc-demo/src/components/MessagesList::MessagesList
 export function MessagesList() {
   const [messages, setMessages] = useState<Message[]>([]);
   const [isLoading, setIsLoading] = useState(true);

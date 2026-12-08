@@ -1,5 +1,6 @@
 import { RoundTripView } from "./round-trip-view";
 
+// @uxid examples/server-components/src/app/wire/round-trip/page::RoundTripPage
 export default function RoundTripPage() {
   const prefix = "hello";
   return (

@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { createRoot } from "react-dom/client";
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-membership::MembershipRows
 export function MembershipRows() {
   const [rows, _setRows] = useState([{ id: "a" }, { id: "b" }]);
   const [marked, setMarked] = useState(new Set(["a"]));
@@ -7,7 +8,7 @@ export function MembershipRows() {
     <main>
       <ul>
         {rows.map((row) => (
-          <li
+          <li /* @uxid packages/farm-react/fixtures/runtime-size/keyed-membership::MembershipRows.li */
             key={row.id}
             data-marked={marked.has(row.id)}
             onClick={() => setMarked(new Set([row.id]))}

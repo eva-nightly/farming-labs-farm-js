@@ -21,6 +21,7 @@ export interface TextInputProps extends Omit<
 }
 
 /** A single-line text field. `onChange` receives the string value directly. */
+// @uxid packages/farm-ui/src/TextInput::TextInput
 export function TextInput({
   value,
   defaultValue,
@@ -36,7 +37,7 @@ export function TextInput({
   ...style
 }: TextInputProps) {
   return (
-    <input
+    <input /* @uxid packages/farm-ui/src/TextInput::TextInput-2.input */
       type={type}
       value={value}
       defaultValue={defaultValue}

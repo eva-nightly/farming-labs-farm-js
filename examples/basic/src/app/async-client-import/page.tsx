@@ -5,6 +5,7 @@ import { StarButton } from "./star-button";
 // run an async component in the browser, so the page itself stays server-only
 // and Farm hydrates StarButton as its own island. e2e coverage asserts the
 // server HTML survives and the button is interactive.
+// @uxid examples/basic/src/app/async-client-import/page::AsyncClientImportPage
 export default async function AsyncClientImportPage() {
   const stars = await Promise.resolve(42);
 

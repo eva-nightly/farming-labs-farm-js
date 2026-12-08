@@ -1,5 +1,6 @@
 import UpgradeCard from "../components/upgrade-card";
 
+// @uxid examples/federation-demo/remote/src/app/page::Page
 export default function Page() {
   return (
     <main className="remote-page">

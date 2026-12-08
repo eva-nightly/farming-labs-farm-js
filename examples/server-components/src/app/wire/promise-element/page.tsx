@@ -13,6 +13,7 @@ async function card() {
   );
 }
 
+// @uxid examples/server-components/src/app/wire/promise-element/page::PromiseElementPage
 export default function PromiseElementPage() {
   return (
     <section>

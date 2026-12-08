@@ -9,6 +9,7 @@ const fetcher = (url: string) =>
     return body;
   });
 
+// @uxid examples/server-components/src/components/compat/swr-user::SwrUser
 export function SwrUser() {
   const { data } = useSWR<{ name: string }>("/api/user", fetcher, { shouldRetryOnError: false });
   return <p data-testid="swr-user">{`swr: ${data?.name ?? "none"}`}</p>;

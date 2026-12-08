@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "A signup form protected by @farm.js/bot-check",
 };
 
+// @uxid examples/bot-demo/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return <main className="shell">{children}</main>;
 }

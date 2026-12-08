@@ -20,6 +20,7 @@ function length(value: number | string | undefined): string | undefined {
 }
 
 /** An image. Renders an `img` with a cover fit by default. */
+// @uxid packages/farm-ui/src/Image::Image
 export function Image({
   src,
   alt = "",

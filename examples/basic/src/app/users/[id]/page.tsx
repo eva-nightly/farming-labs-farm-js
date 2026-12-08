@@ -5,6 +5,7 @@ import { Link } from '@farm.js/core/client'
 import type { ResolvedRouteHref } from '@farm.js/core/client'
 import type { PageProps } from '@farm.js/core'
 
+// @uxid examples/basic/src/app/users/[id]/page::UserPage
 export default function UserPage({ params = {} }: PageProps) {
   const { id = '' } = params
   
@@ -98,14 +99,14 @@ export default function UserPage({ params = {} }: PageProps) {
       <div className="bg-white rounded-lg shadow-md p-6 border border-gray-200">
         <h3 className="text-lg font-semibold mb-4 text-gray-900">🧪 Try These URLs:</h3>
         <div className="space-y-2">
-          <UrlDemo href="/users/123" description="Basic dynamic route" />
-          <UrlDemo href="/users/456?tab=settings" description="With search params" />
-          <UrlDemo href="/users/john-doe?tab=profile&sort=desc" description="String ID with multiple params" />
+          <UrlDemo /* @uxid examples/basic/src/app/users/[id]/page::UserPage.urldemo */ href="/users/123" description="Basic dynamic route" />
+          <UrlDemo /* @uxid examples/basic/src/app/users/[id]/page::UserPage.urldemo-2 */ href="/users/456?tab=settings" description="With search params" />
+          <UrlDemo /* @uxid examples/basic/src/app/users/[id]/page::UserPage.urldemo-3 */ href="/users/john-doe?tab=profile&sort=desc" description="String ID with multiple params" />
         </div>
       </div>
 
       <div>
-        <Link href="/" className="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-medium">
+        <Link /* @uxid examples/basic/src/app/users/[id]/page::UserPage.link */ href="/" className="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-medium">
           ← Back to Home
         </Link>
       </div>
@@ -113,6 +114,7 @@ export default function UserPage({ params = {} }: PageProps) {
   )
 }
 
+// @uxid examples/basic/src/app/users/[id]/page::InfoCard
 function InfoCard({ title, description, data, example }: {
   title: string
   description: string
@@ -139,6 +141,7 @@ function InfoCard({ title, description, data, example }: {
   )
 }
 
+// @uxid examples/basic/src/app/users/[id]/page::UrlDemo
 function UrlDemo({ href, description }: { href: ResolvedRouteHref; description: string }) {
   return (
     <div className="flex items-center justify-between p-3 bg-gray-50 rounded-md hover:bg-gray-100 transition-colors">
@@ -146,7 +149,7 @@ function UrlDemo({ href, description }: { href: ResolvedRouteHref; description: 
         <code className="text-sm font-mono text-blue-600">{href}</code>
         <p className="text-xs text-gray-500 mt-1">{description}</p>
       </div>
-      <Link 
+      <Link /* @uxid examples/basic/src/app/users/[id]/page::UrlDemo.link */ 
         href={href}
         className="px-3 py-1 bg-blue-600 text-white text-sm rounded hover:bg-blue-700 transition-colors"
       >

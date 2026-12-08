@@ -1,5 +1,6 @@
 import { api } from "../../lib/api";
 
+// @uxid examples/workos-integration/src/app/dashboard/page::DashboardPage
 export default async function DashboardPage() {
   const result = await api.auth.session.get();
   const session = result.data?.authenticated ? result.data : null;
@@ -14,7 +15,7 @@ export default async function DashboardPage() {
         {!session ? (
           <>
             <p>You need to sign in before accessing the dashboard.</p>
-            <a className="primary-link" href="/login?returnTo=/dashboard">
+            <a /* @uxid examples/workos-integration/src/app/dashboard/page::DashboardPage-14.link */ className="primary-link" href="/login?returnTo=/dashboard">
               Sign In with WorkOS
             </a>
           </>
@@ -43,12 +44,12 @@ export default async function DashboardPage() {
               </div>
             </div>
             <div className="action-row">
-              <form action="/logout" className="logout-form" method="post">
-                <button className="ghost-button" type="submit">
+              <form /* @uxid examples/workos-integration/src/app/dashboard/page::DashboardPage-14.form */ action="/logout" className="logout-form" method="post">
+                <button /* @uxid examples/workos-integration/src/app/dashboard/page::DashboardPage-14.button */ className="ghost-button" type="submit">
                   Logout
                 </button>
               </form>
-              <a className="secondary-link" href="/">
+              <a /* @uxid examples/workos-integration/src/app/dashboard/page::DashboardPage-14.link-2 */ className="secondary-link" href="/">
                 Return Home
               </a>
             </div>

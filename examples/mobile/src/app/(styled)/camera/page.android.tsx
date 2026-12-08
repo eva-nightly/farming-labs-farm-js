@@ -21,6 +21,7 @@ async function listNotes(): Promise<Note[]> {
 
 export const metadata = { title: "Camera roll" };
 
+// @uxid examples/mobile/src/app/(styled)/camera/page.android::AndroidCameraScreen
 export default function AndroidCameraScreen() {
   const navigate = useNavigate();
   const { data: notes = [], error, refetch } = useServerQuery(listNotes, undefined);
@@ -45,7 +46,7 @@ export default function AndroidCameraScreen() {
         data={notes}
         keyExtractor={(note) => note.id}
         renderItem={({ item }) => (
-          <Pressable
+          <Pressable /* @uxid examples/mobile/src/app/(styled)/camera/page.android::AndroidCameraScreen.pressable */
             accessibilityRole="link"
             onPress={() => navigate(`/notes/${item.id}`)}
             style={({ pressed }) => [styles.row, pressed && styles.pressed]}
@@ -54,7 +55,7 @@ export default function AndroidCameraScreen() {
           </Pressable>
         )}
       />
-      <Pressable
+      <Pressable /* @uxid examples/mobile/src/app/(styled)/camera/page.android::AndroidCameraScreen.pressable-2 */
         accessibilityRole="button"
         disabled={saving}
         onPress={quickNote}
@@ -63,7 +64,7 @@ export default function AndroidCameraScreen() {
       >
         <Text style={styles.buttonText}>{saving ? "Saving..." : "Quick note (server function)"}</Text>
       </Pressable>
-      <Pressable
+      <Pressable /* @uxid examples/mobile/src/app/(styled)/camera/page.android::AndroidCameraScreen.pressable-3 */
         accessibilityRole="button"
         onPress={() => navigate("/notes/new")}
         style={({ pressed }) => [styles.button, pressed && styles.pressed]}

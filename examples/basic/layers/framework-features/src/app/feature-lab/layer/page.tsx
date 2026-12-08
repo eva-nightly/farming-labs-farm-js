@@ -1,3 +1,4 @@
+// @uxid examples/basic/layers/framework-features/src/app/feature-lab/layer/page::FrameworkFeaturesLayerPage
 export default function FrameworkFeaturesLayerPage() {
   return (
     <main className="mx-auto max-w-3xl space-y-4 px-6 py-12">

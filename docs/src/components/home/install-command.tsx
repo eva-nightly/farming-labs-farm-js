@@ -60,6 +60,7 @@ const commands: readonly CommandOption[] = [
   },
 ];
 
+// @uxid docs/src/components/home/install-command::InstallCommand
 export function InstallCommand() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [copyState, setCopyState] = useState<"idle" | "copying" | "copied" | "failed">("idle");
@@ -120,7 +121,7 @@ export function InstallCommand() {
 
   return (
     <div className="overflow-hidden border border-white/14 bg-black/95 shadow-[0_12px_36px_rgba(0,0,0,0.34)] backdrop-blur-sm">
-      <div
+      <div /* @uxid docs/src/components/home/install-command::InstallCommand.div */
         aria-label="Setup method"
         className="grid min-w-0 grid-cols-5 border-b border-white/10"
         role="tablist"
@@ -129,7 +130,7 @@ export function InstallCommand() {
           const TabIcon = item.icon;
 
           return (
-            <button
+            <button /* @uxid docs/src/components/home/install-command::InstallCommand.button */
               key={item.label}
               aria-controls="install-command-panel"
               aria-selected={activeIndex === index}
@@ -172,7 +173,7 @@ export function InstallCommand() {
         })}
       </div>
 
-      <div
+      <div /* @uxid docs/src/components/home/install-command::InstallCommand.div-2 */
         aria-labelledby={`install-tab-${activeCommand.label.toLowerCase()}`}
         className="grid min-h-9 min-w-0 grid-cols-[2rem_minmax(0,1fr)_auto] items-stretch sm:min-h-10 sm:grid-cols-[2.25rem_minmax(0,1fr)_auto]"
         id="install-command-panel"
@@ -195,7 +196,7 @@ export function InstallCommand() {
             <span className="min-w-0 truncate whitespace-nowrap">{activeCommand.command}</span>
           </code>
         </div>
-        <button
+        <button /* @uxid docs/src/components/home/install-command::InstallCommand.button-2 */
           aria-label={`${copyLabel} ${copyTarget}`}
           className="inline-flex min-w-9 shrink-0 items-center justify-center gap-1 border-l border-white/10 bg-white/[0.025] px-1.5 font-mono text-[8px] font-normal uppercase tracking-normal text-white/48 transition-[background-color,color] duration-150 hover:bg-white/[0.075] hover:text-white focus-visible:z-10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-white sm:min-w-[4.25rem] sm:px-2 sm:text-[9px]"
           onClick={copyCommand}

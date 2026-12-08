@@ -1,5 +1,6 @@
 import { MiddlewareActions } from "../components/MiddlewareActions";
 
+// @uxid examples/rsc-demo/src/server-fn-middleware/page::ServerFnMiddlewarePage
 export default function ServerFnMiddlewarePage() {
   return (
     <section className="mx-auto max-w-3xl space-y-8 px-6 py-12">

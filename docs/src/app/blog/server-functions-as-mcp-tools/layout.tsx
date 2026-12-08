@@ -15,6 +15,7 @@ export const metadata = {
 
 const art = POST_ART[serverFnToolsPost.href];
 
+// @uxid docs/src/app/blog/server-functions-as-mcp-tools/layout::ServerFnToolsLayout
 export default function ServerFnToolsLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

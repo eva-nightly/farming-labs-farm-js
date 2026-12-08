@@ -3,6 +3,7 @@
 import React from 'react';
 import ClientQueryDemo from './client-demo';
 
+// @uxid examples/basic/src/app/query-demo/page::QueryDemoPage
 export default function QueryDemoPage() {
   return (
     <div className="min-h-screen bg-gray-50 py-8">

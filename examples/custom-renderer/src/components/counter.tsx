@@ -14,6 +14,7 @@ export interface CounterProps {
   crops: Map<string, number>;
 }
 
+// @uxid examples/custom-renderer/src/components/counter::Counter
 export function Counter(props: CounterProps) {
   const [count, setCount] = useState(0);
   // Effects run once the island has hydrated; the e2e tests wait for this attribute.
@@ -27,7 +28,7 @@ export function Counter(props: CounterProps) {
       id={`island-${props.name}`}
       data-hydrated={hydrated ? "true" : undefined}
     >
-      <button type="button" onClick={() => setCount((n) => n + 1)}>
+      <button /* @uxid examples/custom-renderer/src/components/counter::Counter.button */ type="button" onClick={() => setCount((n) => n + 1)}>
         {props.label}: {count}
       </button>
       {/* What the browser got for the props, once the island runs there. */}

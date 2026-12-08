@@ -2,6 +2,7 @@ import { WidgetCounter } from "@farm-fixtures/widget-kit";
 
 // A server component: the app renders it, and it renders the client component of a package
 // only this workspace package depends on.
+// @uxid examples/server-components/fixtures/workspace-ui/src/index::WidgetPanel
 export function WidgetPanel({ title }: { title: string }) {
   return (
     <article>

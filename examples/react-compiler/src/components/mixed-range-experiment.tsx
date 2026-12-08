@@ -26,6 +26,7 @@ const initialItems: MixedItem[] = Array.from({ length: 32 }, (_, itemIndex) => (
 
 let mixedRangeOwnerExecutions = 0;
 
+// @uxid examples/react-compiler/src/components/mixed-range-experiment::MixedRangeExperiment
 export function MixedRangeExperiment() {
   const [title, setTitle] = useState("MIXED INVENTORY");
   const [accent, setAccent] = useState(false);
@@ -119,10 +120,10 @@ export function MixedRangeExperiment() {
       </dl>
 
       <div className="heavy-controls composable-controls">
-        <button data-action="mixed-range-reconcile" type="button" onClick={reconcileMixedRanges}>
+        <button /* @uxid examples/react-compiler/src/components/mixed-range-experiment::MixedRangeExperiment.button */ data-action="mixed-range-reconcile" type="button" onClick={reconcileMixedRanges}>
           Reconcile every range <span aria-hidden="true">↗</span>
         </button>
-        <button data-action="mixed-range-replace" type="button" onClick={replaceOneRow}>
+        <button /* @uxid examples/react-compiler/src/components/mixed-range-experiment::MixedRangeExperiment.button-2 */ data-action="mixed-range-replace" type="button" onClick={replaceOneRow}>
           Replace one row
         </button>
       </div>

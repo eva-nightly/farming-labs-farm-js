@@ -21,6 +21,7 @@ function getMessage(error: unknown): string {
   return 'Unknown error';
 }
 
+// @uxid examples/basic/src/app/error::ErrorBoundary
 export default function ErrorBoundary({ error, reset, path }: ErrorBoundaryProps) {
   return (
     <div className="min-h-[200px] flex flex-col items-center justify-center rounded-lg border border-red-200 bg-red-50 p-6">
@@ -31,7 +32,7 @@ export default function ErrorBoundary({ error, reset, path }: ErrorBoundaryProps
       {path != null && (
         <p className="text-xs text-red-600 mb-4">Route: {path}</p>
       )}
-      <button
+      <button /* @uxid examples/basic/src/app/error::ErrorBoundary.button */
         type="button"
         onClick={reset}
         className="px-4 py-2 bg-red-600 text-white rounded-md hover:bg-red-700 text-sm font-medium"

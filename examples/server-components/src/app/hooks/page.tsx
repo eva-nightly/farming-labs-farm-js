@@ -6,6 +6,7 @@ import {
   RouterProbe,
 } from "../../components/hooks/probes";
 
+// @uxid examples/server-components/src/app/hooks/page::HooksPage
 export default function HooksPage() {
   return (
     <section>

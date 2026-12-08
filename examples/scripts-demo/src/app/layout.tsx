@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "Typed and lifecycle-aware third-party browser scripts",
 };
 
+// @uxid examples/scripts-demo/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return <main className="shell">{children}</main>;
 }

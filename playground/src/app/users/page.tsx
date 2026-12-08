@@ -1,6 +1,7 @@
 import React from "react";
 import type { PageProps } from "@farm.js/core";
 
+// @uxid playground/src/app/users/page::UsersPage
 export default function UsersPage({ params, searchParams }: PageProps) {
   const users = [
     { id: 1, name: "Alice Johnson", email: "alice@example.com" },
@@ -40,7 +41,7 @@ export default function UsersPage({ params, searchParams }: PageProps) {
               <h3 style={{ margin: "0 0 0.25rem 0", color: "#1e293b" }}>{user.name}</h3>
               <p style={{ margin: 0, color: "#64748b", fontSize: "0.875rem" }}>{user.email}</p>
             </div>
-            <a
+            <a /* @uxid playground/src/app/users/page::UsersPage.link */
               href={`/users/${user.id}`}
               style={{
                 padding: "0.5rem 1rem",

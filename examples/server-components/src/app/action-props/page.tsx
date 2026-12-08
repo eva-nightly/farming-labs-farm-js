@@ -5,6 +5,7 @@ import { addTodo } from "../action/actions";
 
 export const dynamic = "force-dynamic";
 
+// @uxid examples/server-components/src/app/action-props/page::ActionPropsPage
 export default function ActionPropsPage() {
   return (
     <section>

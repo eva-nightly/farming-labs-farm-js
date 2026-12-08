@@ -6,13 +6,14 @@ interface Row {
   label: string;
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-slice::SliceTable
 export function SliceTable() {
   const [rows, setRows] = useState<Row[]>(
     Array.from({ length: 1_000 }, (_, id) => ({ id, label: `Row ${id}` })),
   );
   return (
     <main>
-      <button onClick={() => setRows((current) => current.slice(1))}>Drop first</button>
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-slice::SliceTable.button */ onClick={() => setRows((current) => current.slice(1))}>Drop first</button>
       <ul>
         {rows.map((row) => (
           <li data-id={row.id} key={row.id}>

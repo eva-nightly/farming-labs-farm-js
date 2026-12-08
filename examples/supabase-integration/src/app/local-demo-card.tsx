@@ -41,6 +41,7 @@ function asEchoResult(value: unknown): LocalDemoEchoResult | null {
   return null;
 }
 
+// @uxid examples/supabase-integration/src/app/local-demo-card::LocalDemoCard
 export default function LocalDemoCard() {
   const [message, setMessage] = useState("Farm custom integrations");
   const [status, setStatus] = useState<LocalDemoStatusResult | null>(null);
@@ -142,7 +143,7 @@ export default function LocalDemoCard() {
       ) : null}
 
       <div className="action-row">
-        <button className="ghost-button" type="button" onClick={refreshStatus} disabled={loadingStatus}>
+        <button /* @uxid examples/supabase-integration/src/app/local-demo-card::LocalDemoCard.button */ className="ghost-button" type="button" onClick={refreshStatus} disabled={loadingStatus}>
           {loadingStatus ? <span className="button-spinner" aria-hidden="true" /> : null}
           <span>{loadingStatus ? "Refreshing status..." : "Refresh local status"}</span>
         </button>
@@ -156,10 +157,10 @@ export default function LocalDemoCard() {
         <pre>{JSON.stringify(status, null, 2)}</pre>
       </div>
 
-      <form className="auth-form" onSubmit={handleEcho}>
-        <label className="auth-label">
+      <form /* @uxid examples/supabase-integration/src/app/local-demo-card::LocalDemoCard.form */ className="auth-form" onSubmit={handleEcho}>
+        <label /* @uxid examples/supabase-integration/src/app/local-demo-card::LocalDemoCard.label */ className="auth-label">
           <span>Echo Message</span>
-          <input
+          <input /* @uxid examples/supabase-integration/src/app/local-demo-card::LocalDemoCard.input */
             className="auth-input"
             type="text"
             value={message}
@@ -169,7 +170,7 @@ export default function LocalDemoCard() {
           />
         </label>
 
-        <button
+        <button /* @uxid examples/supabase-integration/src/app/local-demo-card::LocalDemoCard.button-2 */
           className="auth-submit"
           type="submit"
           disabled={submittingEcho || message.trim().length === 0}

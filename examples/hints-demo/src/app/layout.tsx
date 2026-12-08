@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "Development accessibility, performance, HTML, and third-party hints",
 };
 
+// @uxid examples/hints-demo/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return (
     <html lang="en">

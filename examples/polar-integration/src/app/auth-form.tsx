@@ -7,6 +7,7 @@ interface AuthFormProps {
   mode: "sign-in" | "sign-up";
 }
 
+// @uxid examples/polar-integration/src/app/auth-form::AuthForm
 export function AuthForm({ mode }: AuthFormProps) {
   const [hydrated, setHydrated] = useState(false);
   const [pending, setPending] = useState(false);
@@ -48,32 +49,32 @@ export function AuthForm({ mode }: AuthFormProps) {
           ? "Use Better Auth email sessions, then continue to the Polar billing dashboard."
           : "Create a local Better Auth user, then continue to the Polar billing dashboard."}
       </p>
-      <form className="mock-form" onSubmit={submit}>
+      <form /* @uxid examples/polar-integration/src/app/auth-form::AuthForm-3.form */ className="mock-form" onSubmit={submit}>
         {mode === "sign-up" ? (
-          <label>
+          <label /* @uxid examples/polar-integration/src/app/auth-form::AuthForm-3.label */>
             Name
-            <input defaultValue="Polar Tester" name="name" placeholder="Polar Tester" type="text" />
+            <input /* @uxid examples/polar-integration/src/app/auth-form::AuthForm-3.name */ defaultValue="Polar Tester" name="name" placeholder="Polar Tester" type="text" />
           </label>
         ) : null}
-        <label>
+        <label /* @uxid examples/polar-integration/src/app/auth-form::AuthForm-3.label-2 */>
           Email
-          <input
+          <input /* @uxid examples/polar-integration/src/app/auth-form::AuthForm-3.email */
             defaultValue="polar@farmjs.dev"
             name="email"
             placeholder="polar@farmjs.dev"
             type="email"
           />
         </label>
-        <label>
+        <label /* @uxid examples/polar-integration/src/app/auth-form::AuthForm-3.label-3 */>
           Password
-          <input
+          <input /* @uxid examples/polar-integration/src/app/auth-form::AuthForm-3.password */
             defaultValue="secret123"
             name="password"
             placeholder="••••••••"
             type="password"
           />
         </label>
-        <button className="primary-button" disabled={!hydrated || pending} type="submit">
+        <button /* @uxid examples/polar-integration/src/app/auth-form::AuthForm-3.button */ className="primary-button" disabled={!hydrated || pending} type="submit">
           {!hydrated
             ? "Loading client..."
             : pending
@@ -84,7 +85,7 @@ export function AuthForm({ mode }: AuthFormProps) {
         </button>
       </form>
       {error ? <div className="notice notice-error">{error}</div> : null}
-      <a className="secondary-link" href="/">
+      <a /* @uxid examples/polar-integration/src/app/auth-form::AuthForm-3.link */ className="secondary-link" href="/">
         Back home
       </a>
     </section>

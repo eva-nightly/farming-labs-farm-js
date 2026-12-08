@@ -1,5 +1,6 @@
 import React from "react";
 
+// @uxid examples/basic/src/app/boundaries/loading/slow-details::SlowDetails
 export default async function SlowDetails() {
   await new Promise((resolve) => setTimeout(resolve, 2500));
 

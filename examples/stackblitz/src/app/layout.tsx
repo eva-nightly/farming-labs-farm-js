@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   },
 };
 
+// @uxid examples/stackblitz/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return (
     <html lang="en">

@@ -1,5 +1,6 @@
 import { ServerQueryDemo } from "../components/ServerQueryDemo";
 
+// @uxid examples/rsc-demo/src/server-query/page::ServerQueryPage
 export default function ServerQueryPage() {
   return (
     <section className="mx-auto max-w-3xl space-y-8 px-6 py-12">

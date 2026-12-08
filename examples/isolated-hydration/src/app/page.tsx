@@ -1,6 +1,7 @@
 import { IdleIsland } from "../components/idle-island";
 import { VisibleIsland } from "../components/visible-island";
 
+// @uxid examples/isolated-hydration/src/app/page::HomePage
 export default function HomePage() {
   return (
     <main>

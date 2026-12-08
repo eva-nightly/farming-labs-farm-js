@@ -2,16 +2,17 @@
 import { use, useState } from "react";
 import { hold, type Holder } from "./actions";
 
+// @uxid examples/server-components/src/app/wire/promise-cycle/holder-view::HolderView
 export function HolderView({ holder }: { holder: Holder }) {
   const settled = use(holder.self!);
   const [clicks, setClicks] = useState(0);
   const [reply, setReply] = useState("");
   return (
     <div>
-      <button type="button" onClick={() => setClicks(clicks + 1)}>
+      <button /* @uxid examples/server-components/src/app/wire/promise-cycle/holder-view::HolderView.button */ type="button" onClick={() => setClicks(clicks + 1)}>
         {`${settled.name} ${String(settled === holder)} ${clicks}`}
       </button>
-      <button
+      <button /* @uxid examples/server-components/src/app/wire/promise-cycle/holder-view::HolderView.button-2 */
         type="button"
         onClick={async () => {
           const answer = await hold();

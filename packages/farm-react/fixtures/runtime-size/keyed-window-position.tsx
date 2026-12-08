@@ -17,6 +17,7 @@ interface WindowPositionTableProps {
   second: Row[];
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-window-position::WindowPositionTable
 export function WindowPositionTable({ first, second }: WindowPositionTableProps) {
   const [rows, setRows] = useState<Row[]>([
     { id: 1, label: "Alpha" },
@@ -25,7 +26,7 @@ export function WindowPositionTable({ first, second }: WindowPositionTableProps)
   ]);
   return (
     <main>
-      <button
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-window-position::WindowPositionTable.button */
         onClick={() => {
           setRows((current) => current.toSpliced(1, 1, ...first));
           setRows((current) => current.toSpliced(2, 1, ...second));

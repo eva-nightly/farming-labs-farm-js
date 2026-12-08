@@ -5,6 +5,7 @@ import { useState } from "react";
 let compiledExecutions = 0;
 let reactExecutions = 0;
 
+// @uxid examples/react-compiler/src/components/compiler-comparison::CompiledCounter
 export function CompiledCounter() {
   const [count, setCount] = useState(0);
   const statusClass =
@@ -40,7 +41,7 @@ export function CompiledCounter() {
 
       <p className={statusClass}>{statusText}</p>
 
-      <button
+      <button /* @uxid examples/react-compiler/src/components/compiler-comparison::CompiledCounter.button */
         type="button"
         data-action="update"
         onClick={() => setCount((value) => value + 1)}
@@ -52,6 +53,7 @@ export function CompiledCounter() {
   );
 }
 
+// @uxid examples/react-compiler/src/components/compiler-comparison::BaseReactCounter
 export function BaseReactCounter() {
   "use no compiler";
 
@@ -88,7 +90,7 @@ export function BaseReactCounter() {
         {count > 0 ? "React tree committed" : "Ready for an update"}
       </p>
 
-      <button
+      <button /* @uxid examples/react-compiler/src/components/compiler-comparison::BaseReactCounter.button */
         type="button"
         data-action="update"
         onClick={() => setCount((value) => value + 1)}
@@ -100,6 +102,7 @@ export function BaseReactCounter() {
   );
 }
 
+// @uxid examples/react-compiler/src/components/compiler-comparison::CompilerComparison
 export function CompilerComparison() {
   return (
     <section aria-labelledby="comparison-title">

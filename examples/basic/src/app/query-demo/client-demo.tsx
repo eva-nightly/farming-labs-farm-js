@@ -24,6 +24,7 @@ const parseAsColor = createParser({
   serialize: (value: string) => value,
 });
 
+// @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo
 export default function ClientQueryDemo() {
   const [search, setSearch] = useQueryState('search', asString);
   const [count, setCount] = useQueryState('count', asInteger.withDefault!(0));
@@ -100,8 +101,8 @@ export default function ClientQueryDemo() {
           
           <div className="space-y-4">
             <div>
-              <label className="block text-sm font-medium mb-2">Search:</label>
-              <input
+              <label /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.label */ className="block text-sm font-medium mb-2">Search:</label>
+              <input /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.input */
                 type="text"
                 value={search || ''}
                 onChange={(e) => setSearch(e.target.value || null)}
@@ -111,15 +112,15 @@ export default function ClientQueryDemo() {
             </div>
 
             <div>
-              <label className="block text-sm font-medium mb-2">Count: {count}</label>
+              <label /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.label-2 */ className="block text-sm font-medium mb-2">Count: {count}</label>
               <div className="flex gap-2">
-                <button
+                <button /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.button */
                   onClick={() => setCount((count || 0) - 1)}
                   className="px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600"
                 >
                   -
                 </button>
-                <button
+                <button /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.button-2 */
                   onClick={() => setCount((count || 0) + 1)}
                   className="px-3 py-1 bg-green-500 text-white rounded hover:bg-green-600"
                 >
@@ -129,8 +130,8 @@ export default function ClientQueryDemo() {
             </div>
 
             <div>
-              <label className="block text-sm font-medium mb-2">Price:</label>
-              <input
+              <label /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.label-3 */ className="block text-sm font-medium mb-2">Price:</label>
+              <input /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.number */
                 type="number"
                 step="0.01"
                 value={price || ''}
@@ -141,8 +142,8 @@ export default function ClientQueryDemo() {
             </div>
 
             <div>
-              <label className="flex items-center">
-                <input
+              <label /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.label-4 */ className="flex items-center">
+                <input /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.checkbox */
                   type="checkbox"
                   checked={enabled || false}
                   onChange={(e) => setEnabled(e.target.checked)}
@@ -153,24 +154,24 @@ export default function ClientQueryDemo() {
             </div>
 
             <div>
-              <label className="block text-sm font-medium mb-2">Color:</label>
-              <select
+              <label /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.label-5 */ className="block text-sm font-medium mb-2">Color:</label>
+              <select /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.select */
                 value={color || ''}
                 onChange={(e) => setColor(e.target.value || null)}
                 className="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500 w-full"
               >
-                <option value="">Select color</option>
-                <option value="red">Red</option>
-                <option value="blue">Blue</option>
-                <option value="green">Green</option>
-                <option value="yellow">Yellow</option>
-                <option value="purple">Purple</option>
+                <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option */ value="">Select color</option>
+                <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-2 */ value="red">Red</option>
+                <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-3 */ value="blue">Blue</option>
+                <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-4 */ value="green">Green</option>
+                <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-5 */ value="yellow">Yellow</option>
+                <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-6 */ value="purple">Purple</option>
               </select>
             </div>
 
             <div>
-              <label className="block text-sm font-medium mb-2">Date:</label>
-              <input
+              <label /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.label-6 */ className="block text-sm font-medium mb-2">Date:</label>
+              <input /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.date */
                 type="date"
                 value={date ? date.toISOString().split('T')[0] : ''}
                 onChange={(e) => setDate(e.target.value ? new Date(e.target.value) : null)}
@@ -179,12 +180,12 @@ export default function ClientQueryDemo() {
             </div>
 
             <div>
-              <label className="block text-sm font-medium mb-2">Tags:</label>
+              <label /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.label-7 */ className="block text-sm font-medium mb-2">Tags:</label>
               <div className="flex flex-wrap gap-2 mb-2">
                 {(tags || []).map((tag, index) => (
                   <span key={index} className="flex items-center bg-purple-100 text-purple-800 text-xs px-2.5 py-0.5 rounded-full">
                     {tag}
-                    <button
+                    <button /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.button-3 */
                       onClick={() => setTags((tags || []).filter((_, i) => i !== index))}
                       className="ml-1 text-purple-600 hover:text-purple-900"
                     >
@@ -193,7 +194,7 @@ export default function ClientQueryDemo() {
                   </span>
                 ))}
               </div>
-              <input
+              <input /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.input-2 */
                 type="text"
                 placeholder="Add tag (press Enter)..."
                 onKeyDown={(e) => {
@@ -216,15 +217,15 @@ export default function ClientQueryDemo() {
           
           <div className="space-y-4">
             <div>
-              <label className="block text-sm font-medium mb-2">JSON Filters:</label>
+              <label /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.label-8 */ className="block text-sm font-medium mb-2">JSON Filters:</label>
               <div className="flex gap-2 mb-2">
-                <input
+                <input /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.input-3 */
                   type="text"
                   value={jsonInput}
                   onChange={(e) => setJsonInput(e.target.value)}
                   className="flex-1 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500"
                 />
-                <button
+                <button /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.button-4 */
                   onClick={handleJsonUpdate}
                   className="px-3 py-2 bg-purple-500 text-white rounded hover:bg-purple-600"
                 >
@@ -237,24 +238,24 @@ export default function ClientQueryDemo() {
             </div>
 
             <div>
-              <label className="block text-sm font-medium mb-2">Multi State:</label>
+              <label /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.label-9 */ className="block text-sm font-medium mb-2">Multi State:</label>
               <div className="space-y-2">
-                <input
+                <input /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.input-4 */
                   type="text"
                   value={multiState?.name || ''}
                   onChange={(e) => setMultiState({ ...multiState, name: e.target.value || null })}
                   placeholder="Name"
                   className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500"
                 />
-                <input
+                <input /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.number-2 */
                   type="number"
                   value={multiState.age || ''}
                   onChange={(e) => setMultiState({ ...multiState, age: e.target.value ? parseInt(e.target.value) : null })}
                   placeholder="Age"
                   className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500"
                 />
-                <label className="flex items-center">
-                  <input
+                <label /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.label-10 */ className="flex items-center">
+                  <input /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.checkbox-2 */
                     type="checkbox"
                     checked={multiState.active || false}
                     onChange={(e) => setMultiState({ ...multiState, active: e.target.checked })}
@@ -266,9 +267,9 @@ export default function ClientQueryDemo() {
             </div>
 
             <div>
-              <label className="block text-sm font-medium mb-2">Pagination:</label>
+              <label /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.label-11 */ className="block text-sm font-medium mb-2">Pagination:</label>
               <div className="flex items-center gap-2 flex-wrap">
-                <button
+                <button /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.button-5 */
                   onClick={() => pagination.setPage(pagination.page - 1)}
                   disabled={pagination.page <= 1}
                   className="px-3 py-1 bg-gray-500 text-white rounded hover:bg-gray-600 disabled:opacity-50"
@@ -276,29 +277,29 @@ export default function ClientQueryDemo() {
                   Previous
                 </button>
                 <span className="text-sm">Page {pagination.page} of 10</span>
-                <button
+                <button /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.button-6 */
                   onClick={() => pagination.setPage(pagination.page + 1)}
                   disabled={pagination.page >= 10}
                   className="px-3 py-1 bg-gray-500 text-white rounded hover:bg-gray-600 disabled:opacity-50"
                 >
                   Next
                 </button>
-                <select
+                <select /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.select-2 */
                   value={pagination.limit}
                   onChange={(e) => pagination.setLimit(parseInt(e.target.value))}
                   className="px-2 py-1 border border-gray-300 rounded"
                 >
-                  <option value={5}>5 per page</option>
-                  <option value={10}>10 per page</option>
-                  <option value={20}>20 per page</option>
+                  <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-7 */ value={5}>5 per page</option>
+                  <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-8 */ value={10}>10 per page</option>
+                  <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-9 */ value={20}>20 per page</option>
                 </select>
               </div>
             </div>
 
             <div>
-              <label className="block text-sm font-medium mb-2">Search Filters:</label>
+              <label /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.label-12 */ className="block text-sm font-medium mb-2">Search Filters:</label>
               <div className="space-y-2">
-                <input
+                <input /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.input-5 */
                   type="text"
                   value={searchFilters.search || ''}
                   onChange={(e) => searchFilters.setSearch(e.target.value || null)}
@@ -306,27 +307,27 @@ export default function ClientQueryDemo() {
                   className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500"
                 />
                 <div className="flex gap-2">
-                  <select
+                  <select /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.select-3 */
                     value={searchFilters.filters.category || 'all'}
                     onChange={(e) => searchFilters.setFilters({ ...searchFilters.filters, category: e.target.value })}
                     className="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500 flex-1"
                   >
-                    <option value="all">All Categories</option>
-                    <option value="tech">Technology</option>
-                    <option value="business">Business</option>
-                    <option value="lifestyle">Lifestyle</option>
+                    <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-10 */ value="all">All Categories</option>
+                    <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-11 */ value="tech">Technology</option>
+                    <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-12 */ value="business">Business</option>
+                    <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-13 */ value="lifestyle">Lifestyle</option>
                   </select>
-                  <select
+                  <select /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.select-4 */
                     value={searchFilters.filters.sort || 'name'}
                     onChange={(e) => searchFilters.setFilters({ ...searchFilters.filters, sort: e.target.value })}
                     className="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500 flex-1"
                   >
-                    <option value="name">Sort by Name</option>
-                    <option value="date">Sort by Date</option>
-                    <option value="price">Sort by Price</option>
+                    <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-14 */ value="name">Sort by Name</option>
+                    <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-15 */ value="date">Sort by Date</option>
+                    <option /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.option-16 */ value="price">Sort by Price</option>
                   </select>
                 </div>
-                <button
+                <button /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.button-7 */
                   onClick={searchFilters.clearFilters}
                   className="px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600 w-full"
                 >
@@ -377,13 +378,13 @@ export default function ClientQueryDemo() {
       </div>
 
       <div className="mt-6 flex gap-4">
-        <button
+        <button /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.button-8 */
           onClick={clearAll}
           className="px-6 py-2 bg-red-500 text-white rounded-md hover:bg-red-600 focus:outline-none focus:ring-2 focus:ring-red-500"
         >
           Clear All State
         </button>
-        <button
+        <button /* @uxid examples/basic/src/app/query-demo/client-demo::ClientQueryDemo.button-9 */
           onClick={() => window.location.reload()}
           className="px-6 py-2 bg-gray-500 text-white rounded-md hover:bg-gray-600 focus:outline-none focus:ring-2 focus:ring-gray-500"
         >

@@ -13,6 +13,7 @@ const tools = clientTools(
   }),
 );
 
+// @uxid examples/tanstack-ai-chat/src/app/chat::Chat
 export function Chat() {
   const [input, setInput] = useState("");
   const { messages, sendMessage, isLoading, stop, error } = useChat({
@@ -59,19 +60,19 @@ export function Chat() {
 
       {error ? <p className="error">{error.message}</p> : null}
 
-      <form onSubmit={submit}>
-        <input
+      <form /* @uxid examples/tanstack-ai-chat/src/app/chat::Chat.form */ onSubmit={submit}>
+        <input /* @uxid examples/tanstack-ai-chat/src/app/chat::Chat.input */
           aria-label="Message"
           onChange={(event) => setInput(event.target.value)}
           placeholder="Ask about Farm.js"
           value={input}
         />
         {isLoading ? (
-          <button onClick={stop} type="button">
+          <button /* @uxid examples/tanstack-ai-chat/src/app/chat::Chat.button */ onClick={stop} type="button">
             Stop
           </button>
         ) : (
-          <button type="submit">Send</button>
+          <button /* @uxid examples/tanstack-ai-chat/src/app/chat::Chat.button-2 */ type="submit">Send</button>
         )}
       </form>
     </section>

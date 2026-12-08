@@ -64,6 +64,7 @@ const styles = stylex.create({
   },
 });
 
+// @uxid examples/stylex-demo/src/app/page::HomePage
 export default function HomePage() {
   const [count, setCount] = useState(0);
 
@@ -75,7 +76,7 @@ export default function HomePage() {
         <p {...stylex.props(styles.copy)}>
           These styles are extracted at build time and update through CSS HMR during development.
         </p>
-        <button {...stylex.props(styles.button)} onClick={() => setCount((value) => value + 1)}>
+        <button /* @uxid examples/stylex-demo/src/app/page::HomePage-23.button */ {...stylex.props(styles.button)} onClick={() => setCount((value) => value + 1)}>
           Count: {count}
         </button>
       </section>

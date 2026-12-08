@@ -9,6 +9,7 @@ interface LoadingBoundaryProps {
   params?: Record<string, string>;
 }
 
+// @uxid examples/basic/src/app/boundaries/loading/loading::LoadingBoundary
 export default function LoadingBoundary({ path }: LoadingBoundaryProps) {
   return (
     <div data-testid="route-loading-boundary" className="rounded-lg border border-blue-200 bg-blue-50 p-6">

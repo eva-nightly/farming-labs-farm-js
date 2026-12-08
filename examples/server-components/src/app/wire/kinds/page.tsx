@@ -1,6 +1,7 @@
 import { Counter } from "../../../components/counter";
 import { KindsView } from "./kinds-view";
 
+// @uxid examples/server-components/src/app/wire/kinds/page::KindsPage
 export default function KindsPage() {
   const form = new FormData();
   form.append("name", "page");

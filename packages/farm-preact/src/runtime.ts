@@ -47,6 +47,7 @@ interface ErrorBoundaryState {
   error?: unknown;
 }
 
+// @uxid packages/farm-preact/src/runtime::ErrorBoundary
 export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundaryState> {
   state: ErrorBoundaryState = {};
 

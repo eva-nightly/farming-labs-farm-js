@@ -15,6 +15,7 @@ export const metadata = {
 
 const art = POST_ART[launchPost.href];
 
+// @uxid docs/src/app/blog/0.1.0/layout::LaunchPostLayout
 export default function LaunchPostLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

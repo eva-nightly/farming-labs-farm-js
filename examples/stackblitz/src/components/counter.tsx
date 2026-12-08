@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 
+// @uxid examples/stackblitz/src/components/counter::Counter
 export function Counter() {
   // The directive opts this component into the AOT compiler:
   // its state updates patch the DOM directly instead of re-rendering through
@@ -11,14 +12,14 @@ export function Counter() {
 
   return (
     <div className="flex items-center gap-4">
-      <button
+      <button /* @uxid examples/stackblitz/src/components/counter::Counter-5.button */
         onClick={() => setCount((c) => c - 1)}
         className="h-9 w-9 rounded-md border border-white/15 text-lg transition hover:bg-white/10"
       >
         −
       </button>
       <span className="min-w-12 text-center font-mono text-2xl">{count}</span>
-      <button
+      <button /* @uxid examples/stackblitz/src/components/counter::Counter-5.button-2 */
         onClick={() => setCount((c) => c + 1)}
         className="h-9 w-9 rounded-md border border-white/15 text-lg transition hover:bg-white/10"
       >

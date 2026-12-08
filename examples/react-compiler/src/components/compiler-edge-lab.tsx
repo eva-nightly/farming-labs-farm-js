@@ -14,6 +14,7 @@ let rowConditionalListExecutions = 0;
 let explicitListExecutions = 0;
 let keyedRangeExecutions = 0;
 
+// @uxid examples/react-compiler/src/components/compiler-edge-lab::CompiledBatchExperiment
 export function CompiledBatchExperiment() {
   const [count, setCount] = useState(0);
   const [snapshot, setSnapshot] = useState(0);
@@ -43,7 +44,7 @@ export function CompiledBatchExperiment() {
           </dd>
         </div>
       </dl>
-      <button
+      <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::CompiledBatchExperiment.button */
         type="button"
         data-action="batch"
         onClick={() => {
@@ -58,6 +59,7 @@ export function CompiledBatchExperiment() {
   );
 }
 
+// @uxid examples/react-compiler/src/components/compiler-edge-lab::ReactBatchExperiment
 export function ReactBatchExperiment() {
   "use no compiler";
 
@@ -89,7 +91,7 @@ export function ReactBatchExperiment() {
           </dd>
         </div>
       </dl>
-      <button
+      <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::ReactBatchExperiment.button */
         type="button"
         data-action="batch"
         onClick={() => {
@@ -104,6 +106,7 @@ export function ReactBatchExperiment() {
   );
 }
 
+// @uxid examples/react-compiler/src/components/compiler-edge-lab::MultipleBindingExperiment
 export function MultipleBindingExperiment() {
   const [count, setCount] = useState(0);
   const [active, setActive] = useState(false);
@@ -137,19 +140,19 @@ export function MultipleBindingExperiment() {
           </dd>
         </div>
       </dl>
-      <label className="binding-preview">
+      <label /* @uxid examples/react-compiler/src/components/compiler-edge-lab::MultipleBindingExperiment.label */ className="binding-preview">
         Bound input value
-        <input value={`value-${count}`} readOnly />
+        <input /* @uxid examples/react-compiler/src/components/compiler-edge-lab::MultipleBindingExperiment.input */ value={`value-${count}`} readOnly />
       </label>
       <div className="button-row">
-        <button
+        <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::MultipleBindingExperiment.button */
           type="button"
           data-action="increment"
           onClick={() => setCount((value) => value + 1)}
         >
           Increment
         </button>
-        <button
+        <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::MultipleBindingExperiment.button-2 */
           type="button"
           data-action="toggle"
           onClick={() => setActive((value) => !value)}
@@ -166,6 +169,7 @@ interface ListItem {
   label: string;
 }
 
+// @uxid examples/react-compiler/src/components/compiler-edge-lab::AutomaticKeyedListExperiment
 export function AutomaticKeyedListExperiment() {
   const [items, setItems] = useState<ListItem[]>([
     { id: "a", label: "Alpha" },
@@ -205,7 +209,7 @@ export function AutomaticKeyedListExperiment() {
         ))}
       </ul>
       <div className="button-row">
-        <button
+        <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::AutomaticKeyedListExperiment.button */
           type="button"
           data-action="add-item"
           onClick={() =>
@@ -217,7 +221,7 @@ export function AutomaticKeyedListExperiment() {
         >
           Add item
         </button>
-        <button
+        <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::AutomaticKeyedListExperiment.button-2 */
           type="button"
           data-action="reverse-items"
           onClick={() => setItems((value) => [...value].reverse())}
@@ -234,6 +238,7 @@ interface PipelineItem extends ListItem {
   visible: boolean;
 }
 
+// @uxid examples/react-compiler/src/components/compiler-edge-lab::DerivedCollectionExperiment
 export function DerivedCollectionExperiment() {
   const [items, setItems] = useState<PipelineItem[]>([
     { id: "a", label: "Alpha", rank: 3, visible: true },
@@ -285,28 +290,28 @@ export function DerivedCollectionExperiment() {
         ))}
       </ol>
       <div className="button-row">
-        <button
+        <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::DerivedCollectionExperiment.button */
           type="button"
           data-action="filter-items"
           onClick={() => setMinimumRank((value) => (value === 0 ? 2 : 0))}
         >
           Toggle filter
         </button>
-        <button
+        <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::DerivedCollectionExperiment.button-2 */
           type="button"
           data-action="sort-items"
           onClick={() => setDescending((value) => !value)}
         >
           Reverse order
         </button>
-        <button
+        <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::DerivedCollectionExperiment.button-3 */
           type="button"
           data-action="resize-page"
           onClick={() => setPageSize((value) => (value === 3 ? 2 : 3))}
         >
           Resize window
         </button>
-        <button
+        <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::DerivedCollectionExperiment.button-4 */
           type="button"
           data-action="update-derived-row"
           onClick={() =>
@@ -319,7 +324,7 @@ export function DerivedCollectionExperiment() {
         >
           Update row
         </button>
-        <button
+        <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::DerivedCollectionExperiment.button-5 */
           type="button"
           data-action="stress-items"
           onClick={() =>
@@ -344,6 +349,7 @@ interface InteractiveListItem extends ListItem {
   done: boolean;
 }
 
+// @uxid examples/react-compiler/src/components/compiler-edge-lab::InteractiveKeyedListExperiment
 export function InteractiveKeyedListExperiment() {
   const [items, setItems] = useState<InteractiveListItem[]>([
     { id: "a", label: "Alpha", done: false },
@@ -377,7 +383,7 @@ export function InteractiveKeyedListExperiment() {
           </dd>
         </div>
       </dl>
-      <ul
+      <ul /* @uxid examples/react-compiler/src/components/compiler-edge-lab::InteractiveKeyedListExperiment.ul */
         className="interactive-keyed-list"
         data-list="interactive"
         onClickCapture={() => setCaptured((value) => value + 1)}
@@ -392,7 +398,7 @@ export function InteractiveKeyedListExperiment() {
             <span>
               {item.label} · {item.done ? "done" : "open"}
             </span>
-            <button
+            <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::InteractiveKeyedListExperiment.button */
               data-action="toggle-interactive-row"
               data-index={index}
               data-key={item.id}
@@ -413,7 +419,7 @@ export function InteractiveKeyedListExperiment() {
           </li>
         ))}
       </ul>
-      <button
+      <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::InteractiveKeyedListExperiment.button-2 */
         data-action="reverse-interactive-rows"
         onClick={() => setItems((current) => [...current].reverse())}
         type="button"
@@ -428,6 +434,7 @@ interface EditableListItem extends InteractiveListItem {
   priority: "low" | "high";
 }
 
+// @uxid examples/react-compiler/src/components/compiler-edge-lab::EditableKeyedListExperiment
 export function EditableKeyedListExperiment() {
   const [items, setItems] = useState<EditableListItem[]>([
     { id: "a", label: "Compiler graph", done: false, priority: "high" },
@@ -470,9 +477,9 @@ export function EditableKeyedListExperiment() {
             data-key={item.id}
             key={item.id}
           >
-            <label>
+            <label /* @uxid examples/react-compiler/src/components/compiler-edge-lab::EditableKeyedListExperiment.label */>
               <span>Name</span>
-              <input
+              <input /* @uxid examples/react-compiler/src/components/compiler-edge-lab::EditableKeyedListExperiment.input */
                 aria-label={`Name for ${item.id}`}
                 data-control="name"
                 onChange={(event) => {
@@ -486,9 +493,9 @@ export function EditableKeyedListExperiment() {
                 value={item.label}
               />
             </label>
-            <label>
+            <label /* @uxid examples/react-compiler/src/components/compiler-edge-lab::EditableKeyedListExperiment.label-2 */>
               <span>Priority</span>
-              <select
+              <select /* @uxid examples/react-compiler/src/components/compiler-edge-lab::EditableKeyedListExperiment.select */
                 aria-label={`Priority for ${item.id}`}
                 data-control="priority"
                 onChange={(event) => {
@@ -506,12 +513,12 @@ export function EditableKeyedListExperiment() {
                 }}
                 value={item.priority}
               >
-                <option value="low">Low</option>
-                <option value="high">High</option>
+                <option /* @uxid examples/react-compiler/src/components/compiler-edge-lab::EditableKeyedListExperiment.option */ value="low">Low</option>
+                <option /* @uxid examples/react-compiler/src/components/compiler-edge-lab::EditableKeyedListExperiment.option-2 */ value="high">High</option>
               </select>
             </label>
-            <label className="editable-keyed-check">
-              <input
+            <label /* @uxid examples/react-compiler/src/components/compiler-edge-lab::EditableKeyedListExperiment.label-3 */ className="editable-keyed-check">
+              <input /* @uxid examples/react-compiler/src/components/compiler-edge-lab::EditableKeyedListExperiment.checkbox */
                 aria-label={`Done for ${item.id}`}
                 checked={item.done}
                 data-control="done"
@@ -534,14 +541,14 @@ export function EditableKeyedListExperiment() {
         ))}
       </ul>
       <div className="button-row">
-        <button
+        <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::EditableKeyedListExperiment.button */
           data-action="rotate-editable-rows"
           onClick={() => setItems((current) => [current[2], current[0], current[1]])}
           type="button"
         >
           Rotate rows
         </button>
-        <button
+        <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::EditableKeyedListExperiment.button-2 */
           data-action="load-editable-rows"
           onClick={() =>
             setItems(
@@ -566,6 +573,7 @@ interface ConditionalListItem extends InteractiveListItem {
   expanded: boolean;
 }
 
+// @uxid examples/react-compiler/src/components/compiler-edge-lab::RowConditionalListExperiment
 export function RowConditionalListExperiment() {
   const [items, setItems] = useState<ConditionalListItem[]>([
     { id: "a", label: "Compiler graph", done: true, expanded: true },
@@ -620,7 +628,7 @@ export function RowConditionalListExperiment() {
               {item.expanded && <p>{item.label} keeps its keyed DOM identity.</p>}
             </div>
             <div className="conditional-row__actions">
-              <button
+              <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::RowConditionalListExperiment.button */
                 data-action="toggle-row-status"
                 onClick={() =>
                   setItems((current) =>
@@ -633,7 +641,7 @@ export function RowConditionalListExperiment() {
               >
                 {item.done ? "Reopen" : "Complete"}
               </button>
-              <button
+              <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::RowConditionalListExperiment.button-2 */
                 aria-expanded={item.expanded}
                 data-action="toggle-row-details"
                 onClick={() =>
@@ -651,7 +659,7 @@ export function RowConditionalListExperiment() {
           </li>
         ))}
       </ul>
-      <button
+      <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::RowConditionalListExperiment.button-3 */
         data-action="rotate-conditional-rows"
         onClick={() => setItems((current) => [current[2], current[0], current[1]])}
         type="button"
@@ -662,15 +670,17 @@ export function RowConditionalListExperiment() {
   );
 }
 
+// @uxid examples/react-compiler/src/components/compiler-edge-lab::StatefulListRow
 function StatefulListRow({ item }: { item: ListItem }) {
   const [clicks, setClicks] = useState(0);
   return (
-    <button data-row={item.id} type="button" onClick={() => setClicks((value) => value + 1)}>
+    <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::StatefulListRow.button */ data-row={item.id} type="button" onClick={() => setClicks((value) => value + 1)}>
       {item.label} · {clicks}
     </button>
   );
 }
 
+// @uxid examples/react-compiler/src/components/compiler-edge-lab::ExplicitKeyedListExperiment
 export function ExplicitKeyedListExperiment() {
   const [items, setItems] = useState<ListItem[]>([
     { id: "a", label: "Alpha" },
@@ -707,7 +717,7 @@ export function ExplicitKeyedListExperiment() {
           {(item) => <StatefulListRow item={item} />}
         </List>
       </div>
-      <button
+      <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::ExplicitKeyedListExperiment.button */
         data-action="reverse-items"
         type="button"
         onClick={() => setItems((value) => [...value].reverse())}
@@ -718,6 +728,7 @@ export function ExplicitKeyedListExperiment() {
   );
 }
 
+// @uxid examples/react-compiler/src/components/compiler-edge-lab::KeyedRangeExperiment
 export function KeyedRangeExperiment() {
   const [primary, setPrimary] = useState<ListItem[]>([
     { id: "a", label: "Alpha" },
@@ -781,7 +792,7 @@ export function KeyedRangeExperiment() {
       <footer className="keyed-range-footer" data-static="range-footer">
         <span data-range-summary>{total} ROWS / ROOT SHELL</span>
         <div className="button-row">
-          <button
+          <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::KeyedRangeExperiment.button */
             data-action="rotate-ranges"
             onClick={() => {
               setPrimary((items) =>
@@ -795,7 +806,7 @@ export function KeyedRangeExperiment() {
           >
             Rotate both ranges
           </button>
-          <button
+          <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::KeyedRangeExperiment.button-2 */
             data-action="clear-ranges"
             onClick={() => {
               setPrimary([]);
@@ -805,7 +816,7 @@ export function KeyedRangeExperiment() {
           >
             Empty ranges
           </button>
-          <button
+          <button /* @uxid examples/react-compiler/src/components/compiler-edge-lab::KeyedRangeExperiment.button-3 */
             data-action="stress-ranges"
             onClick={() => {
               setPrimary(
@@ -831,6 +842,7 @@ export function KeyedRangeExperiment() {
   );
 }
 
+// @uxid examples/react-compiler/src/components/compiler-edge-lab::CompilerEdgeLab
 export function CompilerEdgeLab() {
   return (
     <section className="edge-lab" aria-labelledby="edge-lab-title">

@@ -2,6 +2,7 @@
 
 import { useRouter } from "@farm.js/core/client";
 
+// @uxid examples/basic/src/app/slot-lab/@modal/(.)photo/[id]/page::PhotoModal
 export default function PhotoModal({
   params,
 }: {
@@ -12,7 +13,7 @@ export default function PhotoModal({
   const router = useRouter();
 
   return (
-    <div
+    <div /* @uxid examples/basic/src/app/slot-lab/@modal/(.)photo/[id]/page::PhotoModal.div */
       role="dialog"
       aria-modal="true"
       aria-label={`Photo ${params.id}`}
@@ -21,7 +22,7 @@ export default function PhotoModal({
     >
       <article className="grid gap-4 rounded-lg bg-white p-6 text-slate-950">
         <h2>Intercepted photo {params.id}</h2>
-        <button type="button" onClick={() => router.back()}>
+        <button /* @uxid examples/basic/src/app/slot-lab/@modal/(.)photo/[id]/page::PhotoModal.button */ type="button" onClick={() => router.back()}>
           Close photo
         </button>
       </article>

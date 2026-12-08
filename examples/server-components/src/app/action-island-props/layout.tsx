@@ -3,6 +3,7 @@ import { Counter } from "../../components/counter";
 import { getPageCount } from "../../server/layout-count";
 
 // Only the island's props depend on the count: the layout's own markup stays the same.
+// @uxid examples/server-components/src/app/action-island-props/layout::ActionIslandPropsLayout
 export default function ActionIslandPropsLayout({ children }: { children: ReactNode }) {
   return (
     <div>

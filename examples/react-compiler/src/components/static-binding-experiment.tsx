@@ -5,6 +5,7 @@ import { useState, type ChangeEvent, type FormEvent } from "react";
 let calculatedBindingExecutions = 0;
 let formBindingExecutions = 0;
 
+// @uxid examples/react-compiler/src/components/static-binding-experiment::CalculatedBindingPanel
 export function CalculatedBindingPanel({ maximum = 12 }: { maximum?: number }) {
   const [value, setValue] = useState(2);
   const [active, setActive] = useState(true);
@@ -30,7 +31,7 @@ export function CalculatedBindingPanel({ maximum = 12 }: { maximum?: number }) {
           <p>Safe Math calls feed text, attributes, and individual CSS properties.</p>
         </div>
       </header>
-      <div
+      <div /* @uxid examples/react-compiler/src/components/static-binding-experiment::CalculatedBindingPanel.div */
         className="binding-meter"
         aria-label={`${percentLabel}% complete`}
         role="progressbar"
@@ -56,13 +57,14 @@ export function CalculatedBindingPanel({ maximum = 12 }: { maximum?: number }) {
           </dd>
         </div>
       </dl>
-      <button data-action="advance" type="button" onClick={() => advance()}>
+      <button /* @uxid examples/react-compiler/src/components/static-binding-experiment::CalculatedBindingPanel.button */ data-action="advance" type="button" onClick={() => advance()}>
         Advance by two
       </button>
     </article>
   );
 }
 
+// @uxid examples/react-compiler/src/components/static-binding-experiment::FormBindingPanel
 export function FormBindingPanel() {
   const [note, setNote] = useState("Farm");
   const [mode, setMode] = useState("balanced");
@@ -95,25 +97,25 @@ export function FormBindingPanel() {
         </div>
       </header>
       <div className="binding-form">
-        <label className="binding-preview">
+        <label /* @uxid examples/react-compiler/src/components/static-binding-experiment::FormBindingPanel.label */ className="binding-preview">
           Note
-          <textarea
+          <textarea /* @uxid examples/react-compiler/src/components/static-binding-experiment::FormBindingPanel.textarea */
             data-input="note"
             rows={2}
             value={note}
             onInput={(event) => updateNote(event)}
           />
         </label>
-        <label className="binding-preview">
+        <label /* @uxid examples/react-compiler/src/components/static-binding-experiment::FormBindingPanel.label-2 */ className="binding-preview">
           Mode
-          <select data-input="mode" value={mode} onChange={updateMode}>
-            <option value="balanced">Balanced</option>
-            <option value="fast">Fast</option>
-            <option value="precise">Precise</option>
+          <select /* @uxid examples/react-compiler/src/components/static-binding-experiment::FormBindingPanel.select */ data-input="mode" value={mode} onChange={updateMode}>
+            <option /* @uxid examples/react-compiler/src/components/static-binding-experiment::FormBindingPanel.option */ value="balanced">Balanced</option>
+            <option /* @uxid examples/react-compiler/src/components/static-binding-experiment::FormBindingPanel.option-2 */ value="fast">Fast</option>
+            <option /* @uxid examples/react-compiler/src/components/static-binding-experiment::FormBindingPanel.option-3 */ value="precise">Precise</option>
           </select>
         </label>
-        <label className="binding-check">
-          <input checked={enabled} type="checkbox" onChange={updateEnabled} />
+        <label /* @uxid examples/react-compiler/src/components/static-binding-experiment::FormBindingPanel.label-3 */ className="binding-check">
+          <input /* @uxid examples/react-compiler/src/components/static-binding-experiment::FormBindingPanel.checkbox */ checked={enabled} type="checkbox" onChange={updateEnabled} />
           <span>Direct bindings enabled</span>
         </label>
       </div>
@@ -140,6 +142,7 @@ export function FormBindingPanel() {
   );
 }
 
+// @uxid examples/react-compiler/src/components/static-binding-experiment::StaticBindingExperiment
 export function StaticBindingExperiment() {
   "use no compiler";
 

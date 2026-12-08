@@ -1,5 +1,6 @@
 "use client";
 
+// @uxid examples/authjs-integration/src/app/page::Page
 export default function Page() {
   return (
     <main className="page-shell">
@@ -17,11 +18,11 @@ export default function Page() {
           <section className="card">
             <h2>Get Started</h2>
             <div className="link-grid">
-              <button className="nav-card" onClick={() => (window.location.href = "/sign-in")} type="button">
+              <button /* @uxid examples/authjs-integration/src/app/page::Page-3.button */ className="nav-card" onClick={() => (window.location.href = "/sign-in")} type="button">
                 <strong>Sign In</strong>
                 <span>Use the exported Auth.js helper to create a session.</span>
               </button>
-              <button className="nav-card" onClick={() => (window.location.href = "/dashboard")} type="button">
+              <button /* @uxid examples/authjs-integration/src/app/page::Page-3.button-2 */ className="nav-card" onClick={() => (window.location.href = "/dashboard")} type="button">
                 <strong>Dashboard</strong>
                 <span>Open the session-backed dashboard.</span>
               </button>

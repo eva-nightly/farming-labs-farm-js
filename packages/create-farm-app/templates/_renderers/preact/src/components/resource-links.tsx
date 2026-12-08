@@ -8,6 +8,7 @@ interface ResourceLinksProps {
   primary?: ResourceLinkAction;
 }
 
+// @uxid packages/create-farm-app/templates/_renderers/preact/src/components/resource-links::DocsIcon
 function DocsIcon() {
   return (
     <svg
@@ -26,6 +27,7 @@ function DocsIcon() {
   );
 }
 
+// @uxid packages/create-farm-app/templates/_renderers/preact/src/components/resource-links::GitHubIcon
 function GitHubIcon() {
   return (
     <svg className="resource-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -34,6 +36,7 @@ function GitHubIcon() {
   );
 }
 
+// @uxid packages/create-farm-app/templates/_renderers/preact/src/components/resource-links::ResourceSeparator
 function ResourceSeparator() {
   return (
     <span className="resource-separator" aria-hidden="true">
@@ -42,26 +45,27 @@ function ResourceSeparator() {
   );
 }
 
+// @uxid packages/create-farm-app/templates/_renderers/preact/src/components/resource-links::ResourceLinks
 export function ResourceLinks({ className, primary }: ResourceLinksProps) {
   return (
     <nav className={className} aria-label="Starter resources">
       {primary ? (
         <span className="resource-link-item">
-          <a className="resource-link-primary" href={primary.href}>
+          <a /* @uxid packages/create-farm-app/templates/_renderers/preact/src/components/resource-links::ResourceLinks-3.link */ className="resource-link-primary" href={primary.href}>
             {primary.label}
           </a>
         </span>
       ) : null}
       <span className="resource-link-item">
         {primary ? <ResourceSeparator /> : null}
-        <a href="https://farmjs.dev">
+        <a /* @uxid packages/create-farm-app/templates/_renderers/preact/src/components/resource-links::ResourceLinks-3.link-2 */ href="https://farmjs.dev">
           <DocsIcon />
           <span>Docs</span>
         </a>
       </span>
       <span className="resource-link-item">
         <ResourceSeparator />
-        <a href="https://github.com/farming-labs/farm.js">
+        <a /* @uxid packages/create-farm-app/templates/_renderers/preact/src/components/resource-links::ResourceLinks-3.link-3 */ href="https://github.com/farming-labs/farm.js">
           <GitHubIcon />
           <span>GitHub</span>
         </a>

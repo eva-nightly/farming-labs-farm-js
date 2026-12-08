@@ -1,3 +1,4 @@
+// @uxid examples/basic/src/app/slot-lab/photo/[id]/page::PhotoPage
 export default function PhotoPage({
   params,
 }: {

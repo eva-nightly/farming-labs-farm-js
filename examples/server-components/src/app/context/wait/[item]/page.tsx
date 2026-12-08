@@ -5,6 +5,7 @@ import { WaitList } from "../../../../components/wait-list";
 const entries = Array.from({ length: 40 }, (_, index) => `Waiting entry ${index}`);
 
 // Pages of a layout that hydrates as one root once clicked: nothing here needs it at load.
+// @uxid examples/server-components/src/app/context/wait/[item]/page::ContextWaitPage
 export default async function ContextWaitPage({
   params,
 }: {
@@ -20,7 +21,7 @@ export default async function ContextWaitPage({
       </noscript>
       <ThemeLabel />
       <WaitList entries={entries} />
-      <Link href={item === "a" ? "/context/wait/b" : "/context/wait/a"} data-next>
+      <Link /* @uxid examples/server-components/src/app/context/wait/[item]/page::ContextWaitPage.link */ href={item === "a" ? "/context/wait/b" : "/context/wait/a"} data-next>
         Next item
       </Link>
     </section>

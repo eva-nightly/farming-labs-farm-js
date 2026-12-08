@@ -14,18 +14,19 @@ function rows(count: number): Row[] {
   });
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-table::KeyedTable
 export function KeyedTable() {
   const [data, setData] = useState<Row[]>([]);
   const [selected, setSelected] = useState(0);
   return (
     <main>
-      <button id="create" onClick={() => setData(rows(1_000))}>
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-table::KeyedTable.button */ id="create" onClick={() => setData(rows(1_000))}>
         Create
       </button>
-      <button id="append" onClick={() => setData((current) => current.concat(rows(1_000)))}>
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-table::KeyedTable.button-2 */ id="append" onClick={() => setData((current) => current.concat(rows(1_000)))}>
         Append
       </button>
-      <button
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-table::KeyedTable.button-3 */
         id="update"
         onClick={() =>
           setData((current) =>
@@ -37,7 +38,7 @@ export function KeyedTable() {
       >
         Update
       </button>
-      <button
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-table::KeyedTable.button-4 */
         id="swap"
         onClick={() =>
           setData((current) => {
@@ -52,7 +53,7 @@ export function KeyedTable() {
       >
         Swap
       </button>
-      <button
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-table::KeyedTable.button-5 */
         id="clear"
         onClick={() => {
           setData([]);
@@ -67,12 +68,12 @@ export function KeyedTable() {
             <tr key={row.id} data-id={row.id} className={selected === row.id ? "selected" : ""}>
               <td>{row.id}</td>
               <td>
-                <button data-select onClick={() => setSelected(row.id)}>
+                <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-table::KeyedTable.button-6 */ data-select onClick={() => setSelected(row.id)}>
                   {row.label}
                 </button>
               </td>
               <td>
-                <button
+                <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-table::KeyedTable.button-7 */
                   data-remove
                   onClick={() => setData((current) => current.filter((item) => item.id !== row.id))}
                 >

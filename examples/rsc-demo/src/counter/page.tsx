@@ -23,6 +23,7 @@ interface PageProps {
   };
 }
 
+// @uxid examples/rsc-demo/src/counter/page::CounterPage
 export default function CounterPage({ middlewareData = {} }: PageProps) {
   // This code runs on the server
   const serverInfo = `Rendered at ${new Date().toLocaleTimeString()}`;

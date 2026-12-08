@@ -2,6 +2,7 @@ import { ThemeProvider } from "next-themes";
 import { ThemeName } from "../../../components/compat/theme-label";
 
 // A package provider used straight from a server component, as its README shows for RSC.
+// @uxid examples/server-components/src/app/compat/themes/page::ThemesPage
 export default function ThemesPage() {
   return (
     <ThemeProvider attribute="data-theme" defaultTheme="light" enableSystem={false}>

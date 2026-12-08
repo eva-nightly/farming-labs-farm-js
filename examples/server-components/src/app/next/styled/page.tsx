@@ -2,6 +2,7 @@ import "./styled.css";
 import { Badge } from "../../../components/badge";
 
 // Styles imported by a server page and by a server component it renders.
+// @uxid examples/server-components/src/app/next/styled/page::StyledPage
 export default function StyledPage() {
   return (
     <section>

@@ -3,6 +3,7 @@
 import { useClerk } from "@clerk/react";
 import { useEffect } from "react";
 
+// @uxid examples/clerk-integration/src/app/sign-out-screen::SignOutScreen
 export function SignOutScreen() {
   const clerk = useClerk();
 

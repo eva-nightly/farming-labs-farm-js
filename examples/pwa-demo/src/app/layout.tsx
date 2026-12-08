@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   },
 };
 
+// @uxid examples/pwa-demo/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return <main className="shell">{children}</main>;
 }

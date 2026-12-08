@@ -15,6 +15,7 @@ export const metadata = {
   description: "Releases, engineering notes, and ideas from the people building Farm.js.",
 } satisfies Metadata;
 
+// @uxid docs/src/app/blog/page::BlogPage
 export default function BlogPage() {
   const list = posts.map(({ post }) => post);
   const [featured] = list;
@@ -52,14 +53,14 @@ export default function BlogPage() {
                   <time dateTime={featured.dateTime}>{featured.date}</time>
                 </div>
                 <h3 id="featured-title">
-                  <a href={featured.href}>{POST_ART[featured.href].heading}</a>
+                  <a /* @uxid docs/src/app/blog/page::BlogPage.link */ href={featured.href}>{POST_ART[featured.href].heading}</a>
                 </h3>
                 <p>{featured.description}</p>
               </div>
               {POST_ART[featured.href].card}
               <div className="blog-featured-bottom">
                 <BlogAuthor post={featured} />
-                <a className="blog-read-link" href={featured.href}>
+                <a /* @uxid docs/src/app/blog/page::BlogPage.link-2 */ className="blog-read-link" href={featured.href}>
                   Read article <ArrowRight aria-hidden size={16} strokeWidth={1.5} />
                 </a>
               </div>

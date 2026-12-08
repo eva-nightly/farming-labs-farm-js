@@ -6,13 +6,14 @@ interface Row {
   label: string;
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-filter::FilterTable
 export function FilterTable() {
   const [rows, setRows] = useState<Row[]>(
     Array.from({ length: 1_000 }, (_, id) => ({ id, label: `Row ${id}` })),
   );
   return (
     <main>
-      <button onClick={() => setRows((current) => current.filter((row) => row.id !== 500))}>
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-filter::FilterTable.button */ onClick={() => setRows((current) => current.filter((row) => row.id !== 500))}>
         Remove
       </button>
       <ul>

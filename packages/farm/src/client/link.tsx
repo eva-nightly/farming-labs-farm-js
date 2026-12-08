@@ -50,6 +50,7 @@ function getRouter(): {
   return null;
 }
 
+// @uxid packages/farm/src/client/link::LinkInner
 function LinkInner<TRoute extends string = DefaultRouteHref, THref extends string = string>(
   {
     href,
@@ -286,7 +287,7 @@ function LinkInner<TRoute extends string = DefaultRouteHref, THref extends strin
   );
 
   return (
-    <a
+    <a /* @uxid packages/farm/src/client/link::LinkInner.link */
       ref={setRefs}
       target={target}
       onClick={handleClick}

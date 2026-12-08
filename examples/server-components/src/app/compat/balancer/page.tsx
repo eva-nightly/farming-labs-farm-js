@@ -2,6 +2,7 @@ import Balancer from "react-wrap-balancer";
 import { BalancedFromClient } from "../../../components/compat/balancer";
 
 // react-wrap-balancer ships its ES module build only through `module`, beside a CommonJS `main`.
+// @uxid examples/server-components/src/app/compat/balancer/page::BalancerPage
 export default function BalancerPage() {
   return (
     <section>

@@ -182,6 +182,7 @@ export type SelectionWireProps = {
  * `data-sw-state` (off, target, linked, hover, press, on) for its own styling.
  * Reduced motion shows the connected state, still and without a swap.
  */
+// @uxid docs/src/components/home/selection-wire::SelectionWire
 export function SelectionWire({
   word: wordSelector,
   target: targetSelector,

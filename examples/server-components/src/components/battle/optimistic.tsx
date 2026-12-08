@@ -1,13 +1,14 @@
 "use client";
 import { useOptimistic, useState, useTransition } from "react";
 
+// @uxid examples/server-components/src/components/battle/optimistic::OptimisticLikes
 export function OptimisticLikes({ like }: { like: (count: number) => Promise<number> }) {
   const [likes, setLikes] = useState(0);
   const [optimistic, addOptimistic] = useOptimistic(likes, (value: number) => value + 1);
   const [pending, startTransition] = useTransition();
   return (
     <>
-      <button
+      <button /* @uxid examples/server-components/src/components/battle/optimistic::OptimisticLikes.button */
         type="button"
         onClick={() =>
           startTransition(async () => {

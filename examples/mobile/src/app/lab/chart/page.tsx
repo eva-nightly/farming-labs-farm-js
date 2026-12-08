@@ -8,6 +8,7 @@ const READINGS = [12, 9, 14, 18, 15, 11];
  * Deliberately web-only: a canvas drawn through a DOM ref, a table, and window. The report lists
  * each blocker with its file, line, and column.
  */
+// @uxid examples/mobile/src/app/lab/chart/page::ChartPage
 export default function ChartPage() {
   const canvas = useRef<HTMLCanvasElement>(null);
 

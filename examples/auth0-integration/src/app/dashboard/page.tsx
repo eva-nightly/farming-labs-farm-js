@@ -1,5 +1,6 @@
 import { api } from "../../lib/api";
 
+// @uxid examples/auth0-integration/src/app/dashboard/page::DashboardPage
 export default async function DashboardPage() {
   const result = await api.auth.profile.get();
   const profile = result.data?.authenticated ? result.data.user : undefined;
@@ -10,7 +11,7 @@ export default async function DashboardPage() {
         {!profile ? (
           <>
             <p>You need to log in before accessing the dashboard.</p>
-            <a className="primary-link" href="/auth/login?returnTo=/dashboard">
+            <a /* @uxid examples/auth0-integration/src/app/dashboard/page::DashboardPage-2.link */ className="primary-link" href="/auth/login?returnTo=/dashboard">
               Login with Auth0
             </a>
           </>
@@ -30,10 +31,10 @@ export default async function DashboardPage() {
               </div>
             </div>
             <div className="action-row">
-              <a className="ghost-button" href="/auth/logout">
+              <a /* @uxid examples/auth0-integration/src/app/dashboard/page::DashboardPage-2.link-2 */ className="ghost-button" href="/auth/logout">
                 Logout
               </a>
-              <a className="secondary-link" href="/">
+              <a /* @uxid examples/auth0-integration/src/app/dashboard/page::DashboardPage-2.link-3 */ className="secondary-link" href="/">
                 Return Home
               </a>
             </div>

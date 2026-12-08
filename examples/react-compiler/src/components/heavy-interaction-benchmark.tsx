@@ -7,6 +7,7 @@ let heavyExecutions = 0;
 // This tree is intentionally expanded instead of generated with Array.map().
 // Dynamic keyed children are a compiler fallback today, while this benchmark
 // isolates the supported static-tree update path under a genuinely heavy DOM.
+// @uxid examples/react-compiler/src/components/heavy-interaction-benchmark::HeavyInteractionBenchmark
 export function HeavyInteractionBenchmark() {
   const [tick, setTick] = useState(0);
   const [active, setActive] = useState(false);
@@ -61,7 +62,7 @@ export function HeavyInteractionBenchmark() {
       </dl>
 
       <div className="heavy-controls">
-        <button
+        <button /* @uxid examples/react-compiler/src/components/heavy-interaction-benchmark::HeavyInteractionBenchmark.button */
           type="button"
           data-action="heavy-update"
           onClick={() => {
@@ -73,7 +74,7 @@ export function HeavyInteractionBenchmark() {
           Run one heavy update
           <span aria-hidden="true">↗</span>
         </button>
-        <button
+        <button /* @uxid examples/react-compiler/src/components/heavy-interaction-benchmark::HeavyInteractionBenchmark.button-2 */
           type="button"
           data-action="heavy-reset"
           onClick={() => {

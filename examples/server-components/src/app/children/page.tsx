@@ -1,5 +1,6 @@
 import { Collapsible } from "../../components/collapsible";
 
+// @uxid examples/server-components/src/app/children/page::ServerList
 function ServerList() {
   const items = ["alpha", "beta", "gamma"];
   return (
@@ -11,6 +12,7 @@ function ServerList() {
   );
 }
 
+// @uxid examples/server-components/src/app/children/page::ChildrenPage
 export default function ChildrenPage() {
   return (
     <section>

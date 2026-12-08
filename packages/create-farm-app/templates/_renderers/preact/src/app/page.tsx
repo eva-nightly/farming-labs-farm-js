@@ -4,6 +4,7 @@ import { useState } from "preact/hooks";
 import { ResourceLinks } from "../components/resource-links";
 import { apiClient } from "../lib/api";
 
+// @uxid packages/create-farm-app/templates/_renderers/preact/src/app/page::HomePage
 export default function HomePage() {
   const [message, setMessage] = useState("Call a typed server function");
   const [pending, setPending] = useState(false);
@@ -52,7 +53,7 @@ export default function HomePage() {
             </div>
             <div className="command-row">
               <span>02</span>
-              <button
+              <button /* @uxid packages/create-farm-app/templates/_renderers/preact/src/app/page::HomePage-26.button */
                 type="button"
                 className={`server-call${failed ? " server-call-error" : ""}`}
                 onClick={callServer}

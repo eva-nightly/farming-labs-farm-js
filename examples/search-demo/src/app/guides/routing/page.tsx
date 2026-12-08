@@ -4,6 +4,7 @@ export const metadata = {
   description: "File routes, nested layouts, and generated route declarations.",
 };
 
+// @uxid examples/search-demo/src/app/guides/routing/page::RoutingPage
 export default function RoutingPage() {
   return (
     <main className="article" data-pagefind-body data-pagefind-filter="section:Guides">
@@ -18,7 +19,7 @@ export default function RoutingPage() {
         Static parameters and known route paths become generated TypeScript declarations, so links
         fail during type checking instead of after a user follows them.
       </p>
-      <a className="back-link" href="/">← Back to search</a>
+      <a /* @uxid examples/search-demo/src/app/guides/routing/page::RoutingPage.link */ className="back-link" href="/">← Back to search</a>
     </main>
   );
 }

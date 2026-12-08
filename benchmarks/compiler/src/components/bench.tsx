@@ -49,6 +49,7 @@ function buildRows(count: number): Row[] {
   return rows;
 }
 
+// @uxid benchmarks/compiler/src/components/bench::Bench
 export function Bench() {
   const [rows, setRows] = useState<Row[]>([]);
   const [selected, setSelected] = useState(0);
@@ -87,19 +88,19 @@ export function Bench() {
   return (
     <div data-bench-root="ready">
       <div>
-        <button id="create" onClick={create} type="button">
+        <button /* @uxid benchmarks/compiler/src/components/bench::Bench.button */ id="create" onClick={create} type="button">
           Create 1,000 rows
         </button>
-        <button id="update" onClick={update} type="button">
+        <button /* @uxid benchmarks/compiler/src/components/bench::Bench.button-2 */ id="update" onClick={update} type="button">
           Update every 10th
         </button>
-        <button id="select" onClick={select} type="button">
+        <button /* @uxid benchmarks/compiler/src/components/bench::Bench.button-3 */ id="select" onClick={select} type="button">
           Select next
         </button>
-        <button id="swap" onClick={swap} type="button">
+        <button /* @uxid benchmarks/compiler/src/components/bench::Bench.button-4 */ id="swap" onClick={swap} type="button">
           Swap rows
         </button>
-        <button id="clear" onClick={clear} type="button">
+        <button /* @uxid benchmarks/compiler/src/components/bench::Bench.button-5 */ id="clear" onClick={clear} type="button">
           Clear
         </button>
       </div>

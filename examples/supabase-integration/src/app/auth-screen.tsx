@@ -48,6 +48,7 @@ function normalizeInitialFeedback(props: Pick<AuthScreenProps, "error" | "messag
   return null;
 }
 
+// @uxid examples/supabase-integration/src/app/auth-screen::AuthScreen
 export default function AuthScreen(props: AuthScreenProps) {
   const [hydrated, setHydrated] = useState(false);
   const [returnTo, setReturnTo] = useState(props.initialReturnTo || "/dashboard");
@@ -150,13 +151,13 @@ export default function AuthScreen(props: AuthScreenProps) {
 
         <section className="auth-panel auth-panel-form">
           <nav className="auth-tabs" aria-label="Auth mode">
-            <a
+            <a /* @uxid examples/supabase-integration/src/app/auth-screen::AuthScreen.link */
               className={`auth-tab ${props.mode === "sign-in" ? "auth-tab-active" : ""}`}
               href={`/sign-in?returnTo=${encodeURIComponent(returnTo)}`}
             >
               Sign in
             </a>
-            <a
+            <a /* @uxid examples/supabase-integration/src/app/auth-screen::AuthScreen.link-2 */
               className={`auth-tab ${props.mode === "sign-up" ? "auth-tab-active" : ""}`}
               href={`/sign-up?returnTo=${encodeURIComponent(returnTo)}`}
             >
@@ -173,10 +174,10 @@ export default function AuthScreen(props: AuthScreenProps) {
             <div className={`auth-notice auth-notice-${feedback.tone}`}>{feedback.message}</div>
           ) : null}
 
-          <form className="auth-form" onSubmit={handleSubmit}>
-            <label className="auth-label">
+          <form /* @uxid examples/supabase-integration/src/app/auth-screen::AuthScreen.form */ className="auth-form" onSubmit={handleSubmit}>
+            <label /* @uxid examples/supabase-integration/src/app/auth-screen::AuthScreen.label */ className="auth-label">
               <span>Email</span>
-              <input
+              <input /* @uxid examples/supabase-integration/src/app/auth-screen::AuthScreen.email */
                 className="auth-input"
                 type="email"
                 value={email}
@@ -186,9 +187,9 @@ export default function AuthScreen(props: AuthScreenProps) {
               />
             </label>
 
-            <label className="auth-label">
+            <label /* @uxid examples/supabase-integration/src/app/auth-screen::AuthScreen.label-2 */ className="auth-label">
               <span>Password</span>
-              <input
+              <input /* @uxid examples/supabase-integration/src/app/auth-screen::AuthScreen.password */
                 className="auth-input"
                 type="password"
                 value={password}
@@ -198,7 +199,7 @@ export default function AuthScreen(props: AuthScreenProps) {
               />
             </label>
 
-            <button className="auth-submit" type="submit" disabled={!hydrated || pendingAction !== null}>
+            <button /* @uxid examples/supabase-integration/src/app/auth-screen::AuthScreen.button */ className="auth-submit" type="submit" disabled={!hydrated || pendingAction !== null}>
               {hydrated && pendingAction ? <span className="button-spinner" aria-hidden="true" /> : null}
               <span>{submitLabel}</span>
             </button>

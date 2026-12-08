@@ -15,6 +15,7 @@ export const metadata = {
 
 const art = POST_ART[rendererPost.href];
 
+// @uxid docs/src/app/blog/bring-your-own-renderer/layout::RendererPostLayout
 export default function RendererPostLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

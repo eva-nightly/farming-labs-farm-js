@@ -1,11 +1,12 @@
 "use client";
 import { useState } from "react";
 
+// @uxid examples/server-components/src/components/battle/action-error::ActionErrorButton
 export function ActionErrorButton({ fail }: { fail: () => Promise<string> }) {
   const [result, setResult] = useState("idle");
   return (
     <>
-      <button
+      <button /* @uxid examples/server-components/src/components/battle/action-error::ActionErrorButton.button */
         type="button"
         onClick={() =>
           fail().then(

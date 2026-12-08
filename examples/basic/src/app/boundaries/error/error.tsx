@@ -15,6 +15,7 @@ function getMessage(error: unknown): string {
   return "Unknown error";
 }
 
+// @uxid examples/basic/src/app/boundaries/error/error::RouteErrorBoundary
 export default function RouteErrorBoundary({ error, path }: RouteErrorBoundaryProps) {
   return (
     <section data-testid="route-error-boundary" className="space-y-3 rounded border border-red-200 bg-red-50 p-4">

@@ -5,12 +5,13 @@ import { Pressable, Text, View } from "react-native";
 
 export const metadata = { title: "Camera" };
 
+// @uxid examples/mobile/src/app/(styled)/camera/page.native::CameraScreen
 export default function CameraScreen() {
   const navigate = useNavigate();
   return (
     <View style={{ flex: 1, padding: 16 }}>
       <Text>page.native.tsx: the /camera screen on iOS.</Text>
-      <Pressable accessibilityRole="button" onPress={() => navigate("/notes")}>
+      <Pressable /* @uxid examples/mobile/src/app/(styled)/camera/page.native::CameraScreen.pressable */ accessibilityRole="button" onPress={() => navigate("/notes")}>
         <Text>Open notes</Text>
       </Pressable>
     </View>

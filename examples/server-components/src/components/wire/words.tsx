@@ -13,6 +13,7 @@ async function* read(source: ReadableStream<string> | AsyncIterable<string>) {
 }
 
 // Shows each word as the stream delivers it, then "(done)".
+// @uxid examples/server-components/src/components/wire/words::Words
 export function Words({
   label,
   words,

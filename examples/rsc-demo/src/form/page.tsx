@@ -10,6 +10,7 @@ export const metadata = {
   description: "Server Actions demo with forms",
 };
 
+// @uxid examples/rsc-demo/src/form/page::FormPage
 export default function FormPage() {
   return (
     <div className="space-y-8">

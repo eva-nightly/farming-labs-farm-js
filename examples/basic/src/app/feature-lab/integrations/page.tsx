@@ -4,6 +4,7 @@ export const metadata = {
   title: 'Integration runtime lab | Farm.js',
 };
 
+// @uxid examples/basic/src/app/feature-lab/integrations/page::IntegrationLabPage
 export default function IntegrationLabPage() {
   return (
     <main className="mx-auto max-w-5xl space-y-8 px-6 py-12">

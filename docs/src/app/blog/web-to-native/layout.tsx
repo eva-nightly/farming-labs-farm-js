@@ -15,6 +15,7 @@ export const metadata = {
 
 const art = POST_ART[nativePost.href];
 
+// @uxid docs/src/app/blog/web-to-native/layout::NativePostLayout
 export default function NativePostLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

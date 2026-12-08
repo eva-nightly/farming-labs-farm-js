@@ -44,6 +44,7 @@ const productionSiteSchema = z
 
 let lastPruneAt = 0;
 
+// @uxid docs/src/app/api/telemetry/v1/sites/route::json
 function json(body: Record<string, unknown>, status: number): Response {
   return Response.json(body, {
     status,
@@ -54,6 +55,7 @@ function json(body: Record<string, unknown>, status: number): Response {
   });
 }
 
+// @uxid docs/src/app/api/telemetry/v1/sites/route::retentionDays
 function retentionDays(): number {
   const configured = Number.parseInt(process.env.FARM_TELEMETRY_RETENTION_DAYS || "", 10);
   return Number.isFinite(configured) && configured >= 1 && configured <= 3_650
@@ -61,6 +63,7 @@ function retentionDays(): number {
     : DEFAULT_RETENTION_DAYS;
 }
 
+// @uxid docs/src/app/api/telemetry/v1/sites/route::pruneProductionSites
 async function pruneProductionSites(
   prisma: Awaited<ReturnType<typeof getPrisma>>,
   now = Date.now(),
@@ -82,6 +85,7 @@ async function pruneProductionSites(
 
 import { readTextWithLimit } from "../../../../../lib/request-body";
 
+// @uxid docs/src/app/api/telemetry/v1/sites/route::POST
 export async function POST(request: Request): Promise<Response> {
   if (!takeRateLimit("global", GLOBAL_RATE_LIMIT)) {
     return json({ ok: false, error: "rate_limited" }, 429);

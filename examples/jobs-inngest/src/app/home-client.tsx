@@ -9,6 +9,7 @@ type TaskMetadata = Awaited<ReturnType<typeof apiClient.jobs.tasks.list>>["data"
     : never
   : never;
 
+// @uxid examples/jobs-inngest/src/app/home-client::HomeClient
 export function HomeClient() {
   const [pending, setPending] = useState(false);
   const [batchPending, setBatchPending] = useState(false);
@@ -154,10 +155,10 @@ export function HomeClient() {
           from the returned event handle.
         </p>
         <div className="actions">
-          <button onClick={() => void triggerTask()} type="button" disabled={pending}>
+          <button /* @uxid examples/jobs-inngest/src/app/home-client::HomeClient-5.button */ onClick={() => void triggerTask()} type="button" disabled={pending}>
             {pending ? "Triggering..." : "Trigger importCsv"}
           </button>
-          <button
+          <button /* @uxid examples/jobs-inngest/src/app/home-client::HomeClient-5.button-2 */
             className="secondary"
             onClick={() => void triggerBatch()}
             type="button"
@@ -165,7 +166,7 @@ export function HomeClient() {
           >
             {batchPending ? "Batching..." : "Batch trigger 3 events"}
           </button>
-          <button
+          <button /* @uxid examples/jobs-inngest/src/app/home-client::HomeClient-5.button-3 */
             className="secondary"
             onClick={() => void refreshStatus()}
             type="button"

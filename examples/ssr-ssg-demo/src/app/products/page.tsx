@@ -30,6 +30,7 @@ async function getProducts() {
   ];
 }
 
+// @uxid examples/ssr-ssg-demo/src/app/products/page::ProductsPage
 export default async function ProductsPage() {
   const products = await getProducts();
   const generatedAt = new Date().toISOString();

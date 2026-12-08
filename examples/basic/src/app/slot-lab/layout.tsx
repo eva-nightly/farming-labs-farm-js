@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 
+// @uxid examples/basic/src/app/slot-lab/layout::SlotLabLayout
 export default function SlotLabLayout({
   children,
   activity,

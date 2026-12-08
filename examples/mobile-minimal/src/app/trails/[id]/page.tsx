@@ -10,6 +10,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 // A dynamic route stays portable: params resolve on the server, so the analyzer keeps this on
 // the native tier and the shell draws each trail as its own native screen. The report form is a
 // plain HTML form: a browser submits it, and so does the native screen, with no JavaScript.
+// @uxid examples/mobile-minimal/src/app/trails/[id]/page::TrailPage
 export default function TrailPage({ params, searchParams }: PageProps) {
   const trail = getTrail(String(params?.id));
   if (!trail) {
@@ -59,10 +60,10 @@ export default function TrailPage({ params, searchParams }: PageProps) {
           <Text>{report.text}</Text>
         </View>
       ))}
-      <form method="post" action="/api/reports" style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-        <input type="hidden" name="trail" value={trail.id} />
+      <form /* @uxid examples/mobile-minimal/src/app/trails/[id]/page::TrailPage.form */ method="post" action="/api/reports" style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+        <input /* @uxid examples/mobile-minimal/src/app/trails/[id]/page::TrailPage.hidden */ type="hidden" name="trail" value={trail.id} />
         <TextInput name="name" placeholder="Your name" padding="sm" radius="card" background="surface" />
-        <textarea
+        <textarea /* @uxid examples/mobile-minimal/src/app/trails/[id]/page::TrailPage.textarea */
           name="text"
           required
           maxLength={REPORT_MAX}
@@ -70,7 +71,7 @@ export default function TrailPage({ params, searchParams }: PageProps) {
           style={{ padding: 8, borderRadius: 8, backgroundColor: "#f6f6f6" }}
         />
         {searchParams?.error === "empty" ? <Text color="#b91c1c">Write a report first.</Text> : null}
-        <button type="submit" style={{ padding: 10, borderRadius: 8, backgroundColor: "#2f6f4f", color: "#ffffff" }}>
+        <button /* @uxid examples/mobile-minimal/src/app/trails/[id]/page::TrailPage.button */ type="submit" style={{ padding: 10, borderRadius: 8, backgroundColor: "#2f6f4f", color: "#ffffff" }}>
           Post report
         </button>
       </form>

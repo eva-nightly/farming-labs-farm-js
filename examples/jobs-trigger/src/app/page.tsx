@@ -38,6 +38,7 @@ await api.jobs.farmjsSanityCheck.status({
   query: { handleId: "run_..." },
 });`;
 
+// @uxid examples/jobs-trigger/src/app/page::HomePage
 export default function HomePage() {
   return (
     <main>

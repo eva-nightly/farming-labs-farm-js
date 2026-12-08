@@ -6,10 +6,12 @@ interface DemoEvent {
 
 const events: DemoEvent[] = [];
 
+// @uxid examples/partytown-demo/src/app/api/analytics/route::GET
 export async function GET() {
   return Response.json({ events });
 }
 
+// @uxid examples/partytown-demo/src/app/api/analytics/route::POST
 export async function POST(request: Request) {
   const input = (await request.json()) as {
     event?: unknown;

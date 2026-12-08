@@ -1,3 +1,4 @@
+// @uxid examples/server-components/src/app/next/segment/[id]/page::SegmentPage
 export default async function SegmentPage({
   params,
 }: {

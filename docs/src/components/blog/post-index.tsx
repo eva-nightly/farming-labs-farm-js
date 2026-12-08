@@ -15,6 +15,7 @@ const QUERY_PARAM = "q";
  * matching posts. The filter lives in the URL (`?category=release&q=rust`) so a filtered view can
  * be shared, and the static HTML lists every post for visitors without JavaScript.
  */
+// @uxid docs/src/components/blog/post-index::BlogPostIndex
 export function BlogPostIndex({
   heading,
   posts,
@@ -67,11 +68,11 @@ export function BlogPostIndex({
     <>
       <div className="blog-section-rule blog-filter-rule farm-full-rule">
         {heading}
-        <div className="blog-filter" role="search" aria-label="Filter posts">
-          <div className="blog-filter-categories" role="group" aria-label="Category">
+        <div /* @uxid docs/src/components/blog/post-index::BlogPostIndex.div */ className="blog-filter" role="search" aria-label="Filter posts">
+          <div /* @uxid docs/src/components/blog/post-index::BlogPostIndex.div-2 */ className="blog-filter-categories" role="group" aria-label="Category">
             {[{ id: ALL_CATEGORIES, label: "All", count: posts.length }, ...categories].map(
               (entry) => (
-                <button
+                <button /* @uxid docs/src/components/blog/post-index::BlogPostIndex.button */
                   key={entry.id}
                   type="button"
                   className="blog-filter-chip"
@@ -84,10 +85,10 @@ export function BlogPostIndex({
               ),
             )}
           </div>
-          <label className="blog-filter-search">
+          <label /* @uxid docs/src/components/blog/post-index::BlogPostIndex.label */ className="blog-filter-search">
             <Search aria-hidden size={13} strokeWidth={1.5} />
             <span className="sr-only">Search posts</span>
-            <input
+            <input /* @uxid docs/src/components/blog/post-index::BlogPostIndex.search */
               type="search"
               placeholder="Search posts"
               autoComplete="off"
@@ -107,7 +108,7 @@ export function BlogPostIndex({
             {category !== ALL_CATEGORIES &&
               ` in ${categories.find((entry) => entry.id === category)?.label}`}
             {query.trim() && ` matching “${query.trim()}”`}
-            <button type="button" className="blog-filter-clear" onClick={clear}>
+            <button /* @uxid docs/src/components/blog/post-index::BlogPostIndex.button-2 */ type="button" className="blog-filter-clear" onClick={clear}>
               <X aria-hidden size={11} strokeWidth={1.5} /> Clear
             </button>
           </>
@@ -120,7 +121,7 @@ export function BlogPostIndex({
         ) : (
           <div className="blog-filter-empty">
             <p>No posts match this filter.</p>
-            <button type="button" className="blog-filter-clear" onClick={clear}>
+            <button /* @uxid docs/src/components/blog/post-index::BlogPostIndex.button-3 */ type="button" className="blog-filter-clear" onClick={clear}>
               Show all posts
             </button>
           </div>
@@ -135,13 +136,14 @@ export function BlogPostIndex({
   );
 }
 
+// @uxid docs/src/components/blog/post-index::PostList
 function PostList({ posts }: { posts: readonly BlogPost[] }) {
   if (posts.length === 0) return null;
   return (
     <ul className="blog-post-list">
       {posts.map((post) => (
         <li key={post.href}>
-          <a href={post.href}>
+          <a /* @uxid docs/src/components/blog/post-index::PostList.link */ href={post.href}>
             <div className="blog-post-meta">
               <span className="blog-category" data-category={post.category}>
                 {post.category}

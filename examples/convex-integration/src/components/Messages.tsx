@@ -8,6 +8,7 @@ interface MessagesProps {
   preloaded: Preloaded<typeof api.messages.list>;
 }
 
+// @uxid examples/convex-integration/src/components/Messages::Messages
 export function Messages({ preloaded }: MessagesProps) {
   const messages = usePreloadedQuery(preloaded);
   const sendMessage = useMutation(api.messages.send);
@@ -15,7 +16,7 @@ export function Messages({ preloaded }: MessagesProps) {
 
   return (
     <section>
-      <form
+      <form /* @uxid examples/convex-integration/src/components/Messages::Messages.form */
         onSubmit={async (event) => {
           event.preventDefault();
           if (!body.trim()) return;
@@ -23,13 +24,13 @@ export function Messages({ preloaded }: MessagesProps) {
           setBody("");
         }}
       >
-        <input
+        <input /* @uxid examples/convex-integration/src/components/Messages::Messages.input */
           aria-label="Message"
           value={body}
           onChange={(event) => setBody(event.target.value)}
           placeholder="Say something"
         />
-        <button type="submit">Send</button>
+        <button /* @uxid examples/convex-integration/src/components/Messages::Messages.button */ type="submit">Send</button>
       </form>
       <ul data-testid="messages">
         {messages.map((message) => (

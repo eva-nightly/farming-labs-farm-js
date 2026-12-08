@@ -181,6 +181,7 @@ export interface HomeClientProps {
   initialProducts?: AutumnCatalogProduct[];
 }
 
+// @uxid examples/autumn-integration/src/app/home-client::HomeClient
 export function HomeClient({ initialProducts = [] }: HomeClientProps) {
   const [customerEmail, setCustomerEmail] = useState("");
   const [activeOrganizationName, setActiveOrganizationName] = useState<string | null>(null);
@@ -358,15 +359,15 @@ export function HomeClient({ initialProducts = [] }: HomeClientProps) {
       <section className="card page-notice">
         <h2>Organization billing setup</h2>
         <div className="link-grid">
-          <a className="nav-card" href="/sign-in">
+          <a /* @uxid examples/autumn-integration/src/app/home-client::HomeClient-2.link */ className="nav-card" href="/sign-in">
             <strong>Sign In</strong>
             <span>Use Better Auth to load the current session and active organization.</span>
           </a>
-          <a className="nav-card" href="/sign-up">
+          <a /* @uxid examples/autumn-integration/src/app/home-client::HomeClient-2.link-2 */ className="nav-card" href="/sign-up">
             <strong>Sign Up</strong>
             <span>Create a local user, then create or join an organization.</span>
           </a>
-          <a className="nav-card" href="/dashboard">
+          <a /* @uxid examples/autumn-integration/src/app/home-client::HomeClient-2.link-3 */ className="nav-card" href="/dashboard">
             <strong>Org Dashboard</strong>
             <span>Switch owners, report usage, and inspect Autumn billing state.</span>
           </a>
@@ -415,7 +416,7 @@ export function HomeClient({ initialProducts = [] }: HomeClientProps) {
 
             <div className="billing-toggle" aria-label="Billing cycle">
               {(["month", "year"] as const).map((cycle) => (
-                <button
+                <button /* @uxid examples/autumn-integration/src/app/home-client::HomeClient-2.button */
                   key={cycle}
                   className={`toggle-button${billingCycle === cycle ? " is-active" : ""}`}
                   type="button"
@@ -546,7 +547,7 @@ export function HomeClient({ initialProducts = [] }: HomeClientProps) {
                   ) : null}
 
                   {plan.id === "free" ? (
-                    <a className="secondary-link" href="/dashboard">
+                    <a /* @uxid examples/autumn-integration/src/app/home-client::HomeClient-2.link-4 */ className="secondary-link" href="/dashboard">
                       {plan.ctaLabel}
                     </a>
                   ) : (
@@ -558,7 +559,7 @@ export function HomeClient({ initialProducts = [] }: HomeClientProps) {
                         </p>
                       ) : null}
                       <div className="pricing-action-row">
-                        <button
+                        <button /* @uxid examples/autumn-integration/src/app/home-client::HomeClient-2.button-2 */
                           className="primary-button"
                           disabled={!product || isCurrentProduct || pendingCheckoutKey === product?.id}
                           onClick={() => product && void handleCheckout(product.id)}
@@ -627,7 +628,7 @@ export function HomeClient({ initialProducts = [] }: HomeClientProps) {
                   <div className="product-price">
                     {formatAmount(tokenPackProduct.unitAmount, tokenPackProduct.currency ?? "usd")}
                   </div>
-                  <button
+                  <button /* @uxid examples/autumn-integration/src/app/home-client::HomeClient-2.button-3 */
                     className="ghost-button"
                     disabled={pendingCheckoutKey === tokenPackProduct.id}
                     onClick={() => void handleCheckout(tokenPackProduct.id)}

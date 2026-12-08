@@ -8,6 +8,7 @@ type SearchParams = Promise<Record<string, string | string[] | undefined>>;
 
 // `?hold=<token>` keeps this content back until a request for `?release=<token>`, so a test can
 // act on the page while its body streams instead of racing the 800 ms timer.
+// @uxid examples/server-components/src/app/stream/page::Slow
 async function Slow({ searchParams }: { searchParams: SearchParams }) {
   const { hold, release } = await searchParams;
   if (typeof release === "string" && TOKEN.test(release)) releaseHeld(release);
@@ -24,6 +25,7 @@ async function Slow({ searchParams }: { searchParams: SearchParams }) {
   );
 }
 
+// @uxid examples/server-components/src/app/stream/page::StreamPage
 export default function StreamPage({ searchParams }: { searchParams: SearchParams }) {
   return (
     <section>

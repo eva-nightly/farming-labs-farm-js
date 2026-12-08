@@ -1,3 +1,4 @@
+// @uxid examples/server-components/src/app/nav/b/page::NavB
 export default function NavB() {
   return (
     <>

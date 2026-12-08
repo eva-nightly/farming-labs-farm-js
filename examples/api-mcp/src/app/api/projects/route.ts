@@ -4,6 +4,7 @@ import { projects } from "../../../lib/projects";
 
 const DEMO_TOKEN = "demo-token";
 
+// @uxid examples/api-mcp/src/app/api/projects/route::requireDemoToken
 function requireDemoToken({ request }: EndpointMiddlewareContext) {
   const token = request.headers.get("authorization");
   const writer = token === `Bearer ${DEMO_TOKEN}`;

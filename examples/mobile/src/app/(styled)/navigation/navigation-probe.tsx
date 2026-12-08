@@ -10,6 +10,7 @@ function currentLocation(): string {
 }
 
 /** Shows where the page is and drives programmatic navigations and history. */
+// @uxid examples/mobile/src/app/(styled)/navigation/navigation-probe::NavigationProbe
 export function NavigationProbe() {
   const router = useRouter();
   const [where, setWhere] = useState("");
@@ -37,16 +38,16 @@ export function NavigationProbe() {
         {where}
       </p>
       <div className="actions">
-        <button className="button secondary" type="button" onClick={() => history.back()} data-testid="back">
+        <button /* @uxid examples/mobile/src/app/(styled)/navigation/navigation-probe::NavigationProbe.button */ className="button secondary" type="button" onClick={() => history.back()} data-testid="back">
           Back
         </button>
-        <button className="button secondary" type="button" onClick={() => history.forward()} data-testid="forward">
+        <button /* @uxid examples/mobile/src/app/(styled)/navigation/navigation-probe::NavigationProbe.button-2 */ className="button secondary" type="button" onClick={() => history.forward()} data-testid="forward">
           Forward
         </button>
-        <button className="button secondary" type="button" onClick={() => navigateTo("/feed")} data-testid="navigate-to">
+        <button /* @uxid examples/mobile/src/app/(styled)/navigation/navigation-probe::NavigationProbe.button-3 */ className="button secondary" type="button" onClick={() => navigateTo("/feed")} data-testid="navigate-to">
           navigateTo(/feed)
         </button>
-        <button
+        <button /* @uxid examples/mobile/src/app/(styled)/navigation/navigation-probe::NavigationProbe.button-4 */
           className="button secondary"
           type="button"
           onClick={() => router.replace("/navigation?filter=router")}

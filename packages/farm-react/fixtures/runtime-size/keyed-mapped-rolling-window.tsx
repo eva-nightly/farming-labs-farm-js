@@ -6,6 +6,7 @@ interface Row {
   label: string;
 }
 
+// @uxid packages/farm-react/fixtures/runtime-size/keyed-mapped-rolling-window::MappedRollingWindowTable
 export function MappedRollingWindowTable({ trimCount = 1 }: { trimCount?: number }) {
   const [rows, setRows] = useState<Row[]>([
     { id: 1, label: "Alpha" },
@@ -14,7 +15,7 @@ export function MappedRollingWindowTable({ trimCount = 1 }: { trimCount?: number
   const [nextId, setNextId] = useState(3);
   return (
     <main>
-      <button
+      <button /* @uxid packages/farm-react/fixtures/runtime-size/keyed-mapped-rolling-window::MappedRollingWindowTable.button */
         onClick={() => {
           const first = { id: nextId, label: `Row ${nextId}` };
           const second = { id: nextId + 1, label: `Row ${nextId + 1}` };

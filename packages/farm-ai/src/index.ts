@@ -163,6 +163,7 @@ export function aiChatRoute<TBody extends AIChatRequestBody = AIChatRequestBody>
   );
 }
 
+// @uxid packages/farm-ai/src/index::MISSING_AI_CHAT_AUTHORIZE_ERROR
 const MISSING_AI_CHAT_AUTHORIZE_ERROR =
   "The AI chat route is not authorized. Every request spends your model provider's credits, " +
   "so it refuses anonymous callers. Pass `authorize` to aiChatRoute, or set " +

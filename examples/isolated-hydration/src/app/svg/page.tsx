@@ -1,5 +1,6 @@
 import { SvgIsland } from "../../components/svg-island";
 
+// @uxid examples/isolated-hydration/src/app/svg/page::SvgPage
 export default function SvgPage() {
   return (
     <main>

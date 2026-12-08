@@ -18,6 +18,7 @@ function label(version: DocsVersion) {
  * It is a native disclosure, so it opens and its links work before hydration. The links point at
  * each line's first page until it opens, then at the same page in that line.
  */
+// @uxid docs/src/components/docs-version-select::DocsVersionSelect
 export function DocsVersionSelect({ line }: { line: string }) {
   const current = docsVersions.find((version) => version.line === line) ?? docsVersions[0]!;
   const currentBadge = docsVersionBadge(current);
@@ -47,14 +48,14 @@ export function DocsVersionSelect({ line }: { line: string }) {
   }, []);
 
   return (
-    <details
+    <details /* @uxid docs/src/components/docs-version-select::DocsVersionSelect.details */
       ref={ref}
       className="farm-docs-version"
       onToggle={(event) => {
         if (event.currentTarget.open) setPathname(window.location.pathname);
       }}
     >
-      <summary
+      <summary /* @uxid docs/src/components/docs-version-select::DocsVersionSelect.summary */
         aria-label={`Docs version: ${label(current)}${currentBadge ? ` (${currentBadge})` : ""}`}
       >
         <span className="farm-docs-version-kicker" aria-hidden>
@@ -72,7 +73,7 @@ export function DocsVersionSelect({ line }: { line: string }) {
           const badge = docsVersionBadge(version);
           return (
             <li key={version.line}>
-              <a
+              <a /* @uxid docs/src/components/docs-version-select::DocsVersionSelect.link */
                 href={pathname ? docsVersionHref(pathname, version) : version.path}
                 aria-current={active ? "true" : undefined}
                 onClick={() => {

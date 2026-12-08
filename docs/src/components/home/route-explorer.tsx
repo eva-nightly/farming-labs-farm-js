@@ -28,6 +28,7 @@ const box = (x: number, y: number, w: number, h: number, r: number) =>
   `M${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h - r}Q${x + w},${y + h} ${x + w - r},${y + h}H${x + r}Q${x},${y + h} ${x},${y + h - r}V${y + r}Q${x},${y} ${x + r},${y}Z`;
 
 /** A stroke that draws itself in when it mounts, `order` beats after the others. */
+// @uxid docs/src/components/home/route-explorer::Draw
 function Draw({ d, order = 0, className }: { d: string; order?: number; className?: string }) {
   return (
     <path
@@ -58,6 +59,7 @@ function useTyped(text: string) {
   return typed;
 }
 
+// @uxid docs/src/components/home/route-explorer::PageBody
 function PageBody({ focus }: { focus: Focus }) {
   return (
     <>
@@ -101,6 +103,7 @@ function PageBody({ focus }: { focus: Focus }) {
   );
 }
 
+// @uxid docs/src/components/home/route-explorer::ApiBody
 function ApiBody() {
   const lines = ["[", '  { "id": 1, "name": "Ada" },', '  { "id": 2, "name": "Lin" }', "]"];
   return (
@@ -132,6 +135,7 @@ function ApiBody() {
   );
 }
 
+// @uxid docs/src/components/home/route-explorer::RouteExplorer
 export function RouteExplorer({ path }: { path: string }) {
   const route = ROUTES[path] ?? ROUTES["app/page.tsx"]!;
   const typed = useTyped(route.url);

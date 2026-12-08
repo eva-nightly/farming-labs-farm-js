@@ -1,6 +1,7 @@
 import React from "react";
 import type { PageProps } from "@farm.js/core";
 
+// @uxid playground/src/app/page::HomePage
 export default function HomePage({ params, searchParams }: PageProps) {
   return (
     <div>
@@ -82,6 +83,7 @@ export default function HomePage({ params, searchParams }: PageProps) {
   );
 }
 
+// @uxid playground/src/app/page::FeatureCard
 function FeatureCard({
   title,
   description,

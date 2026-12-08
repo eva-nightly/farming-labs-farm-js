@@ -76,6 +76,7 @@ const blogPosts: Record<string, { title: string; content: string; date: string; 
   },
 };
 
+// @uxid examples/ssr-ssg-demo/src/app/blog/[slug]/page::BlogPostPage
 export default function BlogPostPage({ params }: PageProps) {
   const slug = params.slug;
   const post = blogPosts[slug] || {
@@ -100,7 +101,7 @@ export default function BlogPostPage({ params }: PageProps) {
         </div>
 
         <nav className="text-sm text-gray-500 mb-4">
-          <a href="/blog/hello-world" className="hover:text-green-600">Blog</a>
+          <a /* @uxid examples/ssr-ssg-demo/src/app/blog/[slug]/page::BlogPostPage.link */ href="/blog/hello-world" className="hover:text-green-600">Blog</a>
           <span className="mx-2">/</span>
           <span>{slug}</span>
         </nav>
@@ -132,7 +133,7 @@ export default function BlogPostPage({ params }: PageProps) {
         <h2 className="text-xl font-bold text-gray-900 mb-4">Other Posts</h2>
         <div className="space-y-2">
           {Object.entries(blogPosts).map(([postSlug, postData]) => (
-            <a
+            <a /* @uxid examples/ssr-ssg-demo/src/app/blog/[slug]/page::BlogPostPage.link-2 */
               key={postSlug}
               href={`/blog/${postSlug}`}
               className={`block p-3 rounded-lg hover:bg-gray-50 ${postSlug === slug ? 'bg-green-50' : ''}`}

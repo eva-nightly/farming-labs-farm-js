@@ -6,6 +6,7 @@ export const dynamic = "force-dynamic";
 
 // Inline server actions: written in the server component, reading its variables. Those values
 // travel with the action (sealed), not as hidden form fields anyone could change.
+// @uxid examples/server-components/src/app/inline/page::InlineActionPage
 export default async function InlineActionPage() {
   const owner = { name: "Ada", since: new Date("2026-01-01T00:00:00.000Z") };
   const tag = "inline";
@@ -25,9 +26,9 @@ export default async function InlineActionPage() {
           <li key={index}>{todo}</li>
         ))}
       </ul>
-      <form action={addFromPage}>
-        <input name="title" aria-label="Page item" />
-        <button type="submit">Add from page</button>
+      <form /* @uxid examples/server-components/src/app/inline/page::InlineActionPage.form */ action={addFromPage}>
+        <input /* @uxid examples/server-components/src/app/inline/page::InlineActionPage.title */ name="title" aria-label="Page item" />
+        <button /* @uxid examples/server-components/src/app/inline/page::InlineActionPage.button */ type="submit">Add from page</button>
       </form>
       <TodoForm action={addFromPage} />
     </section>

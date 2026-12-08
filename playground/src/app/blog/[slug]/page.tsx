@@ -1,6 +1,7 @@
 import React from "react";
 import type { PageProps } from "@farm.js/core";
 
+// @uxid playground/src/app/blog/[slug]/page::BlogPostPage
 export default function BlogPostPage({ params, searchParams }: PageProps) {
   const { slug } = params;
 
@@ -95,7 +96,7 @@ pnpm dev</code></pre>
   return (
     <div>
       <div style={{ marginBottom: "2rem" }}>
-        <a
+        <a /* @uxid playground/src/app/blog/[slug]/page::BlogPostPage-2.link */
           href="/blog"
           style={{
             color: "#3b82f6",

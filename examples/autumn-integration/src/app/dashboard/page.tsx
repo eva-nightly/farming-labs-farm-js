@@ -160,6 +160,7 @@ function formatMeterFormula(meterUsage: AutumnBillingMeterUsageResult | null) {
   )} = ${formatMoney(meterUsage.estimatedMeterChargeAmount, meterUsage.currency ?? "usd")}`;
 }
 
+// @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage
 export default function DashboardPage() {
   const meterRetryCountRef = useRef(0);
   const [session, setSession] = useState<SessionState>({ status: "loading" });
@@ -632,10 +633,10 @@ export default function DashboardPage() {
           <h2>Sign in required</h2>
           <p>Create a Better Auth session first, then come back to the Autumn dashboard.</p>
           <div className="action-row">
-            <a className="primary-link" href="/sign-in">
+            <a /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.link */ className="primary-link" href="/sign-in">
               Sign In
             </a>
-            <a className="secondary-link" href="/sign-up">
+            <a /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.link-2 */ className="secondary-link" href="/sign-up">
               Create Account
             </a>
           </div>
@@ -662,10 +663,10 @@ export default function DashboardPage() {
                 </div>
               </div>
               <div className="action-row">
-                <button className="ghost-button" type="button" onClick={() => void loadDashboard()}>
+                <button /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.button */ className="ghost-button" type="button" onClick={() => void loadDashboard()}>
                   Refresh Dashboard
                 </button>
-                <button
+                <button /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.button-2 */
                   className="secondary-link"
                   type="button"
                   onClick={() => void handleSignOut()}
@@ -678,8 +679,8 @@ export default function DashboardPage() {
 
             <section className="card">
               <h2>Organizations</h2>
-              <form className="inline-form" onSubmit={handleCreateOrganization}>
-                <input
+              <form /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.form */ className="inline-form" onSubmit={handleCreateOrganization}>
+                <input /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.name */
                   className="input"
                   name="name"
                   value={organizationName}
@@ -687,13 +688,13 @@ export default function DashboardPage() {
                   placeholder="Acme Autumn"
                   type="text"
                 />
-                <input
+                <input /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.slug */
                   className="input"
                   name="slug"
                   placeholder={createSlug(organizationName) || "acme-autumn"}
                   type="text"
                 />
-                <button
+                <button /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.button-3 */
                   className="primary-button"
                   type="submit"
                   disabled={busyAction === "create-organization"}
@@ -712,7 +713,7 @@ export default function DashboardPage() {
                         <strong>{organization.name}</strong>
                         <div className="muted-line">{organization.slug}</div>
                       </div>
-                      <button
+                      <button /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.button-4 */
                         className={active ? "secondary-link" : "ghost-button"}
                         disabled={busyAction === `set-active:${organization.id}` || active}
                         onClick={() => void handleSetActiveOrganization(organization.id)}
@@ -739,7 +740,7 @@ export default function DashboardPage() {
                           <strong>{invitation.organizationName ?? invitation.organizationId}</strong>
                           <div className="muted-line">{invitation.email}</div>
                         </div>
-                        <button
+                        <button /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.button-5 */
                           className="ghost-button"
                           disabled={busyAction === `accept:${invitation.id}`}
                           onClick={() => void handleAcceptInvitation(invitation.id)}
@@ -784,7 +785,7 @@ export default function DashboardPage() {
                   </div>
 
                   <div className="action-row">
-                    <button
+                    <button /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.button-6 */
                       className="primary-button"
                       disabled={busyAction === "portal"}
                       onClick={() => void handleOpenPortal()}
@@ -823,7 +824,7 @@ export default function DashboardPage() {
                             ? ` / ${product.interval}`
                             : ""}
                         </div>
-                        <button
+                        <button /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.button-7 */
                           className="primary-button"
                           disabled={!activeOrganization || isPending}
                           onClick={() => void handleCheckout(product.id)}
@@ -974,7 +975,7 @@ export default function DashboardPage() {
                   </div>
 
                   <div className="action-row">
-                    <button
+                    <button /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.button-8 */
                       className="primary-button"
                       disabled={
                         !billingState.status?.productId || busyAction === "sync-seats"
@@ -1143,7 +1144,7 @@ export default function DashboardPage() {
                   ) : null}
 
                   <div className="action-row">
-                    <button
+                    <button /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.button-9 */
                       className="primary-button"
                       disabled={isReportingUsage}
                       onClick={() => void handleReportUsage(25_000)}
@@ -1153,7 +1154,7 @@ export default function DashboardPage() {
                         ? "Reporting 25k..."
                         : "Report 25k Metered Tokens"}
                     </button>
-                    <button
+                    <button /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.button-10 */
                       className="secondary-link"
                       disabled={isReportingUsage}
                       onClick={() => void handleReportUsage(1_000_000)}
@@ -1163,7 +1164,7 @@ export default function DashboardPage() {
                         ? "Reporting 1M..."
                         : "Report 1M Metered Tokens"}
                     </button>
-                    <button
+                    <button /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.button-11 */
                       className="ghost-button"
                       disabled={isReportingUsage}
                       onClick={() => void handleReportUsage(5_000_000)}
@@ -1173,7 +1174,7 @@ export default function DashboardPage() {
                         ? "Reporting 5M..."
                         : "Report 5M Metered Tokens"}
                     </button>
-                    <button
+                    <button /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.button-12 */
                       className="ghost-button"
                       type="button"
                       onClick={() => void loadDashboard()}
@@ -1206,7 +1207,7 @@ export default function DashboardPage() {
                         </div>
                       </div>
                       {invoice.hostedInvoiceUrl ? (
-                        <a
+                        <a /* @uxid examples/autumn-integration/src/app/dashboard/page::DashboardPage-4.link-3 */
                           className="ghost-button"
                           href={invoice.hostedInvoiceUrl}
                           rel="noreferrer"

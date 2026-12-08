@@ -1,6 +1,7 @@
 import React from "react";
 import type { PageProps } from "@farm.js/core";
 
+// @uxid playground/src/app/users/[id]/page::UserPage
 export default function UserPage({ params, searchParams }: PageProps) {
   const userId = params.id;
 
@@ -17,7 +18,7 @@ export default function UserPage({ params, searchParams }: PageProps) {
   return (
     <div>
       <div style={{ marginBottom: "2rem" }}>
-        <a
+        <a /* @uxid playground/src/app/users/[id]/page::UserPage-2.link */
           href="/users"
           style={{
             color: "#3b82f6",
@@ -91,6 +92,7 @@ export default function UserPage({ params, searchParams }: PageProps) {
   );
 }
 
+// @uxid playground/src/app/users/[id]/page::StatCard
 function StatCard({ title, value }: { title: string; value: string | number }) {
   return (
     <div
@@ -117,6 +119,7 @@ function StatCard({ title, value }: { title: string; value: string | number }) {
   );
 }
 
+// @uxid playground/src/app/users/[id]/page::InfoRow
 function InfoRow({ label, value }: { label: string; value: string }) {
   return (
     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>

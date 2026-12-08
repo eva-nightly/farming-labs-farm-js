@@ -16,6 +16,7 @@ async function getServerTime() {
   return new Date().toISOString();
 }
 
+// @uxid examples/rsc-demo/src/page::HomePage
 export default async function HomePage() {
   // This runs on the server - no client-side JavaScript!
   const serverTime = await getServerTime();
@@ -76,19 +77,19 @@ export default async function HomePage() {
           Try the demos:
         </h3>
         <div className="flex flex-wrap gap-4">
-          <a
+          <a /* @uxid examples/rsc-demo/src/page::HomePage-17.link */
             href="/counter"
             className="px-6 py-3 bg-purple-600 hover:bg-purple-500 rounded-lg font-semibold transition-colors"
           >
             Counter (Client Component)
           </a>
-          <a
+          <a /* @uxid examples/rsc-demo/src/page::HomePage-17.link-2 */
             href="/form"
             className="px-6 py-3 bg-orange-600 hover:bg-orange-500 rounded-lg font-semibold transition-colors"
           >
             Form (Server Actions)
           </a>
-          <a
+          <a /* @uxid examples/rsc-demo/src/page::HomePage-17.link-3 */
             href="/about"
             className="px-6 py-3 bg-slate-600 hover:bg-slate-500 rounded-lg font-semibold transition-colors"
           >

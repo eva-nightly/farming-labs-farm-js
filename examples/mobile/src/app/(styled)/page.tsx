@@ -23,6 +23,7 @@ const demos = [
   { href: "/lab/chart", label: "Analyzer: web", note: "canvas, table, window" },
 ] as const;
 
+// @uxid examples/mobile/src/app/(styled)/page::HomePage
 export default function HomePage() {
   return (
     <>
@@ -31,7 +32,7 @@ export default function HomePage() {
       <ul className="list" data-testid="demos">
         {demos.map((demo) => (
           <li key={demo.href}>
-            <Link className="row" href={demo.href}>
+            <Link /* @uxid examples/mobile/src/app/(styled)/page::HomePage-12.link */ className="row" href={demo.href}>
               <strong>{demo.label}</strong>
               <span>{demo.note}</span>
             </Link>
@@ -40,7 +41,7 @@ export default function HomePage() {
       </ul>
       <div className="actions">
         {/* Another origin: a browser tab on the web, Custom Tabs in the Android shell. */}
-        <a className="button secondary" href="https://farmjs.dev/docs/desktop" data-testid="external">
+        <a /* @uxid examples/mobile/src/app/(styled)/page::HomePage-12.link-2 */ className="button secondary" href="https://farmjs.dev/docs/desktop" data-testid="external">
           Read the docs on farmjs.dev
         </a>
       </div>

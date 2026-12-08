@@ -5,6 +5,7 @@ export const dynamic = "force-dynamic";
 
 // TanStack Query's server prefetch: QueryClient and dehydrate run on the server, HydrationBoundary
 // is a client component, as in its docs for React Server Components.
+// @uxid examples/server-components/src/app/compat/query-hydration/page::QueryHydrationPage
 export default async function QueryHydrationPage() {
   const client = new QueryClient();
   await client.prefetchQuery({

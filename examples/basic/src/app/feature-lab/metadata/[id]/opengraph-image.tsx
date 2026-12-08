@@ -4,6 +4,7 @@ export const size = { width: 1200, height: 630 };
 export const alt = 'Feature metadata preview';
 export const revalidate = 300;
 
+// @uxid examples/basic/src/app/feature-lab/metadata/[id]/opengraph-image::ProductCard
 function ProductCard({ id }: { id: string }) {
   return (
     <div className="flex h-full w-full flex-col justify-between bg-[#09090b] p-20 text-white">
@@ -16,6 +17,7 @@ function ProductCard({ id }: { id: string }) {
   );
 }
 
+// @uxid examples/basic/src/app/feature-lab/metadata/[id]/opengraph-image::FeatureOpenGraphImage
 export default function FeatureOpenGraphImage({ params }: PageProps) {
   return <ProductCard id={params.id} />;
 }

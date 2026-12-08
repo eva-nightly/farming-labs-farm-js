@@ -3,6 +3,7 @@ import { Clicker } from "../../../components/battle/crash";
 import { ThemeLabel } from "../../../components/theme";
 
 // Pages of one layout that hydrates as one React root: the next one updates the page on screen.
+// @uxid examples/server-components/src/app/context/[item]/page::ContextItemPage
 export default async function ContextItemPage({
   params,
 }: {
@@ -14,7 +15,7 @@ export default async function ContextItemPage({
       <h1>{`Item ${item}`}</h1>
       <ThemeLabel />
       <Clicker name="item" />
-      <Link href={item === "a" ? "/context/b" : "/context/a"} data-next>
+      <Link /* @uxid examples/server-components/src/app/context/[item]/page::ContextItemPage.link */ href={item === "a" ? "/context/b" : "/context/a"} data-next>
         Next item
       </Link>
     </section>

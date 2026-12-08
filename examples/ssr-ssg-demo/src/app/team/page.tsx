@@ -25,6 +25,7 @@ async function getTeamMembers() {
   ];
 }
 
+// @uxid examples/ssr-ssg-demo/src/app/team/page::TeamPage
 export default async function TeamPage() {
   // This async operation runs at BUILD TIME, not on each request
   const team = await getTeamMembers();

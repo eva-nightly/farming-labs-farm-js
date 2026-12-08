@@ -1,5 +1,6 @@
 import { readSecret } from "../../../server/compat-secret";
 
+// @uxid examples/server-components/src/app/compat/server-only/page::ServerOnlyPage
 export default function ServerOnlyPage() {
   return (
     <section>

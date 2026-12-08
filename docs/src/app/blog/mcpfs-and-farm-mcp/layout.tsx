@@ -15,6 +15,7 @@ export const metadata = {
 
 const art = POST_ART[mcpfsPost.href];
 
+// @uxid docs/src/app/blog/mcpfs-and-farm-mcp/layout::McpfsAndFarmMcpLayout
 export default function McpfsAndFarmMcpLayout({ children }: LayoutProps) {
   return (
     <BlogPostLayout

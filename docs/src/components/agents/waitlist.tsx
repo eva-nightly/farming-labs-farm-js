@@ -9,6 +9,7 @@ const descriptions = {
   blog: "Agent infrastructure early access — Farm.js v0.1.0 blog",
 } as const;
 
+// @uxid docs/src/components/agents/waitlist::AgentWaitlist
 export function AgentWaitlist({
   source = "blog",
   note = true,
@@ -42,7 +43,7 @@ export function AgentWaitlist({
 
   return (
     <div data-agent-waitlist-root>
-      <form
+      <form /* @uxid docs/src/components/agents/waitlist::AgentWaitlist.form */
         ref={form}
         className="agent-waitlist"
         data-agent-waitlist
@@ -56,9 +57,9 @@ export function AgentWaitlist({
           join.mutate({ body: { email, description: descriptions[source] } });
         }}
       >
-        <label htmlFor="agent-waitlist-email">Email address</label>
+        <label /* @uxid docs/src/components/agents/waitlist::AgentWaitlist.label */ htmlFor="agent-waitlist-email">Email address</label>
         <div className="agent-waitlist-row">
-          <input
+          <input /* @uxid docs/src/components/agents/waitlist::AgentWaitlist.email */
             id="agent-waitlist-email"
             name="email"
             type="email"
@@ -71,7 +72,7 @@ export function AgentWaitlist({
               note ? "agent-waitlist-note agent-waitlist-status" : "agent-waitlist-status"
             }
           />
-          <button aria-label={label} type="submit" disabled={!ready || join.pending}>
+          <button /* @uxid docs/src/components/agents/waitlist::AgentWaitlist.button */ aria-label={label} type="submit" disabled={!ready || join.pending}>
             <span className="agent-waitlist-button-content">
               <span className="agent-waitlist-loader" aria-hidden="true">
                 {Array.from({ length: 9 }, (_, index) => (
@@ -96,7 +97,7 @@ export function AgentWaitlist({
             Updates from Farming Labs about agent infrastructure and early access.
           </p>
         ) : null}
-        <p
+        <p /* @uxid docs/src/components/agents/waitlist::AgentWaitlist.p */
           id="agent-waitlist-status"
           className="agent-waitlist-status"
           role="status"

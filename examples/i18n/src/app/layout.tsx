@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "A complete Farm.js internationalization example.",
 };
 
+// @uxid examples/i18n/src/app/layout::RootLayout
 export default function RootLayout({ children }: LayoutProps) {
   return <>{children}</>;
 }

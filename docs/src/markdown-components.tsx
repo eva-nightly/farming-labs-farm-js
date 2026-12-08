@@ -46,6 +46,7 @@ const FILM_PALETTE: Record<string, string> = {
 };
 const filmColor = (color?: string) => (color && FILM_PALETTE[color.toUpperCase()]) ?? "#a1a1a1";
 
+// @uxid docs/src/markdown-components::Code
 function Code({ children, className, ...props }: ComponentPropsWithoutRef<"code">) {
   const language = className?.match(/(?:^|\s)language-([^\s]+)/)?.[1];
   if (typeof children !== "string" || !language || !languages.has(language)) {
@@ -91,6 +92,7 @@ const LANGUAGE_LABELS = new Map([
   ["markdown", "Markdown"],
 ]);
 
+// @uxid docs/src/markdown-components::Pre
 function Pre({ children, ...props }: ComponentPropsWithoutRef<"pre">) {
   const code = isValidElement<{ className?: string; children?: unknown }>(children)
     ? children.props
@@ -111,7 +113,7 @@ function Pre({ children, ...props }: ComponentPropsWithoutRef<"pre">) {
           />
         </div>
       </div>
-      <pre tabIndex={0} aria-label={`${label} code`} {...props}>
+      <pre /* @uxid docs/src/markdown-components::Pre.pre */ tabIndex={0} aria-label={`${label} code`} {...props}>
         {children}
       </pre>
     </div>
@@ -131,12 +133,13 @@ const textOf = (node: ReactNode): string =>
 
 // A section heading links to its own anchor, the target the contents use, so a reader can click or
 // copy it to share the section. The heading text is the link; no "#" is shown.
+// @uxid docs/src/markdown-components::H2
 function H2({ children, ...props }: ComponentPropsWithoutRef<"h2">) {
   const id = getSectionId(textOf(children));
   return (
     <h2 {...props}>
       {id ? (
-        <a className="blog-heading-link" href={`#${id}`}>
+        <a /* @uxid docs/src/markdown-components::H2.link */ className="blog-heading-link" href={`#${id}`}>
           {children}
         </a>
       ) : (

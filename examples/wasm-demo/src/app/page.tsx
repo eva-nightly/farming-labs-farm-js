@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { calculateInWorker } from "../calculate";
 
+// @uxid examples/wasm-demo/src/app/page::Page
 export default function Page() {
   const [left, setLeft] = useState("20");
   const [right, setRight] = useState("22");
@@ -67,28 +68,28 @@ export default function Page() {
         calculation is sent to a server.
       </p>
       <div className="inputs">
-        <label>
+        <label /* @uxid examples/wasm-demo/src/app/page::Page-26.label */>
           First number
-          <input type="number" value={left} onChange={(event) => setLeft(event.target.value)} />
+          <input /* @uxid examples/wasm-demo/src/app/page::Page-26.number */ type="number" value={left} onChange={(event) => setLeft(event.target.value)} />
         </label>
         <span aria-hidden="true">+</span>
-        <label>
+        <label /* @uxid examples/wasm-demo/src/app/page::Page-26.label-2 */>
           Second number
-          <input type="number" value={right} onChange={(event) => setRight(event.target.value)} />
+          <input /* @uxid examples/wasm-demo/src/app/page::Page-26.number-2 */ type="number" value={right} onChange={(event) => setRight(event.target.value)} />
         </label>
       </div>
       <div className="actions">
-        <button disabled={pending} onClick={() => void run("browser")}>
+        <button /* @uxid examples/wasm-demo/src/app/page::Page-26.button */ disabled={pending} onClick={() => void run("browser")}>
           Run in browser
         </button>
-        <button disabled={pending} onClick={() => void run("worker")}>
+        <button /* @uxid examples/wasm-demo/src/app/page::Page-26.button-2 */ disabled={pending} onClick={() => void run("worker")}>
           Run in worker
         </button>
-        <button className="quiet" disabled={pending} onClick={() => void run("trap")}>
+        <button /* @uxid examples/wasm-demo/src/app/page::Page-26.button-3 */ className="quiet" disabled={pending} onClick={() => void run("trap")}>
           Test Wasm error
         </button>
       </div>
-      <p className="result" role="status" data-error={failed}>
+      <p /* @uxid examples/wasm-demo/src/app/page::Page-26.p */ className="result" role="status" data-error={failed}>
         {status}
       </p>
       <section>

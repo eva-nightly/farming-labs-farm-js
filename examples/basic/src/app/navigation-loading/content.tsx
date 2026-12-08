@@ -5,6 +5,7 @@ import NavigationLoadingCounter from "./counter";
 // page's loading boundary (its progressive chunk size is 12.8 KB).
 const ROWS = Array.from({ length: 120 }, (_, index) => index + 1);
 
+// @uxid examples/basic/src/app/navigation-loading/content::NavigationLoadingContent
 export function NavigationLoadingContent({
   name,
   next,
@@ -16,10 +17,10 @@ export function NavigationLoadingContent({
     <section className="space-y-4" data-testid={`navigation-loading-${name}`}>
       <h1 className="text-2xl font-bold">Navigation loading: {name}</h1>
       <nav className="flex gap-4">
-        <Link href={next} data-testid="navigation-loading-link">
+        <Link /* @uxid examples/basic/src/app/navigation-loading/content::NavigationLoadingContent.link */ href={next} data-testid="navigation-loading-link">
           Go to the other page
         </Link>
-        <a href={next} data-testid="navigation-loading-anchor">
+        <a /* @uxid examples/basic/src/app/navigation-loading/content::NavigationLoadingContent.link-2 */ href={next} data-testid="navigation-loading-anchor">
           Plain anchor to the other page
         </a>
       </nav>

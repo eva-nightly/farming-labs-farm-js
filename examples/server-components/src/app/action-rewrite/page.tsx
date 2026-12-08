@@ -4,6 +4,7 @@ import { addTodo } from "../action/actions";
 export const dynamic = "force-dynamic";
 
 // The page a middleware rewrite shows at /action-rewrite/alias.
+// @uxid examples/server-components/src/app/action-rewrite/page::ActionRewritePage
 export default function ActionRewritePage() {
   return (
     <section>
@@ -13,9 +14,9 @@ export default function ActionRewritePage() {
           <li key={index}>{todo}</li>
         ))}
       </ul>
-      <form action={addTodo}>
-        <input name="title" aria-label="Title" />
-        <button type="submit">Add</button>
+      <form /* @uxid examples/server-components/src/app/action-rewrite/page::ActionRewritePage.form */ action={addTodo}>
+        <input /* @uxid examples/server-components/src/app/action-rewrite/page::ActionRewritePage.title */ name="title" aria-label="Title" />
+        <button /* @uxid examples/server-components/src/app/action-rewrite/page::ActionRewritePage.button */ type="submit">Add</button>
       </form>
     </section>
   );

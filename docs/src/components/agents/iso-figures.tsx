@@ -73,6 +73,7 @@ type FigureFrameProps = {
   onRelease: () => void;
 };
 
+// @uxid docs/src/components/agents/iso-figures::FigureFrame
 function FigureFrame({
   index,
   icon: Icon,
@@ -107,7 +108,7 @@ function FigureFrame({
     </div>
   );
   const drawing = (
-    <svg
+    <svg /* @uxid docs/src/components/agents/iso-figures::FigureFrame.svg */
       aria-hidden
       onPointerLeave={(event) => {
         // A touch pointer leaves as soon as the finger lifts; keep what it tapped.
@@ -119,7 +120,7 @@ function FigureFrame({
     </svg>
   );
   return (
-    <figure
+    <figure /* @uxid docs/src/components/agents/iso-figures::FigureFrame.figure */
       aria-label={description}
       className="agents-iso"
       data-figure={index}
@@ -146,7 +147,7 @@ function FigureFrame({
       {/* A soft light sits behind the drawing, never over it. */}
       <div className="agents-iso-stage iso-scene">{drawing}</div>
       <figcaption className="agents-iso-readout">{readout}</figcaption>
-      <dialog
+      <dialog /* @uxid docs/src/components/agents/iso-figures::FigureFrame.dialog */
         aria-label={`${label}, close up`}
         className="agents-iso-dialog"
         onClick={(event) => {
@@ -163,7 +164,7 @@ function FigureFrame({
           <div className="agents-iso-dialog-body">
             <div className="agents-iso-dialog-head">
               {top}
-              <button
+              <button /* @uxid docs/src/components/agents/iso-figures::FigureFrame.button */
                 className="agents-iso-close"
                 onClick={() => dialogRef.current?.close()}
                 type="button"
@@ -291,6 +292,7 @@ function blend(from: Camera, to: Camera, amount: number): Camera {
  * a cornice line, its name and route across the front, and whatever makes it
  * read as what it is.
  */
+// @uxid docs/src/components/agents/iso-figures::Building
 function Building({
   x,
   top,
@@ -492,6 +494,7 @@ const STREET = (
   </>
 );
 
+// @uxid docs/src/components/agents/iso-figures::CodebaseFigure
 export function CodebaseFigure() {
   const rootRef = useRef<HTMLElement>(null);
   const [steer, setSteer] = useState<number | null>(null);
@@ -535,7 +538,7 @@ export function CodebaseFigure() {
   };
 
   return (
-    <FigureFrame
+    <FigureFrame /* @uxid docs/src/components/agents/iso-figures::CodebaseFigure.figureframe */
       description="One codebase: farm deploy turns the agent/ folder into your Eve agent, your API routes into an MCP server at /api/mcp, and your pages into your website at /, all on one domain. Hover a building, or use the arrow keys, to see what each part becomes."
       heading="Ship it all from one repo."
       icon={FolderGit2}
@@ -578,7 +581,7 @@ export function CodebaseFigure() {
         {SERVICES.map(({ file, name, detail, x, look }, k) => {
           const { rise } = ship[k]!;
           return (
-            <g
+            <g /* @uxid docs/src/components/agents/iso-figures::CodebaseFigure.g */
               className="iso-lane"
               data-on={on === k || undefined}
               key={file}
@@ -731,6 +734,7 @@ function scoreAfter(stop: Stop) {
 }
 
 /** The top pane: a browser with the two tools the page registers for agents. */
+// @uxid docs/src/components/agents/iso-figures::WebMcpPane
 function WebMcpPane({ top, lit }: { top: number; lit: boolean }) {
   return (
     <>
@@ -763,6 +767,7 @@ function WebMcpPane({ top, lit }: { top: number; lit: boolean }) {
 }
 
 /** A pane's label, wired out from the pane's left or right corner to its own place. */
+// @uxid docs/src/components/agents/iso-figures::PaneCallout
 function PaneCallout({ pane, top, drawn }: { pane: number; top: number; drawn: number }) {
   const { name, detail, points } = LAYERS[pane]!;
   const { side, y, turnIn } = PANE_WIRES[pane]!;
@@ -811,6 +816,7 @@ const STACK_BASE = (
   </>
 );
 
+// @uxid docs/src/components/agents/iso-figures::ReadinessFigure
 export function ReadinessFigure() {
   const rootRef = useRef<HTMLElement>(null);
   const [steer, setSteer] = useState<Stop | null>(null);
@@ -942,7 +948,7 @@ export function ReadinessFigure() {
   );
 
   return (
-    <FigureFrame
+    <FigureFrame /* @uxid docs/src/components/agents/iso-figures::ReadinessFigure.figureframe */
       description="Agent-ready: everything that makes a site usable by agents, as a stack: robots.txt, a readable page with metadata, its Markdown, llms.txt, OpenAPI, an MCP server, and WebMCP tools in the page, checked layer by layer the way /agents/check does and scored to 100. Hover a layer, or use the arrow keys, to see what it is."
       heading="Readable, callable, checked."
       icon={ScanSearch}
@@ -957,7 +963,7 @@ export function ReadinessFigure() {
     >
       {STACK_BASE}
       {/* The agent card stands at the back of the base, at /.well-known. */}
-      <g
+      <g /* @uxid docs/src/components/agents/iso-figures::ReadinessFigure.g */
         className="iso-lane"
         data-on={stop === "card" || steer === "card" || undefined}
         onPointerDown={() => hold("card")}
@@ -972,7 +978,7 @@ export function ReadinessFigure() {
       {LAYERS.map(({ name, detail }, i) => (
         <g key={name}>
           {POSTS.map((at) => post(at, i === 0 ? 0 : tops[i - 1]!, bottoms[i]!))}
-          <g
+          <g /* @uxid docs/src/components/agents/iso-figures::ReadinessFigure.g-2 */
             className={i === TOP ? "iso-lane iso-pane iso-pane-solid" : "iso-lane iso-pane"}
             data-on={stop === i || steer === i || undefined}
             onPointerDown={() => hold(i)}
@@ -1137,6 +1143,7 @@ const DESK = (
 );
 
 /** The all-in-one computer: body, recessed screen, drive slot, power light, and vents. */
+// @uxid docs/src/components/agents/iso-figures::Computer
 function Computer({ screen, on }: { screen: ReactNode; on: boolean }) {
   const front = BODY_Y[1];
   return (
@@ -1174,6 +1181,7 @@ function Computer({ screen, on }: { screen: ReactNode; on: boolean }) {
 }
 
 /** The Farm.js mark: three stacked bars, as on the site's header. */
+// @uxid docs/src/components/agents/iso-figures::FarmMark
 function FarmMark({ x, z }: { x: number; z: number }) {
   const front = BODY_Y[1];
   return (
@@ -1203,6 +1211,7 @@ const KEYCAPS: Keycap[] = [
 ];
 
 /** The keyboard: a deck of keycaps, the one being typed pressed down and lit. */
+// @uxid docs/src/components/agents/iso-figures::Keyboard
 function Keyboard({ pressed }: { pressed: string | null }) {
   return (
     <>
@@ -1221,6 +1230,7 @@ function Keyboard({ pressed }: { pressed: string | null }) {
   );
 }
 
+// @uxid docs/src/components/agents/iso-figures::DevFigure
 export function DevFigure() {
   const rootRef = useRef<HTMLElement>(null);
   const [steer, setSteer] = useState<"computer" | "keyboard" | null>(null);
@@ -1275,7 +1285,7 @@ export function DevFigure() {
   ) : null;
 
   return (
-    <FigureFrame
+    <FigureFrame /* @uxid docs/src/components/agents/iso-figures::DevFigure.figureframe */
       description="farm dev on a vintage computer: the screen boots to the Farm.js mark, the keyboard types farm dev, and the screen lists the Eve agent runtime, the MCP server at /api/mcp, and the site at localhost:3000, all on one origin."
       heading="One command, one origin."
       icon={SquareTerminal}
@@ -1294,7 +1304,7 @@ export function DevFigure() {
         <g style={typing ? { strokeDashoffset: -((now % CORD_MS) / CORD_MS) * 12 } : undefined}>
           <Line className={typing ? "iso-cord iso-cord-live" : "iso-cord"} lines={[KEY_CABLE]} />
         </g>
-        <g
+        <g /* @uxid docs/src/components/agents/iso-figures::DevFigure.g */
           className="iso-lane"
           data-on={steer === "computer" || undefined}
           onPointerDown={() => setSteer("computer")}
@@ -1302,7 +1312,7 @@ export function DevFigure() {
         >
           <Computer on={on} screen={screen} />
         </g>
-        <g
+        <g /* @uxid docs/src/components/agents/iso-figures::DevFigure.g-2 */
           className="iso-lane"
           data-on={steer === "keyboard" || typing || undefined}
           onPointerDown={() => setSteer("keyboard")}
@@ -1386,6 +1396,7 @@ const askRoute = (x: number) =>
  * One key: a round bow and a blade cut to lift each pin. Only what's outside
  * the lock is drawn, from `visibleFrom` on.
  */
+// @uxid docs/src/components/agents/iso-figures::Key
 function Key({
   x,
   y,
@@ -1432,6 +1443,7 @@ function Key({
   );
 }
 
+// @uxid docs/src/components/agents/iso-figures::PermissionsFigure
 export function PermissionsFigure() {
   const rootRef = useRef<HTMLElement>(null);
   const [steer, setSteer] = useState<number | "lock" | null>(null);
@@ -1476,7 +1488,7 @@ export function PermissionsFigure() {
             : `Bearer ${key.token} · authorize() checks the token`;
 
   return (
-    <FigureFrame
+    <FigureFrame /* @uxid docs/src/components/agents/iso-figures::PermissionsFigure.figureframe */
       description="Discovery isn't permission: a pin lock stands for your authorize() function, one pin per MCP tool. The reader's token lifts the pins for list_projects and search_projects; create_project stays locked. The writer's token lifts all three."
       heading="Discovery isn't permission."
       icon={KeyRound}
@@ -1509,7 +1521,7 @@ export function PermissionsFigure() {
           <tspan className="iso-print-dim">/api/mcp</tspan>
         </Print>
         {/* The lock: housing, keyway, and the bridge that marks the shear line. */}
-        <g
+        <g /* @uxid docs/src/components/agents/iso-figures::PermissionsFigure.g */
           className="iso-lane"
           data-on={steer === "lock" || undefined}
           onPointerDown={() => setSteer("lock")}
@@ -1571,7 +1583,7 @@ export function PermissionsFigure() {
         />
         {/* One tag per tool, in front of its pin. */}
         {TOOLS.map(({ name, x }, i) => (
-          <g
+          <g /* @uxid docs/src/components/agents/iso-figures::PermissionsFigure.g-2 */
             className="iso-lane iso-tag"
             data-locked={(answered[i] && !open[i]) || undefined}
             data-refused={refused[i] || undefined}

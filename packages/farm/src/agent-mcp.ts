@@ -43,6 +43,7 @@ export const FARM_DEFAULT_MCP_PROTOCOL_VERSIONS = [
   "2024-11-05",
 ] as const;
 
+// @uxid packages/farm/src/agent-mcp::FARM_DEFAULT_MCP_DESCRIPTION
 export const FARM_DEFAULT_MCP_DESCRIPTION =
   "Read-only access to this site's public pages: list, search, and read them as Markdown.";
 

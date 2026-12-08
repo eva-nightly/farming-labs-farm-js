@@ -159,6 +159,7 @@ function getColumnRangeLabel(key: MetricKey) {
   return `${formatMetricValue(key, minimum)} → ${formatMetricValue(key, maximum)}`;
 }
 
+// @uxid docs/src/components/home/benchmark-section::ComparisonPanel
 export function ComparisonPanel({
   description,
   icon: Icon,
@@ -191,6 +192,7 @@ export function ComparisonPanel({
   );
 }
 
+// @uxid docs/src/components/home/benchmark-section::AnimatedComparisonTitle
 function AnimatedComparisonTitle({
   lead,
   metric,
@@ -245,6 +247,7 @@ function AnimatedComparisonTitle({
  * A point's hover and focus card. It is hidden until then, so it renders after hydration and the
  * server HTML carries none of the 30 copies; the point's aria-label already says the same.
  */
+// @uxid docs/src/components/home/benchmark-section::PointTooltip
 function PointTooltip({
   framework,
   iconUrl,
@@ -272,7 +275,7 @@ function PointTooltip({
         x={x}
         y={y}
       />
-      <image
+      <image /* @uxid docs/src/components/home/benchmark-section::PointTooltip.image */
         filter={isFarm ? undefined : "url(#benchmarkIconInvert)"}
         height="12"
         href={iconUrl}
@@ -304,6 +307,7 @@ function PointTooltip({
   );
 }
 
+// @uxid docs/src/components/home/benchmark-section::BenchmarkAreaChart
 function BenchmarkAreaChart() {
   if (!farmResult) {
     return null;
@@ -389,7 +393,7 @@ function BenchmarkAreaChart() {
       </div>
 
       <div className="relative h-[40rem]">
-        <svg
+        <svg /* @uxid docs/src/components/home/benchmark-section::BenchmarkAreaChart.svg */
           aria-label="Farm.js benchmark comparison area chart"
           className="benchmark-chart absolute inset-x-0 bottom-0 h-full w-full text-white"
           preserveAspectRatio="none"
@@ -548,7 +552,7 @@ function BenchmarkAreaChart() {
                 const iconUrl = frameworkIconUrls[framework.id];
 
                 return (
-                  <g
+                  <g /* @uxid docs/src/components/home/benchmark-section::BenchmarkAreaChart.g */
                     key={point.metric}
                     aria-label={`${framework.label} · ${point.label}: ${formatMetricValue(
                       point.metric,
@@ -589,6 +593,7 @@ function BenchmarkAreaChart() {
   );
 }
 
+// @uxid docs/src/components/home/benchmark-section::MetricStrip
 function MetricStrip() {
   if (!farmResult) {
     return null;
@@ -629,6 +634,7 @@ function MetricStrip() {
   );
 }
 
+// @uxid docs/src/components/home/benchmark-section::BenchmarkSection
 export function BenchmarkSection() {
   return (
     <section
